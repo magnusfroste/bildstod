@@ -7,6 +7,7 @@ import { createServer } from 'node:http';
 import { extname, join, resolve, sep } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { parseSchema } from './src/lib/parser.js';
+import { handleMcp, handbookFromDb } from './mcp.js';
 
 const PORT = Number(process.env.PORT || 8080);
 const DATA_DIR = process.env.DATA_DIR || '/data';
@@ -16,6 +17,8 @@ const db = new DatabaseSync(join(DATA_DIR, 'app.db'));
 db.exec(`
   create table if not exists bilder (id text primary key, namn text, kategori text, sokord text);
   create table if not exists scheman (id integer primary key, titel text, data text, skapad text not null default current_timestamp);
+  create table if not exists forslag (id text primary key, namn text, kategori text, sokord text, subject text, motivering text, status text not null default 'pending', skapad text not null default current_timestamp);
+  create table if not exists bidrag (id text primary key, svg text not null, namn text, kategori text, sokord text, status text not null default 'pending', skapad text not null default current_timestamp);
 `);
 try { db.exec(`create virtual table if not exists bilder_fts using fts5(id unindexed, namn, sokord, kategori);`); }
 catch (e) { console.error('FTS5 unavailable, using LIKE:', e.message); }
@@ -106,6 +109,35 @@ route('POST', '/api/scheman', ({ body }) => {
 });
 route('DELETE', '/api/scheman/:id', ({ params }) => { db.prepare('delete from scheman where id = ?').run(Number(params.id)); return { ok: true }; });
 
+// ---------------------------------------------------------------- /mcp: the open agent surface
+const mcpCall = async (msg) => {
+  try { return await handleMcp(msg, db); }
+  catch (e) { return { jsonrpc: '2.0', id: msg?.id ?? null, error: { code: e.code || -32603, message: e.message || 'internt fel' } }; }
+};
+const mcpPost = async ({ body }) => {
+  if (Array.isArray(body)) {
+    const out = [];
+    for (const m of body) { const r = await mcpCall(m); if (r) out.push(r); }
+    return { __raw: JSON.stringify(out), type: 'application/json' };
+  }
+  const r = await mcpCall(body);
+  return r ? { __raw: JSON.stringify(r), type: 'application/json' } : { __raw: '', type: 'application/json', __status: 202 };
+};
+route('GET', '/mcp', () => handbookFromDb(db));
+route('GET', '/api/mcp', () => handbookFromDb(db));
+route('POST', '/mcp', mcpPost);
+route('POST', '/api/mcp', mcpPost);
+
+// Contributions from agents, waiting for review.
+route('GET', '/api/forslag', () => db.prepare('select id, namn, kategori, sokord, subject, motivering, status, skapad from forslag order by skapad desc limit 100').all());
+route('GET', '/api/bidrag', () => db.prepare('select id, namn, kategori, status, skapad, length(svg) as bytes from bidrag order by skapad desc limit 100').all());
+route('GET', '/api/bidrag/:id', ({ params }) => {
+  const id = String(params.id || '').replace(/\.svg$/i, '');
+  const row = db.prepare('select svg from bidrag where id = ?').get(id);
+  if (!row) throw fail(404, 'no such contribution');
+  return { __raw: row.svg, type: 'image/svg+xml' };
+});
+
 // ---------------------------------------------------------------- plumbing (rarely needs changes)
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
 const DIST = resolve('dist');
@@ -127,7 +159,7 @@ async function readJson(req) {
   let size = 0;
   for await (const chunk of req) {
     size += chunk.length;
-    if (size > 100_000) throw fail(413, 'the request is too large');
+    if (size > 250_000) throw fail(413, 'the request is too large');
     chunks.push(chunk);
   }
   if (!chunks.length) return {};
@@ -163,11 +195,22 @@ async function sendFile(res, pathname) {
 createServer(async (req, res) => {
   const url = new URL(req.url, 'http://localhost');
   try {
-    if (url.pathname === '/api' || url.pathname.startsWith('/api/')) {
+    if (url.pathname === '/mcp' || url.pathname.startsWith('/api/')) {
+      res.setHeader('Access-Control-Allow-Origin', '*');
+      res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, Mcp-Session-Id');
+      res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+      if (req.method === 'OPTIONS') { res.writeHead(204); return res.end(); }
+    }
+    if (url.pathname === '/api' || url.pathname.startsWith('/api/') || url.pathname === '/mcp' || url.pathname === '/mcp/') {
       const found = match(req.method, url.pathname);
       if (!found) throw fail(404, 'no such API route');
       const body = req.method === 'GET' || req.method === 'HEAD' ? {} : await readJson(req);
-      return send(res, 200, (await found.handler({ body, query: Object.fromEntries(url.searchParams), params: found.params, req })) ?? { ok: true });
+      const out = await found.handler({ body, query: Object.fromEntries(url.searchParams), params: found.params, req, res });
+      if (out && out.__raw !== undefined) {
+        res.writeHead(out.__status || 200, { 'Content-Type': out.type || 'application/json', 'Content-Length': Buffer.byteLength(out.__raw), 'Cache-Control': 'no-store' });
+        return res.end(out.__raw);
+      }
+      return send(res, 200, out ?? { ok: true });
     }
     if (req.method !== 'GET' && req.method !== 'HEAD') throw fail(405, 'method not allowed');
     return await sendFile(res, url.pathname);

@@ -6,6 +6,7 @@ import BibliotekView from './views/BibliotekView.jsx';
 import SpelView from './views/SpelView.jsx';
 import ArtiklarView from './views/ArtiklarView.jsx';
 import OmView from './views/OmView.jsx';
+import AgentView from './views/AgentView.jsx';
 
 const TABS = [
   { id: 'hem', label: 'Hem', icon: '⌂' },
@@ -14,6 +15,7 @@ const TABS = [
   { id: 'bibliotek', label: 'Bildbibliotek', icon: '🖼' },
   { id: 'spel', label: 'Spel', icon: '🎲' },
   { id: 'artiklar', label: 'Pedagogik', icon: '📖' },
+  { id: 'agenter', label: 'För agenter', icon: '🤖' },
   { id: 'om', label: 'Öppet & fritt', icon: '♥' },
 ];
 
@@ -51,6 +53,7 @@ export default function App() {
         {view === 'bibliotek' && <BibliotekView />}
         {view === 'spel' && <SpelView />}
         {view === 'artiklar' && <ArtiklarView />}
+        {view === 'agenter' && <AgentView />}
         {view === 'om' && <OmView />}
       </main>
 

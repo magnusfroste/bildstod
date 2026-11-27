@@ -5,22 +5,16 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { STYLE_PROMPT } from '../src/lib/design.js';
 
 const catalog = JSON.parse(await readFile('symbols/katalog.json', 'utf8'));
 const from = Number(process.argv[2] || 0);
 const to = Number(process.argv[3] || catalog.length);
 const batch = catalog.slice(from, to);
 
-const STYLE =
-  'A simple flat pictogram symbol, like a clear road-sign icon for children: thick dark navy outlines, ' +
-  'rounded friendly shapes, at most three flat colors (blue, green, yellow, red, warm brown, soft grey), ' +
-  'one single centered subject filling about two thirds of the frame, lots of empty space around it, ' +
-  'no text, no letters, no numbers, no shadows, no gradients, no background scenery, minimal detail, ' +
-  'instantly recognizable even very small. Subject: ';
-
 const pic = (s, variant) => ({
   id: s.id,
-  subject: STYLE + s.subject,
+  subject: STYLE_PROMPT + s.subject,
   size: '300x300',
   background: false,
   ...(variant ? { variant } : {}),

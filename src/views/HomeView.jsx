@@ -98,6 +98,14 @@ export default function HomeView({ onNavigate }) {
           </p>
           <button className="btn small" onClick={() => onNavigate('om')}>Så bidrar du</button>
         </article>
+        <article className="info-card">
+          <h3>För din AI-agent</h3>
+          <p>
+            Koppla din egen agent till <code>/mcp</code>. Den får designsystemet som skill, kan
+            skapa de bilder ni saknar och lämna in dem till biblioteket – enhetligt, och fritt för alla.
+          </p>
+          <button className="btn small" onClick={() => onNavigate('agenter')}>Öppet bildstöd för agenter</button>
+        </article>
       </section>
     </div>
   );
