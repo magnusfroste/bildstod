@@ -1,242 +1,3193 @@
 [
-{"id":"musik","namn":"Musik","kategori":"skola","sokord":["musik","sjunga","sång","music","rytm","instrument"],"subject":"a single musical note with a rounded head and a flag, blue"},
-{"id":"bild","namn":"Bild","kategori":"skola","sokord":["bild","måla","rita","art","konst","teckna"],"subject":"an artist palette with three paint dots and one paintbrush"},
-{"id":"svenska","namn":"Svenska","kategori":"skola","sokord":["svenska","läsa","bok","swedish","språk","läsning"],"subject":"an open book with a few simple line marks on the pages"},
-{"id":"matematik","namn":"Matematik","kategori":"skola","sokord":["matematik","matte","räkna","math","siffror","tal"],"subject":"a plus sign and an equals sign made of thick rounded bars, blue and green"},
-{"id":"engelska","namn":"Engelska","kategori":"skola","sokord":["engelska","english","språk","england"],"subject":"a speech bubble with a small star inside, blue"},
-{"id":"no","namn":"NO","kategori":"skola","sokord":["no","naturkunskap","natur","vetenskap","experiment","science"],"subject":"a simple laboratory flask with green liquid and two bubbles"},
-{"id":"so","namn":"SO","kategori":"skola","sokord":["so","samhällskunskap","geografi","historia","samhälle","jordglob"],"subject":"a simple globe on a small stand, blue and green"},
-{"id":"idrott","namn":"Idrott","kategori":"skola","sokord":["idrott","gymnastik","sport","pe","rörelse","träna"],"subject":"a simple running stick figure with round head, green"},
-{"id":"traslojd","namn":"Träslöjd","kategori":"skola","sokord":["träslöjd","slöjd","trä","woodwork","snickra","hammare"],"subject":"a hammer and a small wooden plank, brown and grey"},
-{"id":"syslojd","namn":"Syslöjd","kategori":"skola","sokord":["syslöjd","slöjd","sy","textil","tyg","nål","tråd"],"subject":"a needle with a looping thread and a small button"},
-{"id":"teknik","namn":"Teknik","kategori":"skola","sokord":["teknik","bygga","konstruktion","teknologi","kugghjul"],"subject":"two interlocking simple gears, grey and blue"},
-{"id":"hemkunskap","namn":"Hemkunskap","kategori":"skola","sokord":["hemkunskap","laga mat","matlagning","kök","baka"],"subject":"a cooking pot with a lid and two steam curls"},
-{"id":"samling","namn":"Samling","kategori":"skola","sokord":["samling","morgonsamling","ring","möte","tillsammans","grupp"],"subject":"three simple round-headed figures standing together in a small group"},
-{"id":"rast","namn":"Rast","kategori":"skola","sokord":["rast","paus","break","lek","ute","friminut"],"subject":"a simple bouncing ball with two motion arcs, red"},
-{"id":"langrast","namn":"Långrast","kategori":"skola","sokord":["långrast","lång rast","stor rast","lunchrast","ute"],"subject":"a ball and a jump rope together, red and blue"},
-{"id":"friluftsdag","namn":"Friluftsdag","kategori":"skola","sokord":["friluftsdag","utflykt","skog","ute dag","excursion"],"subject":"a simple pine tree and a small sun, green and yellow"},
-{"id":"bibliotek","namn":"Bibliotek","kategori":"skola","sokord":["bibliotek","böcker","läsa","library","bokhylla"],"subject":"three upright books on a simple shelf"},
-{"id":"dator","namn":"Dator","kategori":"skola","sokord":["dator","computer","skärm","digitalt","it"],"subject":"a simple laptop computer, grey and blue screen"},
-{"id":"lasa","namn":"Läsa","kategori":"skola","sokord":["läsa","läsning","bok","read","läxa"],"subject":"an open book with a simple eye above it"},
-{"id":"skriva","namn":"Skriva","kategori":"skola","sokord":["skriva","skrivning","penna","write","skriv"],"subject":"a pencil writing a simple wavy line on paper"},
-{"id":"rita","namn":"Rita","kategori":"skola","sokord":["rita","teckna","draw","penna","krita"],"subject":"a crayon drawing a simple house outline"},
-{"id":"mala","namn":"Måla","kategori":"skola","sokord":["måla","paint","pensel","färg"],"subject":"a paintbrush with a blue paint stroke"},
-{"id":"klippa","namn":"Klippa","kategori":"skola","sokord":["klippa","sax","cut","klipp"],"subject":"open scissors cutting a dashed line"},
-{"id":"klistra","namn":"Klistra","kategori":"skola","sokord":["klistra","lim","glue","paste"],"subject":"a glue stick with a small paper piece"},
-{"id":"sjunga","namn":"Sjunga","kategori":"skola","sokord":["sjunga","sång","sing","song","musik","röst"],"subject":"a simple microphone with two small music notes"},
-{"id":"laxa","namn":"Läxa","kategori":"skola","sokord":["läxa","hemläxa","homework","läsa hemma","uppgift"],"subject":"a small house and an open book together"},
-{"id":"prov","namn":"Prov","kategori":"skola","sokord":["prov","test","examen","quiz","skrivning"],"subject":"a paper sheet with a big check mark and a pencil"},
-{"id":"vakna","namn":"Vakna","kategori":"vardag","sokord":["vakna","wake","morgon","upp","vaknar"],"subject":"a simple alarm clock ringing with two small arcs, yellow"},
-{"id":"frukost","namn":"Frukost","kategori":"vardag","sokord":["frukost","breakfast","morgonmat","äta morgon","flingor"],"subject":"a bowl with a spoon and a small sun above"},
-{"id":"lunch","namn":"Lunch","kategori":"vardag","sokord":["lunch","middag i skolan","lunchtid","mat","lunchlåda"],"subject":"a plate with a fork and knife on each side"},
-{"id":"middag","namn":"Middag","kategori":"vardag","sokord":["middag","dinner","kvällsmat","äta kväll"],"subject":"a plate with food and a small moon above"},
-{"id":"mellanmal","namn":"Mellanmål","kategori":"vardag","sokord":["mellanmål","snack","fruktstund","äta mellan"],"subject":"an apple and a small cup together"},
-{"id":"ata","namn":"Äta","kategori":"vardag","sokord":["äta","eat","mat","måltid","tugga"],"subject":"a simple open mouth with a fork approaching, or a fork and spoon crossed"},
-{"id":"dricka","namn":"Dricka","kategori":"vardag","sokord":["dricka","drink","vatten","saft","dryck"],"subject":"a simple cup with a straw and a small water drop"},
-{"id":"borsta_tander","namn":"Borsta tänder","kategori":"vardag","sokord":["borsta tänder","tandborste","tänder","tandhygien","brush teeth"],"subject":"a toothbrush with a small tooth and sparkle"},
-{"id":"tvatta_hander","namn":"Tvätta händer","kategori":"vardag","sokord":["tvätta händer","handtvätt","hygien","soap","tvål","händer"],"subject":"two simple hands under a water drop with soap bubbles"},
-{"id":"tvatta_ansiktet","namn":"Tvätta ansiktet","kategori":"vardag","sokord":["tvätta ansiktet","ansikte","hygien","tvätt"],"subject":"a simple round face with water drops and a small cloth"},
-{"id":"dusch","namn":"Dusch","kategori":"vardag","sokord":["dusch","shower","tvätta","bada","duscha"],"subject":"a shower head with three water drops"},
-{"id":"bada","namn":"Bada","kategori":"vardag","sokord":["bada","bad","bathtub","bath","tvätta"],"subject":"a simple bathtub with bubbles"},
-{"id":"toalett","namn":"Toalett","kategori":"vardag","sokord":["toalett","toa","wc","kissa","bajsa","toalettbesök"],"subject":"a simple toilet bowl, white and grey"},
-{"id":"kla_pa","namn":"Klä på sig","kategori":"vardag","sokord":["klä på sig","klä på","kläder","på med kläder","dress"],"subject":"a simple t-shirt with an upward arrow"},
-{"id":"kla_av","namn":"Klä av sig","kategori":"vardag","sokord":["klä av sig","klä av","av med kläder","undress"],"subject":"a simple t-shirt with a downward arrow"},
-{"id":"jacka","namn":"Jacka","kategori":"vardag","sokord":["jacka","ytterkläder","coat","jacka på","rock"],"subject":"a simple winter jacket with a zipper, blue"},
-{"id":"skor","namn":"Skor","kategori":"vardag","sokord":["skor","shoes","sneakers","skor på","fötter"],"subject":"a pair of simple shoes, red"},
-{"id":"ryggsack","namn":"Ryggsäck","kategori":"vardag","sokord":["ryggsäck","väska","backpack","skolväska","bag"],"subject":"a simple backpack with two straps, green"},
-{"id":"packa","namn":"Packa","kategori":"vardag","sokord":["packa","packa väskan","ryggsäck","förbereda"],"subject":"an open backpack with a book going into it"},
-{"id":"sova","namn":"Sova","kategori":"vardag","sokord":["sova","sov","sleep","natt","säng","lägga sig"],"subject":"a simple bed with a pillow and a small moon"},
-{"id":"vila","namn":"Vila","kategori":"vardag","sokord":["vila","rest","paus","lugn stund","återhämtning"],"subject":"a simple reclining figure with closed eyes and a small leaf"},
-{"id":"paus","namn":"Paus","kategori":"vardag","sokord":["paus","pause","break","stopp","vila","timeout"],"subject":"a pause sign: two thick rounded vertical bars, blue"},
-{"id":"laga_mat","namn":"Laga mat","kategori":"vardag","sokord":["laga mat","matlagning","cook","laga","kök"],"subject":"a frying pan with a simple egg and steam"},
-{"id":"baka","namn":"Baka","kategori":"vardag","sokord":["baka","baking","bröd","deg","kaka"],"subject":"a simple loaf of bread and a rolling pin"},
-{"id":"diska","namn":"Diska","kategori":"vardag","sokord":["diska","disk","dishes","tvätta tallrikar"],"subject":"a plate with a sponge and bubbles"},
-{"id":"stada","namn":"Städa","kategori":"vardag","sokord":["städa","clean","städning","sopa","städ"],"subject":"a simple broom with two dust specks"},
-{"id":"plocka_undan","namn":"Plocka undan","kategori":"vardag","sokord":["plocka undan","plocka","rensa","ordning","städa undan"],"subject":"a simple box with a toy block going into it and a down arrow"},
-{"id":"borsta_haret","namn":"Borsta håret","kategori":"vardag","sokord":["borsta håret","hår","kam","borste","hair"],"subject":"a simple hairbrush with a few hair strands"},
-{"id":"vanta","namn":"Vänta","kategori":"instruktioner","sokord":["vänta","wait","väntan","dröj","stanna kvar"],"subject":"a simple hourglass with sand, yellow and blue"},
-{"id":"tyst","namn":"Tyst","kategori":"instruktioner","sokord":["tyst","quiet","shh","tystnad","hysch","finger på läpparna"],"subject":"a simple face with one finger over the lips, shushing"},
-{"id":"lyssna","namn":"Lyssna","kategori":"instruktioner","sokord":["lyssna","listen","hör","öron","uppmärksam"],"subject":"a simple ear with two small sound arcs"},
-{"id":"titta","namn":"Titta","kategori":"instruktioner","sokord":["titta","look","se","ögon","kolla"],"subject":"a simple open eye with a small sparkle"},
-{"id":"racka_upp","namn":"Räcka upp handen","kategori":"instruktioner","sokord":["räcka upp handen","räck upp","hand","raise hand","fråga"],"subject":"a simple figure with one arm raised high"},
-{"id":"klappa_hander","namn":"Klappa händerna","kategori":"instruktioner","sokord":["klappa händerna","klappa","applåd","clap","händer"],"subject":"two simple hands clapping with three small spark lines"},
-{"id":"sitt_ner","namn":"Sitt ner","kategori":"instruktioner","sokord":["sitt ner","sitta","sit","sitt","stol"],"subject":"a simple figure sitting on a chair, with a down arrow"},
-{"id":"sta_upp","namn":"Stå upp","kategori":"instruktioner","sokord":["stå upp","stå","stand","res dig","upp"],"subject":"a simple standing figure with an up arrow"},
-{"id":"koa","namn":"Köa","kategori":"instruktioner","sokord":["köa","kö","queue","line","stå i kö","rad"],"subject":"three simple figures standing in a line one after another"},
-{"id":"dela_med_sig","namn":"Dela med sig","kategori":"instruktioner","sokord":["dela med sig","dela","share","ge"," dela"],"subject":"two simple hands passing a small ball between them"},
-{"id":"hjalpa","namn":"Hjälpa","kategori":"instruktioner","sokord":["hjälpa","hjälp","help","stötta","assist"],"subject":"two simple hands, one lifting the other up"},
-{"id":"fraga","namn":"Fråga","kategori":"instruktioner","sokord":["fråga","question","ask","fundera","?"],"subject":"a speech bubble with a big question mark inside"},
-{"id":"hamta","namn":"Hämta","kategori":"instruktioner","sokord":["hämta","fetch","get","ta","hämta något"],"subject":"a simple hand reaching toward a small box with an arrow"},
-{"id":"lamna","namn":"Lämna","kategori":"instruktioner","sokord":["lämna","leave","ge tillbaka","lämna in","drop off"],"subject":"a simple hand placing a paper into a tray with a down arrow"},
-{"id":"oppna","namn":"Öppna","kategori":"instruktioner","sokord":["öppna","open","öppna dörren","öppna boken"],"subject":"a simple door opening with a curved arrow"},
-{"id":"stang","namn":"Stäng","kategori":"instruktioner","sokord":["stäng","close","stänga","stäng dörren"],"subject":"a simple closed door with a small latch"},
-{"id":"borja","namn":"Börja","kategori":"instruktioner","sokord":["börja","start","starta","begin","kör igång"],"subject":"a simple play triangle pointing right, green"},
-{"id":"klar","namn":"Klar","kategori":"instruktioner","sokord":["klar","done","färdig","slut","finished","klart"],"subject":"a big green check mark inside a rounded square"},
-{"id":"forst_sedan","namn":"Först–sedan","kategori":"instruktioner","sokord":["först sedan","först","sedan","first then","ordning","sekvens"],"subject":"two rounded squares left and right connected by a thick arrow, left blue right green"},
-{"id":"ga","namn":"Gå","kategori":"instruktioner","sokord":["gå","walk","gående","promenad"],"subject":"a simple walking stick figure with round head"},
-{"id":"spring","namn":"Springa","kategori":"instruktioner","sokord":["springa","run","spring","jogga"],"subject":"a simple running stick figure with motion lines"},
-{"id":"stanna","namn":"Stanna","kategori":"instruktioner","sokord":["stanna","stop","stopp","halt","stå still"],"subject":"a simple stop hand, palm forward, red"},
-{"id":"vinka","namn":"Vinka","kategori":"instruktioner","sokord":["vinka","wave","hej","hejdå","hälsa"],"subject":"a simple open hand waving with two small arcs"},
-{"id":"kram","namn":"Kram","kategori":"instruktioner","sokord":["kram","hug","krama","hugga","närhet"],"subject":"two simple figures hugging"},
-{"id":"glad","namn":"Glad","kategori":"kanslor","sokord":["glad","happy","glädje","bra","nöjd","lycklig"],"subject":"a simple round smiling face with dot eyes and a big upward smile, yellow"},
-{"id":"ledsen","namn":"Ledsen","kategori":"kanslor","sokord":["ledsen","sad","sorg","gråta","olycklig","nedstämd"],"subject":"a simple round face with a downward mouth and one tear, blue"},
-{"id":"arg","namn":"Arg","kategori":"kanslor","sokord":["arg","angry","ilska","mad","förbannad"],"subject":"a simple round face with angled eyebrows and a frown, red"},
-{"id":"radd","namn":"Räd","kategori":"kanslor","sokord":["rädd","scared","rädsla","orolig","ångest","nervös"],"subject":"a simple round face with wide eyes and a small open mouth, pale blue"},
-{"id":"trott","namn":"Trött","kategori":"kanslor","sokord":["trött","tired","sömnig","orkeslös","sova"],"subject":"a simple round face with closed droopy eyes and a small yawn, grey"},
-{"id":"hungrig","namn":"Hungrig","kategori":"kanslor","sokord":["hungrig","hungry","äta","mage","hunger"],"subject":"a simple round face with a small fork and spoon beside it"},
-{"id":"torstig","namn":"Törstig","kategori":"kanslor","sokord":["törstig","thirsty","dricka","vatten","törst"],"subject":"a simple round face with a water drop beside it"},
-{"id":"lugn","namn":"Lugn","kategori":"kanslor","sokord":["lugn","calm","trygg","avslappad","frid"],"subject":"a simple round face with closed peaceful eyes and a soft smile, green"},
-{"id":"stressad","namn":"Stressad","kategori":"kanslor","sokord":["stressad","stressed","press","oro","mycket","jäktig"],"subject":"a simple round face with swirl eyes and small sweat drops"},
-{"id":"stolt","namn":"Stolt","kategori":"kanslor","sokord":["stolt","proud","duktig","bra jobbat","prestation"],"subject":"a simple round face with a big smile and a small star above"},
-{"id":"ont","namn":"Ont","kategori":"kanslor","sokord":["ont","pain","skada","aj","värk","illa"],"subject":"a simple round face with a grimace and a small lightning bolt near the cheek"},
-{"id":"sjuk","namn":"Sjuk","kategori":"kanslor","sokord":["sjuk","sick","ill","feber","förkyld","krasslig"],"subject":"a simple round face with a thermometer and a small red cross"},
-{"id":"karlek","namn":"Kärlek","kategori":"kanslor","sokord":["kärlek","love","tycker om","hjärta","kär","fin"],"subject":"a simple red heart with a soft highlight"},
-{"id":"forvanad","namn":"Förvånad","kategori":"kanslor","sokord":["förvånad","surprised","wow","overraskad","häpen"],"subject":"a simple round face with wide round eyes and a small o mouth"},
-{"id":"larare","namn":"Lärare","kategori":"manniskor","sokord":["lärare","fröken","lärarinna","pedagog","teacher","magister"],"subject":"a simple adult figure pointing at a small board"},
-{"id":"elev","namn":"Elev","kategori":"manniskor","sokord":["elev","student","barn","pojke","flicka","pupil"],"subject":"a simple child figure with a small backpack"},
-{"id":"kompis","namn":"Kompis","kategori":"manniskor","sokord":["kompis","friend","vän","kamrat","polare"],"subject":"two simple child figures standing side by side holding hands"},
-{"id":"mamma","namn":"Mamma","kategori":"manniskor","sokord":["mamma","mor","mother","morsa","förälder"],"subject":"a simple adult figure with a small heart, warm color"},
-{"id":"pappa","namn":"Pappa","kategori":"manniskor","sokord":["pappa","far","father","farsa","förälder"],"subject":"a simple adult figure with a small star, blue"},
-{"id":"syskon","namn":"Syskon","kategori":"manniskor","sokord":["syskon","sibling","bror","syster","storebror","lillasyster"],"subject":"two simple child figures, one taller one shorter"},
-{"id":"mormor","namn":"Mormor","kategori":"manniskor","sokord":["mormor","farmor","grandmother","gammal","morförälder"],"subject":"a simple elderly figure with round glasses and a bun"},
-{"id":"morfar","namn":"Morfar","kategori":"manniskor","sokord":["morfar","farfar","grandfather","gammal","farförälder"],"subject":"a simple elderly figure with round glasses and a cap"},
-{"id":"assistent","namn":"Assistent","kategori":"manniskor","sokord":["assistent","personlig assistent","stöd","pedagog","resurs","helper"],"subject":"a simple adult figure with a helping hand extended"},
-{"id":"lakare","namn":"Läkare","kategori":"manniskor","sokord":["läkare","doctor","doktor","vård","läkarmottagning"],"subject":"a simple figure in a white coat with a small red cross"},
-{"id":"tandlakare","namn":"Tandläkare","kategori":"manniskor","sokord":["tandläkare","dentist","tand","tandvård"],"subject":"a simple figure with a big tooth and a small mirror tool"},
-{"id":"busschafor","namn":"Busschaufför","kategori":"manniskor","sokord":["busschaufför","chaufför","driver","buss","förare"],"subject":"a simple figure holding a steering wheel"},
-{"id":"kock","namn":"Kock","kategori":"manniskor","sokord":["kock","cook","chef","matpersonal","lunchpersonal"],"subject":"a simple figure with a chef hat and a spoon"},
-{"id":"familj","namn":"Familj","kategori":"manniskor","sokord":["familj","family","föräldrar","barn","hemma"],"subject":"two adult figures and one child figure together"},
-{"id":"bebis","namn":"Bebis","kategori":"manniskor","sokord":["bebis","baby","spädbarn","liten","bebisar"],"subject":"a simple swaddled baby with a round head"},
-{"id":"klassrum","namn":"Klassrum","kategori":"platser","sokord":["klassrum","classroom","sal","lektionssal","rum"],"subject":"a simple desk and chair with a small board behind"},
-{"id":"matsal","namn":"Matsal","kategori":"platser","sokord":["matsal","cafeteria","matrum","lunchrum","äta"],"subject":"a simple table with two chairs and a plate"},
-{"id":"gymnastiksal","namn":"Gymnastiksal","kategori":"platser","sokord":["gymnastiksal","gymnastik","idrottshall","sporthall","gym"],"subject":"a simple basketball hoop and a ball"},
-{"id":"skolgard","namn":"Skolgård","kategori":"platser","sokord":["skolgård","gård","ute","rastgård","playground","skola ute"],"subject":"a simple swing set and a small tree"},
-{"id":"hem","namn":"Hem","kategori":"platser","sokord":["hem","home","hus","bostad","hemma"],"subject":"a simple house with a heart on the door, warm color"},
-{"id":"kok","namn":"Kök","kategori":"platser","sokord":["kök","kitchen","matrum","laga mat"],"subject":"a simple stove with a pot and a cabinet"},
-{"id":"sovrum","namn":"Sovrum","kategori":"platser","sokord":["sovrum","bedroom","säng","sova","rum"],"subject":"a simple bed with a lamp beside it"},
-{"id":"badrum","namn":"Badrum","kategori":"platser","sokord":["badrum","bathroom","toalett","dusch","rum"],"subject":"a simple sink with a mirror and a towel"},
-{"id":"affar","namn":"Affär","kategori":"platser","sokord":["affär","shop","butik","mataffär","handla","store"],"subject":"a simple shopping bag and a small storefront awning"},
-{"id":"lekplats","namn":"Lekplats","kategori":"platser","sokord":["lekplats","playground","gunga","rutschkana","lek"],"subject":"a simple slide and a swing"},
-{"id":"skog","namn":"Skog","kategori":"platser","sokord":["skog","forest","träd","natur","ute","skogspromenad"],"subject":"two simple pine trees and a small mushroom"},
-{"id":"simhall","namn":"Simhall","kategori":"platser","sokord":["simhall","pool","simma","badhus","swimming"],"subject":"a simple swimming figure with two wave lines"},
-{"id":"sjukhus","namn":"Sjukhus","kategori":"platser","sokord":["sjukhus","hospital","vård","akut","klinik"],"subject":"a simple building with a red cross"},
-{"id":"buss","namn":"Buss","kategori":"platser","sokord":["buss","bus","skolbuss","åka buss","transport"],"subject":"a simple bus with two windows and wheels, yellow"},
-{"id":"bil","namn":"Bil","kategori":"platser","sokord":["bil","car","åka bil","skjuts","transport"],"subject":"a simple car with two wheels, blue"},
-{"id":"tag","namn":"Tåg","kategori":"platser","sokord":["tåg","train","transport","åka tåg","järnväg"],"subject":"a simple train engine with a wheel and a smoke curl"},
-{"id":"smorgas","namn":"Smörgås","kategori":"mat","sokord":["smörgås","sandwich","macka","bröd","ost","smör"],"subject":"a simple triangular sandwich with a filling line"},
-{"id":"mjolk","namn":"Mjölk","kategori":"mat","sokord":["mjölk","milk","dryck","dricka","mjölkglas"],"subject":"a simple milk carton and a glass"},
-{"id":"vatten","namn":"Vatten","kategori":"mat","sokord":["vatten","water","dryck","dricka","vattenglas"],"subject":"a simple glass of water with a drop"},
-{"id":"juice","namn":"Juice","kategori":"mat","sokord":["juice","juice","dryck","apelsinjuice","dricka"],"subject":"a simple juice box with a straw, orange"},
-{"id":"apple","namn":"Äpple","kategori":"mat","sokord":["äpple","apple","frukt","fruit","grönt äpple","rött äpple"],"subject":"a simple apple with a leaf and stem, red"},
-{"id":"banan","namn":"Banan","kategori":"mat","sokord":["banan","banana","frukt","fruit"],"subject":"a simple curved banana, yellow"},
-{"id":"apelsin","namn":"Apelsin","kategori":"mat","sokord":["apelsin","orange","frukt","citrus","fruit"],"subject":"a simple orange with a leaf and a segment line"},
-{"id":"morot","namn":"Morot","kategori":"mat","sokord":["morot","carrot","grönsak","vegetable","rotfrukt"],"subject":"a simple carrot with green top, orange"},
-{"id":"gurka","namn":"Gurka","kategori":"mat","sokord":["gurka","cucumber","grönsak","vegetable"],"subject":"a simple cucumber with a sliced round, green"},
-{"id":"tomat","namn":"Tomat","kategori":"mat","sokord":["tomat","tomato","grönsak","vegetable"],"subject":"a simple tomato with a green top, red"},
-{"id":"potatis","namn":"Potatis","kategori":"mat","sokord":["potatis","potato","grönsak","rotfrukt","potatismos"],"subject":"a simple potato with two dots, brown"},
-{"id":"ris","namn":"Ris","kategori":"mat","sokord":["ris","rice","mat","gryn","risgryn"],"subject":"a simple bowl of rice with a few grain marks"},
-{"id":"pasta","namn":"Pasta","kategori":"mat","sokord":["pasta","spaghetti","makaroner","mat","noodles"],"subject":"a simple plate of spaghetti with a fork twirl"},
-{"id":"pannkakor","namn":"Pannkakor","kategori":"mat","sokord":["pannkakor","pancake","pannkaka","mat","plättar"],"subject":"a stack of two simple pancakes with a berry on top"},
-{"id":"soppa","namn":"Soppa","kategori":"mat","sokord":["soppa","soup","mat","varm mat","skål"],"subject":"a simple bowl of soup with steam and a spoon"},
-{"id":"fisk","namn":"Fisk (mat)","kategori":"mat","sokord":["fisk","fish","mat","fiskpinnar","lax","torsk"],"subject":"a simple cooked fish fillet on a plate with a lemon slice"},
-{"id":"kyckling","namn":"Kyckling","kategori":"mat","sokord":["kyckling","chicken","mat","fågel","kycklingklubba"],"subject":"a simple chicken drumstick, brown"},
-{"id":"agg","namn":"Ägg","kategori":"mat","sokord":["ägg","egg","mat","frukost","kokt ägg","stekt ägg"],"subject":"a simple fried egg with a yellow yolk"},
-{"id":"korv","namn":"Korv","kategori":"mat","sokord":["korv","sausage","mat","varmkorv","korv med bröd"],"subject":"a simple sausage in a bun with a mustard zigzag"},
-{"id":"pizza","namn":"Pizza","kategori":"mat","sokord":["pizza","mat","pizzaslice","ost"],"subject":"a simple pizza slice with three round toppings"},
-{"id":"glass","namn":"Glass","kategori":"mat","sokord":["glass","ice cream","godis","efterrätt","glasspinne"],"subject":"a simple ice cream cone with one scoop, pink"},
-{"id":"kaka","namn":"Kaka","kategori":"mat","sokord":["kaka","cake","cookie","fika","bakelse","chokladkaka"],"subject":"a simple round cookie with three chocolate dots"},
-{"id":"bulle","namn":"Bulle","kategori":"mat","sokord":["bulle","kanelbulle","bun","fika","bröd"],"subject":"a simple cinnamon bun spiral, brown"},
-{"id":"flingor","namn":"Flingor","kategori":"mat","sokord":["flingor","cereal","frukost","müsli","cornflakes"],"subject":"a simple bowl of cereal with a spoon and a splash"},
-{"id":"grot","namn":"Gröt","kategori":"mat","sokord":["gröt","porridge","frukost","havregryn","grötfrukost"],"subject":"a simple bowl of porridge with steam and a spoon"},
-{"id":"yoghurt","namn":"Yoghurt","kategori":"mat","sokord":["yoghurt","yogurt","fil","frukost","mejeri"],"subject":"a simple yogurt cup with a spoon and a berry"},
-{"id":"kottbullar","namn":"Köttbullar","kategori":"mat","sokord":["köttbullar","meatballs","mat","kött","bullar"],"subject":"three simple meatballs on a plate with a small flag pick"},
-{"id":"tacos","namn":"Tacos","kategori":"mat","sokord":["tacos","taco","mat","fredagsmys","mexikanskt"],"subject":"a simple taco with filling, yellow shell"},
-{"id":"ost","namn":"Ost","kategori":"mat","sokord":["ost","cheese","mat","smörgås","ostskiva"],"subject":"a simple cheese wedge with two holes, yellow"},
-{"id":"brod","namn":"Bröd","kategori":"mat","sokord":["bröd","bread","limpa","mat","brödiskiva"],"subject":"a simple loaf of bread with two slice lines"},
-{"id":"saft","namn":"Saft","kategori":"mat","sokord":["saft","juice","dryck","dricka","blåbärssaft"],"subject":"a simple pitcher of red saft and a small glass"},
-{"id":"jordgubbar","namn":"Jordgubbar","kategori":"mat","sokord":["jordgubbar","jordgubbe","strawberry","frukt","bär"],"subject":"a simple strawberry with seeds and a green top, red"},
-{"id":"vindruvor","namn":"Vindruvor","kategori":"mat","sokord":["vindruvor","druvor","grapes","frukt","bär"],"subject":"a simple bunch of grapes with a leaf, purple"},
-{"id":"paron","namn":"Päron","kategori":"mat","sokord":["päron","pear","frukt","fruit"],"subject":"a simple pear with a stem and leaf, green"},
-{"id":"sallad","namn":"Sallad","kategori":"mat","sokord":["sallad","salad","grönsaker","mat","nyttig"],"subject":"a simple bowl of salad leaves with a tomato slice"},
-{"id":"bok","namn":"Bok","kategori":"foremal","sokord":["bok","book","läsa","bokpärm","lärobok"],"subject":"a simple closed book with a bookmark, blue"},
-{"id":"penna","namn":"Penna","kategori":"foremal","sokord":["penna","pencil","blyertspenna","skriva","pen"],"subject":"a simple pencil with an eraser tip, yellow"},
-{"id":"suddgummi","namn":"Suddgummi","kategori":"foremal","sokord":["suddgummi","eraser","sudda","gummi","radera"],"subject":"a simple eraser with a small crumb, pink"},
-{"id":"sax","namn":"Sax","kategori":"foremal","sokord":["sax","scissors","klippa","klippverktyg"],"subject":"a simple pair of scissors, red handles"},
-{"id":"lim","namn":"Lim","kategori":"foremal","sokord":["lim","glue","limstift","klistra","limpa"],"subject":"a simple glue stick with cap, purple"},
-{"id":"fargpennor","namn":"Färgpennor","kategori":"foremal","sokord":["färgpennor","kritor","färg","måla","rita","crayons"],"subject":"three simple crayons in red, blue and green"},
-{"id":"pensel","namn":"Pensel","kategori":"foremal","sokord":["pensel","brush","måla","borste","paintbrush"],"subject":"a simple paintbrush with blue paint on the tip"},
-{"id":"surfplatta","namn":"Surfplatta","kategori":"foremal","sokord":["surfplatta","platta","tablet","ipad","dator","skärm"],"subject":"a simple tablet with a rounded screen, grey"},
-{"id":"horlurar","namn":"Hörlurar","kategori":"foremal","sokord":["hörlurar","headphones","lurar","lyssna","musik","headset"],"subject":"simple over-ear headphones, blue"},
-{"id":"telefon","namn":"Telefon","kategori":"foremal","sokord":["telefon","phone","mobil","ringa","smartphone"],"subject":"a simple smartphone with a call icon on screen"},
-{"id":"klocka","namn":"Klocka","kategori":"foremal","sokord":["klocka","clock","tid","visare","väggklocka","time"],"subject":"a simple round wall clock with two hands"},
-{"id":"timer","namn":"Timer","kategori":"foremal","sokord":["timer","nedräkning","tid","vänta","time timer","minuter"],"subject":"a simple round timer with a colored wedge segment, red"},
-{"id":"kalender","namn":"Kalender","kategori":"foremal","sokord":["kalender","calendar","datum","dag","månad","schema"],"subject":"a simple calendar page with a grid and one marked day"},
-{"id":"matlada","namn":"Matlåda","kategori":"foremal","sokord":["matlåda","lunchlåda","lunch","mat","låda","lunchbox"],"subject":"a simple lunch box with a handle and a small apple sticker"},
-{"id":"vattenflaska","namn":"Vattenflaska","kategori":"foremal","sokord":["vattenflaska","flaska","vatten","dricka","bottle"],"subject":"a simple water bottle with a cap, blue"},
-{"id":"fotboll","namn":"Fotboll","kategori":"foremal","sokord":["fotboll","football","soccer","boll","sport","fotbollsmål"],"subject":"a simple soccer ball with pentagon patches"},
-{"id":"hopprep","namn":"Hopprep","kategori":"foremal","sokord":["hopprep","jump rope","hoppa","rep","lek","skipping"],"subject":"a simple jump rope with two handles in a curve"},
-{"id":"gunga","namn":"Gunga","kategori":"foremal","sokord":["gunga","swing","gunga","lek","lekplats"],"subject":"a simple swing seat hanging from two ropes"},
-{"id":"rutschkana","namn":"Rutschkana","kategori":"foremal","sokord":["rutschkana","slide","rutsch","lek","lekplats"],"subject":"a simple playground slide with a ladder"},
-{"id":"cykel","namn":"Cykel","kategori":"foremal","sokord":["cykel","bike","bicycle","cykla","hjälm"],"subject":"a simple bicycle with two wheels, red"},
-{"id":"hjalm","namn":"Hjälm","kategori":"foremal","sokord":["hjälm","helmet","cykelhjälm","skydd","säkerhet"],"subject":"a simple bike helmet with a strap, green"},
-{"id":"gitarr","namn":"Gitarr","kategori":"foremal","sokord":["gitarr","guitar","instrument","musik","spela"],"subject":"a simple acoustic guitar, brown"},
-{"id":"piano","namn":"Piano","kategori":"foremal","sokord":["piano","keyboard","instrument","musik","spela","tangenter"],"subject":"a simple piano keyboard with a few black keys"},
-{"id":"trummor","namn":"Trummor","kategori":"foremal","sokord":["trummor","drums","instrument","musik","trumma","slagverk"],"subject":"a simple drum with two drumsticks"},
-{"id":"hammare","namn":"Hammare","kategori":"foremal","sokord":["hammare","hammer","verktyg","slöjd","spika"],"subject":"a simple hammer with a wooden handle"},
-{"id":"sag","namn":"Såg","kategori":"foremal","sokord":["såg","saw","verktyg","slöjd","såga","trä"],"subject":"a simple hand saw with teeth"},
-{"id":"symaskin","namn":"Symaskin","kategori":"foremal","sokord":["symaskin","sewing machine","sy","slöjd","textil"],"subject":"a simple sewing machine silhouette"},
-{"id":"lera","namn":"Lera","kategori":"foremal","sokord":["lera","clay","forma","slöjd","modellera","keramik"],"subject":"a simple lump of clay being shaped by two hands"},
-{"id":"pussel","namn":"Pussel","kategori":"foremal","sokord":["pussel","puzzle","bitar","lega","problem"],"subject":"two simple interlocking puzzle pieces, blue and green"},
-{"id":"lego","namn":"Lego","kategori":"foremal","sokord":["lego","klossar","bygga","bygklossar","blocks","konstruktion"],"subject":"three simple stacked building blocks with studs, red blue yellow"},
-{"id":"klossar","namn":"Klossar","kategori":"foremal","sokord":["klossar","block","bygga","träklossar","stapla"],"subject":"a simple tower of three wooden blocks"},
-{"id":"kortspel","namn":"Kortspel","kategori":"foremal","sokord":["kortspel","kort","cards","spel","memory","kortlek"],"subject":"two simple playing cards fanned, one with a star"},
-{"id":"boll","namn":"Boll","kategori":"foremal","sokord":["boll","ball","lek","kasta","fånga","sport"],"subject":"a simple round ball with a curved stripe, red"},
-{"id":"present","namn":"Present","kategori":"foremal","sokord":["present","gift","paket","födelsedag","överraskning"],"subject":"a simple wrapped gift box with a ribbon bow"},
-{"id":"ballong","namn":"Ballong","kategori":"foremal","sokord":["ballong","balloon","kalas","födelsedag","fest"],"subject":"a simple balloon on a string, red"},
-{"id":"parlor","namn":"Pärlor","kategori":"foremal","sokord":["pärlor","beads","pyssel","slöjd","träda","halsband"],"subject":"a simple string of beads in a curve, colorful"},
-{"id":"garn","namn":"Garn","kategori":"foremal","sokord":["garn","yarn","sticka","virka","slöjd","tråd"],"subject":"a simple ball of yarn with a loose thread and a knitting needle"},
-{"id":"skruvmejsel","namn":"Skruvmejsel","kategori":"foremal","sokord":["skruvmejsel","screwdriver","verktyg","skruva","teknik"],"subject":"a simple screwdriver with a red handle"},
-{"id":"mikrofon","namn":"Mikrofon","kategori":"foremal","sokord":["mikrofon","microphone","sjunga","sång","röst","mic"],"subject":"a simple handheld microphone with a round grille"},
-{"id":"hund","namn":"Hund","kategori":"djur","sokord":["hund","dog","valp","djur","pet","vovve"],"subject":"a simple sitting dog with a wagging tail, brown"},
-{"id":"katt","namn":"Katt","kategori":"djur","sokord":["katt","cat","kisse","djur","pet","kattunge"],"subject":"a simple sitting cat with a curved tail, grey"},
-{"id":"hast","namn":"Häst","kategori":"djur","sokord":["häst","horse","ponny","djur","rida","hästar"],"subject":"a simple horse head and neck with a mane, brown"},
-{"id":"kanin","namn":"Kanin","kategori":"djur","sokord":["kanin","rabbit","bunny","djur","pet","kaniner"],"subject":"a simple rabbit with long ears, white and grey"},
-{"id":"fagel","namn":"Fågel","kategori":"djur","sokord":["fågel","bird","djur","fåglar","vingar"],"subject":"a simple round bird with a wing and beak, blue"},
-{"id":"ko","namn":"Ko","kategori":"djur","sokord":["ko","cow","djur","bondgård","kor","mjölk"],"subject":"a simple cow head with horns and spots"},
-{"id":"gris","namn":"Gris","kategori":"djur","sokord":["gris","pig","djur","bondgård","grisar","knorr"],"subject":"a simple round pig with a snout and curly tail, pink"},
-{"id":"far_djur","namn":"Får","kategori":"djur","sokord":["får","sheep","djur","bondgård","ull","lamm"],"subject":"a simple fluffy sheep with a dark face"},
-{"id":"alg","namn":"Älg","kategori":"djur","sokord":["älg","moose","elk","djur","skog","älgar"],"subject":"a simple moose head with broad antlers, brown"},
-{"id":"rav","namn":"Räv","kategori":"djur","sokord":["räv","fox","djur","skog","rävar"],"subject":"a simple fox with a bushy tail, orange"},
-{"id":"ekorre","namn":"Ekorre","kategori":"djur","sokord":["ekorre","squirrel","djur","skog","ekorrar","nöt"],"subject":"a simple squirrel holding an acorn, red-brown"},
-{"id":"igelkott","namn":"Igelkott","kategori":"djur","sokord":["igelkott","hedgehog","djur","taggar","igelkottar"],"subject":"a simple hedgehog with soft spikes, brown"},
-{"id":"bi","namn":"Bi","kategori":"djur","sokord":["bi","bee","insekt","djur","bin","honung"],"subject":"a simple bee with stripes and small wings, yellow"},
-{"id":"fjaril","namn":"Fjäril","kategori":"djur","sokord":["fjäril","butterfly","insekt","djur","fjärilar","vingar"],"subject":"a simple butterfly with symmetric wings, blue and yellow"},
-{"id":"spindel","namn":"Spindel","kategori":"djur","sokord":["spindel","spider","insekt","djur","nät","spindlar"],"subject":"a simple round spider with eight legs and a small web corner"},
-{"id":"groda","namn":"Groda","kategori":"djur","sokord":["groda","frog","djur","grodor","hoppa","damm"],"subject":"a simple sitting frog with big eyes, green"},
-{"id":"trad","namn":"Träd","kategori":"djur","sokord":["träd","tree","natur","skog","växt","trädgård"],"subject":"a simple round-crown tree with a trunk, green"},
-{"id":"blomma","namn":"Blomma","kategori":"djur","sokord":["blomma","flower","natur","växt","blommor","ros"],"subject":"a simple flower with five petals and a stem, red and yellow"},
-{"id":"sol","namn":"Sol","kategori":"djur","sokord":["sol","sun","väder","solsken","varmt","soligt"],"subject":"a simple sun with a round face and short rays, yellow"},
-{"id":"regn","namn":"Regn","kategori":"djur","sokord":["regn","rain","väder","regna","paraply","regnigt"],"subject":"a simple cloud with three rain drops, blue"},
-{"id":"sno","namn":"Snö","kategori":"djur","sokord":["snö","snow","väder","snöa","vinter","snöflinga","snöigt"],"subject":"a simple snowflake with six arms, pale blue"},
-{"id":"moln","namn":"Moln","kategori":"djur","sokord":["moln","cloud","väder","molnigt","himmel"],"subject":"a simple rounded cloud, grey and white"},
-{"id":"vind","namn":"Vind","kategori":"djur","sokord":["vind","wind","väder","blåst","blåsa","vindigt"],"subject":"two simple curved wind swirl lines with a small leaf"},
-{"id":"aska","namn":"Åska","kategori":"djur","sokord":["åska","thunder","väder","blixt","storm","åskväder"],"subject":"a simple cloud with a lightning bolt, grey and yellow"},
-{"id":"regnbage","namn":"Regnbåge","kategori":"djur","sokord":["regnbåge","rainbow","väder","färger","regn","sol"],"subject":"a simple rainbow arc with three color bands and a small cloud"},
-{"id":"mane","namn":"Måne","kategori":"djur","sokord":["måne","moon","natt","kväll","himlen","månsken"],"subject":"a simple crescent moon with a small star, yellow"},
-{"id":"stjarna","namn":"Stjärna","kategori":"djur","sokord":["stjärna","star","natt","himlen","stjärnor","belöning"],"subject":"a simple five-pointed star, yellow"},
-{"id":"snigel","namn":"Snigel","kategori":"djur","sokord":["snigel","snail","djur","krypa","sniglar","skal"],"subject":"a simple snail with a spiral shell, brown"},
-{"id":"myra","namn":"Myra","kategori":"djur","sokord":["myra","ant","insekt","djur","myror","stack"],"subject":"a simple ant with six legs and antennae, dark"},
-{"id":"orm","namn":"Orm","kategori":"djur","sokord":["orm","snake","djur","kräldjur","ormar","ringla"],"subject":"a simple coiled snake with a small tongue, green"},
-{"id":"fisk_djur","namn":"Fisk","kategori":"djur","sokord":["fisk","fish","djur","fiskar","simma","akvarium","guldfisk"],"subject":"a simple fish with a tail and a bubble, orange"},
-{"id":"morgon","namn":"Morgon","kategori":"tid","sokord":["morgon","morning","frukost","dag börjar","morgonrutin"],"subject":"a simple sun rising over a horizon line with an up arrow, yellow"},
-{"id":"kvall","namn":"Kväll","kategori":"tid","sokord":["kväll","evening","natt","dag slut","kvällsrutin"],"subject":"a simple sun setting over a horizon line with a down arrow, orange"},
-{"id":"natt","namn":"Natt","kategori":"tid","sokord":["natt","night","sova","mörkt","nattning"],"subject":"a simple crescent moon and two stars on a dark rounded square"},
-{"id":"idag","namn":"Idag","kategori":"tid","sokord":["idag","today","nu","denna dag","aktuellt"],"subject":"a simple calendar page with a big dot on today and a small sun"},
-{"id":"imorgon","namn":"Imorgon","kategori":"tid","sokord":["imorgon","tomorrow","nästa dag","framtiden","imorrn"],"subject":"a simple calendar page with an arrow pointing to the next day"},
-{"id":"igar","namn":"Igår","kategori":"tid","sokord":["igår","yesterday","förra dagen","då","tidigare"],"subject":"a simple calendar page with an arrow pointing back to the previous day"},
-{"id":"helg","namn":"Helg","kategori":"tid","sokord":["helg","weekend","lördag","söndag","ledig","lov"],"subject":"a simple calendar page with two marked days and a small star"},
-{"id":"sommar","namn":"Sommar","kategori":"tid","sokord":["sommar","summer","årstid","varmt","sol","sommarlov"],"subject":"a simple bright sun and a small beach ball"},
-{"id":"vinter","namn":"Vinter","kategori":"tid","sokord":["vinter","winter","årstid","kallt","snö","vinterlov"],"subject":"a simple snowflake and a small mitten"},
-{"id":"host","namn":"Höst","kategori":"tid","sokord":["höst","autumn","fall","årstid","löv","hostlov"],"subject":"a simple falling leaf in orange and a small wind swirl"},
-{"id":"var","namn":"Vår","kategori":"tid","sokord":["vår","spring","årstid","blommor","grönt","varlov"],"subject":"a simple flower sprouting with two green leaves"}
+ {
+  "id": "musik",
+  "namn": "Musik",
+  "kategori": "skola",
+  "sokord": [
+   "musik",
+   "sjunga",
+   "sång",
+   "music",
+   "rytm",
+   "instrument"
+  ],
+  "subject": "a single musical note with a rounded head and a flag, blue"
+ },
+ {
+  "id": "bild",
+  "namn": "Bild",
+  "kategori": "skola",
+  "sokord": [
+   "bild",
+   "måla",
+   "rita",
+   "art",
+   "konst",
+   "teckna"
+  ],
+  "subject": "an artist palette with three paint dots and one paintbrush"
+ },
+ {
+  "id": "svenska",
+  "namn": "Svenska",
+  "kategori": "skola",
+  "sokord": [
+   "svenska",
+   "läsa",
+   "bok",
+   "swedish",
+   "språk",
+   "läsning"
+  ],
+  "subject": "an open book with a few simple line marks on the pages"
+ },
+ {
+  "id": "matematik",
+  "namn": "Matematik",
+  "kategori": "skola",
+  "sokord": [
+   "matematik",
+   "matte",
+   "räkna",
+   "math",
+   "siffror",
+   "tal"
+  ],
+  "subject": "a plus sign and an equals sign made of thick rounded bars, blue and green"
+ },
+ {
+  "id": "engelska",
+  "namn": "Engelska",
+  "kategori": "skola",
+  "sokord": [
+   "engelska",
+   "english",
+   "språk",
+   "england"
+  ],
+  "subject": "a speech bubble with a small star inside, blue"
+ },
+ {
+  "id": "no",
+  "namn": "NO",
+  "kategori": "skola",
+  "sokord": [
+   "no",
+   "naturkunskap",
+   "natur",
+   "vetenskap",
+   "experiment",
+   "science"
+  ],
+  "subject": "a simple laboratory flask with green liquid and two bubbles"
+ },
+ {
+  "id": "so",
+  "namn": "SO",
+  "kategori": "skola",
+  "sokord": [
+   "so",
+   "samhällskunskap",
+   "geografi",
+   "historia",
+   "samhälle",
+   "jordglob"
+  ],
+  "subject": "a simple globe on a small stand, blue and green"
+ },
+ {
+  "id": "idrott",
+  "namn": "Idrott",
+  "kategori": "skola",
+  "sokord": [
+   "idrott",
+   "gymnastik",
+   "sport",
+   "pe",
+   "rörelse",
+   "träna"
+  ],
+  "subject": "a simple running stick figure with round head, green"
+ },
+ {
+  "id": "traslojd",
+  "namn": "Träslöjd",
+  "kategori": "skola",
+  "sokord": [
+   "träslöjd",
+   "slöjd",
+   "trä",
+   "woodwork",
+   "snickra",
+   "hammare"
+  ],
+  "subject": "a hammer and a small wooden plank, brown and grey"
+ },
+ {
+  "id": "syslojd",
+  "namn": "Syslöjd",
+  "kategori": "skola",
+  "sokord": [
+   "syslöjd",
+   "slöjd",
+   "sy",
+   "textil",
+   "tyg",
+   "nål",
+   "tråd"
+  ],
+  "subject": "a needle with a looping thread and a small button"
+ },
+ {
+  "id": "teknik",
+  "namn": "Teknik",
+  "kategori": "skola",
+  "sokord": [
+   "teknik",
+   "bygga",
+   "konstruktion",
+   "teknologi",
+   "kugghjul"
+  ],
+  "subject": "two interlocking simple gears, grey and blue"
+ },
+ {
+  "id": "hemkunskap",
+  "namn": "Hemkunskap",
+  "kategori": "skola",
+  "sokord": [
+   "hemkunskap",
+   "laga mat",
+   "matlagning",
+   "kök",
+   "baka"
+  ],
+  "subject": "a cooking pot with a lid and two steam curls"
+ },
+ {
+  "id": "samling",
+  "namn": "Samling",
+  "kategori": "skola",
+  "sokord": [
+   "samling",
+   "morgonsamling",
+   "ring",
+   "möte",
+   "tillsammans",
+   "grupp"
+  ],
+  "subject": "three simple round-headed figures standing together in a small group"
+ },
+ {
+  "id": "rast",
+  "namn": "Rast",
+  "kategori": "skola",
+  "sokord": [
+   "rast",
+   "paus",
+   "break",
+   "lek",
+   "ute",
+   "friminut"
+  ],
+  "subject": "a simple bouncing ball with two motion arcs, red"
+ },
+ {
+  "id": "langrast",
+  "namn": "Långrast",
+  "kategori": "skola",
+  "sokord": [
+   "långrast",
+   "lång rast",
+   "stor rast",
+   "lunchrast",
+   "ute"
+  ],
+  "subject": "a ball and a jump rope together, red and blue"
+ },
+ {
+  "id": "friluftsdag",
+  "namn": "Friluftsdag",
+  "kategori": "skola",
+  "sokord": [
+   "friluftsdag",
+   "utflykt",
+   "skog",
+   "ute dag",
+   "excursion"
+  ],
+  "subject": "a simple pine tree and a small sun, green and yellow"
+ },
+ {
+  "id": "bibliotek",
+  "namn": "Bibliotek",
+  "kategori": "skola",
+  "sokord": [
+   "bibliotek",
+   "böcker",
+   "läsa",
+   "library",
+   "bokhylla"
+  ],
+  "subject": "three upright books on a simple shelf"
+ },
+ {
+  "id": "dator",
+  "namn": "Dator",
+  "kategori": "skola",
+  "sokord": [
+   "dator",
+   "computer",
+   "skärm",
+   "digitalt",
+   "it"
+  ],
+  "subject": "a simple laptop computer, grey and blue screen"
+ },
+ {
+  "id": "lasa",
+  "namn": "Läsa",
+  "kategori": "skola",
+  "sokord": [
+   "läsa",
+   "läsning",
+   "bok",
+   "read",
+   "läxa"
+  ],
+  "subject": "an open book with a simple eye above it"
+ },
+ {
+  "id": "skriva",
+  "namn": "Skriva",
+  "kategori": "skola",
+  "sokord": [
+   "skriva",
+   "skrivning",
+   "penna",
+   "write",
+   "skriv"
+  ],
+  "subject": "a pencil writing a simple wavy line on paper"
+ },
+ {
+  "id": "rita",
+  "namn": "Rita",
+  "kategori": "skola",
+  "sokord": [
+   "rita",
+   "teckna",
+   "draw",
+   "penna",
+   "krita"
+  ],
+  "subject": "a crayon drawing a simple house outline"
+ },
+ {
+  "id": "mala",
+  "namn": "Måla",
+  "kategori": "skola",
+  "sokord": [
+   "måla",
+   "paint",
+   "pensel",
+   "färg"
+  ],
+  "subject": "a paintbrush with a blue paint stroke"
+ },
+ {
+  "id": "klippa",
+  "namn": "Klippa",
+  "kategori": "skola",
+  "sokord": [
+   "klippa",
+   "sax",
+   "cut",
+   "klipp"
+  ],
+  "subject": "open scissors cutting a dashed line"
+ },
+ {
+  "id": "klistra",
+  "namn": "Klistra",
+  "kategori": "skola",
+  "sokord": [
+   "klistra",
+   "lim",
+   "glue",
+   "paste"
+  ],
+  "subject": "a glue stick with a small paper piece"
+ },
+ {
+  "id": "sjunga",
+  "namn": "Sjunga",
+  "kategori": "skola",
+  "sokord": [
+   "sjunga",
+   "sång",
+   "sing",
+   "song",
+   "musik",
+   "röst"
+  ],
+  "subject": "a simple microphone with two small music notes"
+ },
+ {
+  "id": "laxa",
+  "namn": "Läxa",
+  "kategori": "skola",
+  "sokord": [
+   "läxa",
+   "hemläxa",
+   "homework",
+   "läsa hemma",
+   "uppgift"
+  ],
+  "subject": "a small house and an open book together"
+ },
+ {
+  "id": "prov",
+  "namn": "Prov",
+  "kategori": "skola",
+  "sokord": [
+   "prov",
+   "test",
+   "examen",
+   "quiz",
+   "skrivning"
+  ],
+  "subject": "a paper sheet with a big check mark and a pencil"
+ },
+ {
+  "id": "vakna",
+  "namn": "Vakna",
+  "kategori": "vardag",
+  "sokord": [
+   "vakna",
+   "wake",
+   "morgon",
+   "upp",
+   "vaknar"
+  ],
+  "subject": "a simple alarm clock ringing with two small arcs, yellow"
+ },
+ {
+  "id": "frukost",
+  "namn": "Frukost",
+  "kategori": "vardag",
+  "sokord": [
+   "frukost",
+   "breakfast",
+   "morgonmat",
+   "äta morgon",
+   "flingor"
+  ],
+  "subject": "a bowl with a spoon and a small sun above"
+ },
+ {
+  "id": "lunch",
+  "namn": "Lunch",
+  "kategori": "vardag",
+  "sokord": [
+   "lunch",
+   "middag i skolan",
+   "lunchtid",
+   "mat",
+   "lunchlåda"
+  ],
+  "subject": "a plate with a fork and knife on each side"
+ },
+ {
+  "id": "middag",
+  "namn": "Middag",
+  "kategori": "vardag",
+  "sokord": [
+   "middag",
+   "dinner",
+   "kvällsmat",
+   "äta kväll"
+  ],
+  "subject": "a plate with food and a small moon above"
+ },
+ {
+  "id": "mellanmal",
+  "namn": "Mellanmål",
+  "kategori": "vardag",
+  "sokord": [
+   "mellanmål",
+   "snack",
+   "fruktstund",
+   "äta mellan"
+  ],
+  "subject": "an apple and a small cup together"
+ },
+ {
+  "id": "ata",
+  "namn": "Äta",
+  "kategori": "vardag",
+  "sokord": [
+   "äta",
+   "eat",
+   "mat",
+   "måltid",
+   "tugga"
+  ],
+  "subject": "a simple open mouth with a fork approaching, or a fork and spoon crossed"
+ },
+ {
+  "id": "dricka",
+  "namn": "Dricka",
+  "kategori": "vardag",
+  "sokord": [
+   "dricka",
+   "drink",
+   "vatten",
+   "saft",
+   "dryck"
+  ],
+  "subject": "a simple cup with a straw and a small water drop"
+ },
+ {
+  "id": "borsta_tander",
+  "namn": "Borsta tänder",
+  "kategori": "vardag",
+  "sokord": [
+   "borsta tänder",
+   "tandborste",
+   "tänder",
+   "tandhygien",
+   "brush teeth"
+  ],
+  "subject": "a toothbrush with a small tooth and sparkle"
+ },
+ {
+  "id": "tvatta_hander",
+  "namn": "Tvätta händer",
+  "kategori": "vardag",
+  "sokord": [
+   "tvätta händer",
+   "handtvätt",
+   "hygien",
+   "soap",
+   "tvål",
+   "händer"
+  ],
+  "subject": "two simple hands under a water drop with soap bubbles"
+ },
+ {
+  "id": "tvatta_ansiktet",
+  "namn": "Tvätta ansiktet",
+  "kategori": "vardag",
+  "sokord": [
+   "tvätta ansiktet",
+   "ansikte",
+   "hygien",
+   "tvätt"
+  ],
+  "subject": "a simple round face with water drops and a small cloth"
+ },
+ {
+  "id": "dusch",
+  "namn": "Dusch",
+  "kategori": "vardag",
+  "sokord": [
+   "dusch",
+   "shower",
+   "tvätta",
+   "bada",
+   "duscha"
+  ],
+  "subject": "a shower head with three water drops"
+ },
+ {
+  "id": "bada",
+  "namn": "Bada",
+  "kategori": "vardag",
+  "sokord": [
+   "bada",
+   "bad",
+   "bathtub",
+   "bath",
+   "tvätta"
+  ],
+  "subject": "a simple bathtub with bubbles"
+ },
+ {
+  "id": "toalett",
+  "namn": "Toalett",
+  "kategori": "vardag",
+  "sokord": [
+   "toalett",
+   "toa",
+   "wc",
+   "kissa",
+   "bajsa",
+   "toalettbesök"
+  ],
+  "subject": "a simple toilet bowl, white and grey"
+ },
+ {
+  "id": "kla_pa",
+  "namn": "Klä på sig",
+  "kategori": "vardag",
+  "sokord": [
+   "klä på sig",
+   "klä på",
+   "kläder",
+   "på med kläder",
+   "dress"
+  ],
+  "subject": "a simple t-shirt with an upward arrow"
+ },
+ {
+  "id": "kla_av",
+  "namn": "Klä av sig",
+  "kategori": "vardag",
+  "sokord": [
+   "klä av sig",
+   "klä av",
+   "av med kläder",
+   "undress"
+  ],
+  "subject": "a simple t-shirt with a downward arrow"
+ },
+ {
+  "id": "jacka",
+  "namn": "Jacka",
+  "kategori": "vardag",
+  "sokord": [
+   "jacka",
+   "ytterkläder",
+   "coat",
+   "jacka på",
+   "rock"
+  ],
+  "subject": "a simple winter jacket with a zipper, blue"
+ },
+ {
+  "id": "skor",
+  "namn": "Skor",
+  "kategori": "vardag",
+  "sokord": [
+   "skor",
+   "shoes",
+   "sneakers",
+   "skor på",
+   "fötter"
+  ],
+  "subject": "a pair of simple shoes, red"
+ },
+ {
+  "id": "ryggsack",
+  "namn": "Ryggsäck",
+  "kategori": "vardag",
+  "sokord": [
+   "ryggsäck",
+   "väska",
+   "backpack",
+   "skolväska",
+   "bag"
+  ],
+  "subject": "a simple backpack with two straps, green"
+ },
+ {
+  "id": "packa",
+  "namn": "Packa",
+  "kategori": "vardag",
+  "sokord": [
+   "packa",
+   "packa väskan",
+   "ryggsäck",
+   "förbereda"
+  ],
+  "subject": "an open backpack with a book going into it"
+ },
+ {
+  "id": "sova",
+  "namn": "Sova",
+  "kategori": "vardag",
+  "sokord": [
+   "sova",
+   "sov",
+   "sleep",
+   "natt",
+   "säng",
+   "lägga sig"
+  ],
+  "subject": "a simple bed with a pillow and a small moon"
+ },
+ {
+  "id": "vila",
+  "namn": "Vila",
+  "kategori": "vardag",
+  "sokord": [
+   "vila",
+   "rest",
+   "paus",
+   "lugn stund",
+   "återhämtning"
+  ],
+  "subject": "a simple reclining figure with closed eyes and a small leaf"
+ },
+ {
+  "id": "paus",
+  "namn": "Paus",
+  "kategori": "vardag",
+  "sokord": [
+   "paus",
+   "pause",
+   "break",
+   "stopp",
+   "vila",
+   "timeout"
+  ],
+  "subject": "a pause sign: two thick rounded vertical bars, blue"
+ },
+ {
+  "id": "laga_mat",
+  "namn": "Laga mat",
+  "kategori": "vardag",
+  "sokord": [
+   "laga mat",
+   "matlagning",
+   "cook",
+   "laga",
+   "kök"
+  ],
+  "subject": "a frying pan with a simple egg and steam"
+ },
+ {
+  "id": "baka",
+  "namn": "Baka",
+  "kategori": "vardag",
+  "sokord": [
+   "baka",
+   "baking",
+   "bröd",
+   "deg",
+   "kaka"
+  ],
+  "subject": "a simple loaf of bread and a rolling pin"
+ },
+ {
+  "id": "diska",
+  "namn": "Diska",
+  "kategori": "vardag",
+  "sokord": [
+   "diska",
+   "disk",
+   "dishes",
+   "tvätta tallrikar"
+  ],
+  "subject": "a plate with a sponge and bubbles"
+ },
+ {
+  "id": "stada",
+  "namn": "Städa",
+  "kategori": "vardag",
+  "sokord": [
+   "städa",
+   "clean",
+   "städning",
+   "sopa",
+   "städ"
+  ],
+  "subject": "a simple broom with two dust specks"
+ },
+ {
+  "id": "plocka_undan",
+  "namn": "Plocka undan",
+  "kategori": "vardag",
+  "sokord": [
+   "plocka undan",
+   "plocka",
+   "rensa",
+   "ordning",
+   "städa undan"
+  ],
+  "subject": "a simple box with a toy block going into it and a down arrow"
+ },
+ {
+  "id": "borsta_haret",
+  "namn": "Borsta håret",
+  "kategori": "vardag",
+  "sokord": [
+   "borsta håret",
+   "hår",
+   "kam",
+   "borste",
+   "hair"
+  ],
+  "subject": "a simple hairbrush with a few hair strands"
+ },
+ {
+  "id": "vanta",
+  "namn": "Vänta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vänta",
+   "wait",
+   "väntan",
+   "dröj",
+   "stanna kvar"
+  ],
+  "subject": "a simple hourglass with sand, yellow and blue"
+ },
+ {
+  "id": "tyst",
+  "namn": "Tyst",
+  "kategori": "instruktioner",
+  "sokord": [
+   "tyst",
+   "quiet",
+   "shh",
+   "tystnad",
+   "hysch",
+   "finger på läpparna"
+  ],
+  "subject": "a simple face with one finger over the lips, shushing"
+ },
+ {
+  "id": "lyssna",
+  "namn": "Lyssna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lyssna",
+   "listen",
+   "hör",
+   "öron",
+   "uppmärksam"
+  ],
+  "subject": "a simple ear with two small sound arcs"
+ },
+ {
+  "id": "titta",
+  "namn": "Titta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "titta",
+   "look",
+   "se",
+   "ögon",
+   "kolla"
+  ],
+  "subject": "a simple open eye with a small sparkle"
+ },
+ {
+  "id": "racka_upp",
+  "namn": "Räcka upp handen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "räcka upp handen",
+   "räck upp",
+   "hand",
+   "raise hand",
+   "fråga"
+  ],
+  "subject": "a simple figure with one arm raised high"
+ },
+ {
+  "id": "klappa_hander",
+  "namn": "Klappa händerna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "klappa händerna",
+   "klappa",
+   "applåd",
+   "clap",
+   "händer"
+  ],
+  "subject": "two simple open hands facing each other with palms together in a clap, front view, very simple"
+ },
+ {
+  "id": "sitt_ner",
+  "namn": "Sitt ner",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sitt ner",
+   "sitta",
+   "sit",
+   "sitt",
+   "stol"
+  ],
+  "subject": "a simple figure sitting on a chair, with a down arrow"
+ },
+ {
+  "id": "sta_upp",
+  "namn": "Stå upp",
+  "kategori": "instruktioner",
+  "sokord": [
+   "stå upp",
+   "stå",
+   "stand",
+   "res dig",
+   "upp"
+  ],
+  "subject": "a simple standing figure with an up arrow"
+ },
+ {
+  "id": "koa",
+  "namn": "Köa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "köa",
+   "kö",
+   "queue",
+   "line",
+   "stå i kö",
+   "rad"
+  ],
+  "subject": "three simple figures standing in a line one after another"
+ },
+ {
+  "id": "dela_med_sig",
+  "namn": "Dela med sig",
+  "kategori": "instruktioner",
+  "sokord": [
+   "dela med sig",
+   "dela",
+   "share",
+   "ge",
+   " dela"
+  ],
+  "subject": "two simple hands, one passing a round red apple to the other, front view, very simple"
+ },
+ {
+  "id": "hjalpa",
+  "namn": "Hjälpa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "hjälpa",
+   "hjälp",
+   "help",
+   "stötta",
+   "assist"
+  ],
+  "subject": "two simple hands, one lifting the other up"
+ },
+ {
+  "id": "fraga",
+  "namn": "Fråga",
+  "kategori": "instruktioner",
+  "sokord": [
+   "fråga",
+   "question",
+   "ask",
+   "fundera",
+   "?"
+  ],
+  "subject": "a speech bubble with a big question mark inside"
+ },
+ {
+  "id": "hamta",
+  "namn": "Hämta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "hämta",
+   "fetch",
+   "get",
+   "ta",
+   "hämta något"
+  ],
+  "subject": "a simple hand reaching toward a small box with an arrow"
+ },
+ {
+  "id": "lamna",
+  "namn": "Lämna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lämna",
+   "leave",
+   "ge tillbaka",
+   "lämna in",
+   "drop off"
+  ],
+  "subject": "a simple hand placing a paper into a tray with a down arrow"
+ },
+ {
+  "id": "oppna",
+  "namn": "Öppna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "öppna",
+   "open",
+   "öppna dörren",
+   "öppna boken"
+  ],
+  "subject": "a simple door opening with a curved arrow"
+ },
+ {
+  "id": "stang",
+  "namn": "Stäng",
+  "kategori": "instruktioner",
+  "sokord": [
+   "stäng",
+   "close",
+   "stänga",
+   "stäng dörren"
+  ],
+  "subject": "a simple closed door with a small latch"
+ },
+ {
+  "id": "borja",
+  "namn": "Börja",
+  "kategori": "instruktioner",
+  "sokord": [
+   "börja",
+   "start",
+   "starta",
+   "begin",
+   "kör igång"
+  ],
+  "subject": "a simple green play button: one rounded triangle pointing right, centered, no text"
+ },
+ {
+  "id": "klar",
+  "namn": "Klar",
+  "kategori": "instruktioner",
+  "sokord": [
+   "klar",
+   "done",
+   "färdig",
+   "slut",
+   "finished",
+   "klart"
+  ],
+  "subject": "a big green check mark inside a rounded square"
+ },
+ {
+  "id": "forst_sedan",
+  "namn": "Först–sedan",
+  "kategori": "instruktioner",
+  "sokord": [
+   "först sedan",
+   "först",
+   "sedan",
+   "first then",
+   "ordning",
+   "sekvens"
+  ],
+  "subject": "two rounded squares left and right connected by a thick arrow, left blue right green"
+ },
+ {
+  "id": "ga",
+  "namn": "Gå",
+  "kategori": "instruktioner",
+  "sokord": [
+   "gå",
+   "walk",
+   "gående",
+   "promenad"
+  ],
+  "subject": "a simple walking stick figure with round head"
+ },
+ {
+  "id": "spring",
+  "namn": "Springa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "springa",
+   "run",
+   "spring",
+   "jogga"
+  ],
+  "subject": "a simple running stick figure with motion lines"
+ },
+ {
+  "id": "stanna",
+  "namn": "Stanna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "stanna",
+   "stop",
+   "stopp",
+   "halt",
+   "stå still"
+  ],
+  "subject": "a simple stop hand, palm forward, red"
+ },
+ {
+  "id": "vinka",
+  "namn": "Vinka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vinka",
+   "wave",
+   "hej",
+   "hejdå",
+   "hälsa"
+  ],
+  "subject": "a simple open hand waving with two small arcs"
+ },
+ {
+  "id": "kram",
+  "namn": "Kram",
+  "kategori": "instruktioner",
+  "sokord": [
+   "kram",
+   "hug",
+   "krama",
+   "hugga",
+   "närhet"
+  ],
+  "subject": "two simple figures hugging"
+ },
+ {
+  "id": "glad",
+  "namn": "Glad",
+  "kategori": "kanslor",
+  "sokord": [
+   "glad",
+   "happy",
+   "glädje",
+   "bra",
+   "nöjd",
+   "lycklig"
+  ],
+  "subject": "a simple round smiling face with dot eyes and a big upward smile, yellow"
+ },
+ {
+  "id": "ledsen",
+  "namn": "Ledsen",
+  "kategori": "kanslor",
+  "sokord": [
+   "ledsen",
+   "sad",
+   "sorg",
+   "gråta",
+   "olycklig",
+   "nedstämd"
+  ],
+  "subject": "a simple round face with a downward mouth and one tear, blue"
+ },
+ {
+  "id": "arg",
+  "namn": "Arg",
+  "kategori": "kanslor",
+  "sokord": [
+   "arg",
+   "angry",
+   "ilska",
+   "mad",
+   "förbannad"
+  ],
+  "subject": "a simple round face with angled eyebrows and a frown, red"
+ },
+ {
+  "id": "radd",
+  "namn": "Räd",
+  "kategori": "kanslor",
+  "sokord": [
+   "rädd",
+   "scared",
+   "rädsla",
+   "orolig",
+   "ångest",
+   "nervös"
+  ],
+  "subject": "a simple round face with wide eyes and a small open mouth, pale blue"
+ },
+ {
+  "id": "trott",
+  "namn": "Trött",
+  "kategori": "kanslor",
+  "sokord": [
+   "trött",
+   "tired",
+   "sömnig",
+   "orkeslös",
+   "sova"
+  ],
+  "subject": "a simple round face with closed droopy eyes and a small yawn, grey"
+ },
+ {
+  "id": "hungrig",
+  "namn": "Hungrig",
+  "kategori": "kanslor",
+  "sokord": [
+   "hungrig",
+   "hungry",
+   "äta",
+   "mage",
+   "hunger"
+  ],
+  "subject": "a simple round face with a small fork and spoon beside it"
+ },
+ {
+  "id": "torstig",
+  "namn": "Törstig",
+  "kategori": "kanslor",
+  "sokord": [
+   "törstig",
+   "thirsty",
+   "dricka",
+   "vatten",
+   "törst"
+  ],
+  "subject": "a simple round face with a water drop beside it"
+ },
+ {
+  "id": "lugn",
+  "namn": "Lugn",
+  "kategori": "kanslor",
+  "sokord": [
+   "lugn",
+   "calm",
+   "trygg",
+   "avslappad",
+   "frid"
+  ],
+  "subject": "a simple round face with closed peaceful eyes and a soft smile, green"
+ },
+ {
+  "id": "stressad",
+  "namn": "Stressad",
+  "kategori": "kanslor",
+  "sokord": [
+   "stressad",
+   "stressed",
+   "press",
+   "oro",
+   "mycket",
+   "jäktig"
+  ],
+  "subject": "a simple round face with swirl eyes and small sweat drops"
+ },
+ {
+  "id": "stolt",
+  "namn": "Stolt",
+  "kategori": "kanslor",
+  "sokord": [
+   "stolt",
+   "proud",
+   "duktig",
+   "bra jobbat",
+   "prestation"
+  ],
+  "subject": "a simple round face with a big smile and a small star above"
+ },
+ {
+  "id": "ont",
+  "namn": "Ont",
+  "kategori": "kanslor",
+  "sokord": [
+   "ont",
+   "pain",
+   "skada",
+   "aj",
+   "värk",
+   "illa"
+  ],
+  "subject": "a simple round face with a grimace and a small lightning bolt near the cheek"
+ },
+ {
+  "id": "sjuk",
+  "namn": "Sjuk",
+  "kategori": "kanslor",
+  "sokord": [
+   "sjuk",
+   "sick",
+   "ill",
+   "feber",
+   "förkyld",
+   "krasslig"
+  ],
+  "subject": "a simple round face with a thermometer and a small red cross"
+ },
+ {
+  "id": "karlek",
+  "namn": "Kärlek",
+  "kategori": "kanslor",
+  "sokord": [
+   "kärlek",
+   "love",
+   "tycker om",
+   "hjärta",
+   "kär",
+   "fin"
+  ],
+  "subject": "a simple red heart with a soft highlight"
+ },
+ {
+  "id": "forvanad",
+  "namn": "Förvånad",
+  "kategori": "kanslor",
+  "sokord": [
+   "förvånad",
+   "surprised",
+   "wow",
+   "overraskad",
+   "häpen"
+  ],
+  "subject": "a simple round face with wide round eyes and a small o mouth"
+ },
+ {
+  "id": "larare",
+  "namn": "Lärare",
+  "kategori": "manniskor",
+  "sokord": [
+   "lärare",
+   "fröken",
+   "lärarinna",
+   "pedagog",
+   "teacher",
+   "magister"
+  ],
+  "subject": "a friendly adult figure standing and holding a book in front, front view, very simple"
+ },
+ {
+  "id": "elev",
+  "namn": "Elev",
+  "kategori": "manniskor",
+  "sokord": [
+   "elev",
+   "student",
+   "barn",
+   "pojke",
+   "flicka",
+   "pupil"
+  ],
+  "subject": "a simple child figure with a small backpack"
+ },
+ {
+  "id": "kompis",
+  "namn": "Kompis",
+  "kategori": "manniskor",
+  "sokord": [
+   "kompis",
+   "friend",
+   "vän",
+   "kamrat",
+   "polare"
+  ],
+  "subject": "two simple child figures standing side by side holding hands"
+ },
+ {
+  "id": "mamma",
+  "namn": "Mamma",
+  "kategori": "manniskor",
+  "sokord": [
+   "mamma",
+   "mor",
+   "mother",
+   "morsa",
+   "förälder"
+  ],
+  "subject": "a simple adult figure with a small heart, warm color"
+ },
+ {
+  "id": "pappa",
+  "namn": "Pappa",
+  "kategori": "manniskor",
+  "sokord": [
+   "pappa",
+   "far",
+   "father",
+   "farsa",
+   "förälder"
+  ],
+  "subject": "a simple adult figure with a small star, blue"
+ },
+ {
+  "id": "syskon",
+  "namn": "Syskon",
+  "kategori": "manniskor",
+  "sokord": [
+   "syskon",
+   "sibling",
+   "bror",
+   "syster",
+   "storebror",
+   "lillasyster"
+  ],
+  "subject": "two simple child figures, one taller one shorter"
+ },
+ {
+  "id": "mormor",
+  "namn": "Mormor",
+  "kategori": "manniskor",
+  "sokord": [
+   "mormor",
+   "farmor",
+   "grandmother",
+   "gammal",
+   "morförälder"
+  ],
+  "subject": "a simple elderly figure with round glasses and a bun"
+ },
+ {
+  "id": "morfar",
+  "namn": "Morfar",
+  "kategori": "manniskor",
+  "sokord": [
+   "morfar",
+   "farfar",
+   "grandfather",
+   "gammal",
+   "farförälder"
+  ],
+  "subject": "a simple elderly figure with round glasses and a cap"
+ },
+ {
+  "id": "assistent",
+  "namn": "Assistent",
+  "kategori": "manniskor",
+  "sokord": [
+   "assistent",
+   "personlig assistent",
+   "stöd",
+   "pedagog",
+   "resurs",
+   "helper"
+  ],
+  "subject": "a simple adult figure with a helping hand extended"
+ },
+ {
+  "id": "lakare",
+  "namn": "Läkare",
+  "kategori": "manniskor",
+  "sokord": [
+   "läkare",
+   "doctor",
+   "doktor",
+   "vård",
+   "läkarmottagning"
+  ],
+  "subject": "a simple figure in a white coat with a small red cross"
+ },
+ {
+  "id": "tandlakare",
+  "namn": "Tandläkare",
+  "kategori": "manniskor",
+  "sokord": [
+   "tandläkare",
+   "dentist",
+   "tand",
+   "tandvård"
+  ],
+  "subject": "a simple figure with a big tooth and a small mirror tool"
+ },
+ {
+  "id": "busschafor",
+  "namn": "Busschaufför",
+  "kategori": "manniskor",
+  "sokord": [
+   "busschaufför",
+   "chaufför",
+   "driver",
+   "buss",
+   "förare"
+  ],
+  "subject": "a simple figure holding a steering wheel"
+ },
+ {
+  "id": "kock",
+  "namn": "Kock",
+  "kategori": "manniskor",
+  "sokord": [
+   "kock",
+   "cook",
+   "chef",
+   "matpersonal",
+   "lunchpersonal"
+  ],
+  "subject": "a simple figure with a chef hat and a spoon"
+ },
+ {
+  "id": "familj",
+  "namn": "Familj",
+  "kategori": "manniskor",
+  "sokord": [
+   "familj",
+   "family",
+   "föräldrar",
+   "barn",
+   "hemma"
+  ],
+  "subject": "two adult figures and one child figure together"
+ },
+ {
+  "id": "bebis",
+  "namn": "Bebis",
+  "kategori": "manniskor",
+  "sokord": [
+   "bebis",
+   "baby",
+   "spädbarn",
+   "liten",
+   "bebisar"
+  ],
+  "subject": "a simple swaddled baby with a round head"
+ },
+ {
+  "id": "klassrum",
+  "namn": "Klassrum",
+  "kategori": "platser",
+  "sokord": [
+   "klassrum",
+   "classroom",
+   "sal",
+   "lektionssal",
+   "rum"
+  ],
+  "subject": "a simple desk and chair with a small board behind"
+ },
+ {
+  "id": "matsal",
+  "namn": "Matsal",
+  "kategori": "platser",
+  "sokord": [
+   "matsal",
+   "cafeteria",
+   "matrum",
+   "lunchrum",
+   "äta"
+  ],
+  "subject": "a simple table with two chairs and a plate"
+ },
+ {
+  "id": "gymnastiksal",
+  "namn": "Gymnastiksal",
+  "kategori": "platser",
+  "sokord": [
+   "gymnastiksal",
+   "gymnastik",
+   "idrottshall",
+   "sporthall",
+   "gym"
+  ],
+  "subject": "a simple basketball hoop and a ball"
+ },
+ {
+  "id": "skolgard",
+  "namn": "Skolgård",
+  "kategori": "platser",
+  "sokord": [
+   "skolgård",
+   "gård",
+   "ute",
+   "rastgård",
+   "playground",
+   "skola ute"
+  ],
+  "subject": "a simple swing set and a small tree"
+ },
+ {
+  "id": "hem",
+  "namn": "Hem",
+  "kategori": "platser",
+  "sokord": [
+   "hem",
+   "home",
+   "hus",
+   "bostad",
+   "hemma"
+  ],
+  "subject": "a simple house with a heart on the door, warm color"
+ },
+ {
+  "id": "kok",
+  "namn": "Kök",
+  "kategori": "platser",
+  "sokord": [
+   "kök",
+   "kitchen",
+   "matrum",
+   "laga mat"
+  ],
+  "subject": "a simple kitchen stove seen from the front: a square body, four round knobs, one pot on top, very simple"
+ },
+ {
+  "id": "sovrum",
+  "namn": "Sovrum",
+  "kategori": "platser",
+  "sokord": [
+   "sovrum",
+   "bedroom",
+   "säng",
+   "sova",
+   "rum"
+  ],
+  "subject": "a simple bed with a lamp beside it"
+ },
+ {
+  "id": "badrum",
+  "namn": "Badrum",
+  "kategori": "platser",
+  "sokord": [
+   "badrum",
+   "bathroom",
+   "toalett",
+   "dusch",
+   "rum"
+  ],
+  "subject": "a simple sink with a mirror and a towel"
+ },
+ {
+  "id": "affar",
+  "namn": "Affär",
+  "kategori": "platser",
+  "sokord": [
+   "affär",
+   "shop",
+   "butik",
+   "mataffär",
+   "handla",
+   "store"
+  ],
+  "subject": "a simple shopping bag and a small storefront awning"
+ },
+ {
+  "id": "lekplats",
+  "namn": "Lekplats",
+  "kategori": "platser",
+  "sokord": [
+   "lekplats",
+   "playground",
+   "gunga",
+   "rutschkana",
+   "lek"
+  ],
+  "subject": "a simple slide and a swing"
+ },
+ {
+  "id": "skog",
+  "namn": "Skog",
+  "kategori": "platser",
+  "sokord": [
+   "skog",
+   "forest",
+   "träd",
+   "natur",
+   "ute",
+   "skogspromenad"
+  ],
+  "subject": "two simple pine trees and a small mushroom"
+ },
+ {
+  "id": "simhall",
+  "namn": "Simhall",
+  "kategori": "platser",
+  "sokord": [
+   "simhall",
+   "pool",
+   "simma",
+   "badhus",
+   "swimming"
+  ],
+  "subject": "a simple swimming figure with two wave lines"
+ },
+ {
+  "id": "sjukhus",
+  "namn": "Sjukhus",
+  "kategori": "platser",
+  "sokord": [
+   "sjukhus",
+   "hospital",
+   "vård",
+   "akut",
+   "klinik"
+  ],
+  "subject": "a simple building with a red cross"
+ },
+ {
+  "id": "buss",
+  "namn": "Buss",
+  "kategori": "platser",
+  "sokord": [
+   "buss",
+   "bus",
+   "skolbuss",
+   "åka buss",
+   "transport"
+  ],
+  "subject": "a simple bus with two windows and wheels, yellow"
+ },
+ {
+  "id": "bil",
+  "namn": "Bil",
+  "kategori": "platser",
+  "sokord": [
+   "bil",
+   "car",
+   "åka bil",
+   "skjuts",
+   "transport"
+  ],
+  "subject": "a simple car with two wheels, blue"
+ },
+ {
+  "id": "tag",
+  "namn": "Tåg",
+  "kategori": "platser",
+  "sokord": [
+   "tåg",
+   "train",
+   "transport",
+   "åka tåg",
+   "järnväg"
+  ],
+  "subject": "a simple train engine with a wheel and a smoke curl"
+ },
+ {
+  "id": "smorgas",
+  "namn": "Smörgås",
+  "kategori": "mat",
+  "sokord": [
+   "smörgås",
+   "sandwich",
+   "macka",
+   "bröd",
+   "ost",
+   "smör"
+  ],
+  "subject": "a simple triangular sandwich with a filling line"
+ },
+ {
+  "id": "mjolk",
+  "namn": "Mjölk",
+  "kategori": "mat",
+  "sokord": [
+   "mjölk",
+   "milk",
+   "dryck",
+   "dricka",
+   "mjölkglas"
+  ],
+  "subject": "a simple milk carton and a glass"
+ },
+ {
+  "id": "vatten",
+  "namn": "Vatten",
+  "kategori": "mat",
+  "sokord": [
+   "vatten",
+   "water",
+   "dryck",
+   "dricka",
+   "vattenglas"
+  ],
+  "subject": "a simple glass of water with a drop"
+ },
+ {
+  "id": "juice",
+  "namn": "Juice",
+  "kategori": "mat",
+  "sokord": [
+   "juice",
+   "juice",
+   "dryck",
+   "apelsinjuice",
+   "dricka"
+  ],
+  "subject": "a simple juice box with a straw, orange"
+ },
+ {
+  "id": "apple",
+  "namn": "Äpple",
+  "kategori": "mat",
+  "sokord": [
+   "äpple",
+   "apple",
+   "frukt",
+   "fruit",
+   "grönt äpple",
+   "rött äpple"
+  ],
+  "subject": "a simple apple with a leaf and stem, red"
+ },
+ {
+  "id": "banan",
+  "namn": "Banan",
+  "kategori": "mat",
+  "sokord": [
+   "banan",
+   "banana",
+   "frukt",
+   "fruit"
+  ],
+  "subject": "a simple curved banana, yellow"
+ },
+ {
+  "id": "apelsin",
+  "namn": "Apelsin",
+  "kategori": "mat",
+  "sokord": [
+   "apelsin",
+   "orange",
+   "frukt",
+   "citrus",
+   "fruit"
+  ],
+  "subject": "a simple orange with a leaf and a segment line"
+ },
+ {
+  "id": "morot",
+  "namn": "Morot",
+  "kategori": "mat",
+  "sokord": [
+   "morot",
+   "carrot",
+   "grönsak",
+   "vegetable",
+   "rotfrukt"
+  ],
+  "subject": "a simple carrot with green top, orange"
+ },
+ {
+  "id": "gurka",
+  "namn": "Gurka",
+  "kategori": "mat",
+  "sokord": [
+   "gurka",
+   "cucumber",
+   "grönsak",
+   "vegetable"
+  ],
+  "subject": "a simple cucumber with a sliced round, green"
+ },
+ {
+  "id": "tomat",
+  "namn": "Tomat",
+  "kategori": "mat",
+  "sokord": [
+   "tomat",
+   "tomato",
+   "grönsak",
+   "vegetable"
+  ],
+  "subject": "a simple tomato with a green top, red"
+ },
+ {
+  "id": "potatis",
+  "namn": "Potatis",
+  "kategori": "mat",
+  "sokord": [
+   "potatis",
+   "potato",
+   "grönsak",
+   "rotfrukt",
+   "potatismos"
+  ],
+  "subject": "a simple potato with two dots, brown"
+ },
+ {
+  "id": "ris",
+  "namn": "Ris",
+  "kategori": "mat",
+  "sokord": [
+   "ris",
+   "rice",
+   "mat",
+   "gryn",
+   "risgryn"
+  ],
+  "subject": "a simple bowl of rice with a few grain marks"
+ },
+ {
+  "id": "pasta",
+  "namn": "Pasta",
+  "kategori": "mat",
+  "sokord": [
+   "pasta",
+   "spaghetti",
+   "makaroner",
+   "mat",
+   "noodles"
+  ],
+  "subject": "a simple plate of spaghetti with a fork twirl"
+ },
+ {
+  "id": "pannkakor",
+  "namn": "Pannkakor",
+  "kategori": "mat",
+  "sokord": [
+   "pannkakor",
+   "pancake",
+   "pannkaka",
+   "mat",
+   "plättar"
+  ],
+  "subject": "a stack of two simple pancakes with a berry on top"
+ },
+ {
+  "id": "soppa",
+  "namn": "Soppa",
+  "kategori": "mat",
+  "sokord": [
+   "soppa",
+   "soup",
+   "mat",
+   "varm mat",
+   "skål"
+  ],
+  "subject": "a simple bowl of soup with steam and a spoon"
+ },
+ {
+  "id": "fisk",
+  "namn": "Fisk (mat)",
+  "kategori": "mat",
+  "sokord": [
+   "fisk",
+   "fish",
+   "mat",
+   "fiskpinnar",
+   "lax",
+   "torsk"
+  ],
+  "subject": "a simple cooked fish fillet on a plate with a lemon slice"
+ },
+ {
+  "id": "kyckling",
+  "namn": "Kyckling",
+  "kategori": "mat",
+  "sokord": [
+   "kyckling",
+   "chicken",
+   "mat",
+   "fågel",
+   "kycklingklubba"
+  ],
+  "subject": "a simple chicken drumstick, brown"
+ },
+ {
+  "id": "agg",
+  "namn": "Ägg",
+  "kategori": "mat",
+  "sokord": [
+   "ägg",
+   "egg",
+   "mat",
+   "frukost",
+   "kokt ägg",
+   "stekt ägg"
+  ],
+  "subject": "a simple fried egg with a yellow yolk"
+ },
+ {
+  "id": "korv",
+  "namn": "Korv",
+  "kategori": "mat",
+  "sokord": [
+   "korv",
+   "sausage",
+   "mat",
+   "varmkorv",
+   "korv med bröd"
+  ],
+  "subject": "a simple sausage in a bun with a mustard zigzag"
+ },
+ {
+  "id": "pizza",
+  "namn": "Pizza",
+  "kategori": "mat",
+  "sokord": [
+   "pizza",
+   "mat",
+   "pizzaslice",
+   "ost"
+  ],
+  "subject": "a simple pizza slice with three round toppings"
+ },
+ {
+  "id": "glass",
+  "namn": "Glass",
+  "kategori": "mat",
+  "sokord": [
+   "glass",
+   "ice cream",
+   "godis",
+   "efterrätt",
+   "glasspinne"
+  ],
+  "subject": "a simple ice cream cone with one scoop, pink"
+ },
+ {
+  "id": "kaka",
+  "namn": "Kaka",
+  "kategori": "mat",
+  "sokord": [
+   "kaka",
+   "cake",
+   "cookie",
+   "fika",
+   "bakelse",
+   "chokladkaka"
+  ],
+  "subject": "a simple round cookie with three chocolate dots"
+ },
+ {
+  "id": "bulle",
+  "namn": "Bulle",
+  "kategori": "mat",
+  "sokord": [
+   "bulle",
+   "kanelbulle",
+   "bun",
+   "fika",
+   "bröd"
+  ],
+  "subject": "a simple cinnamon bun spiral, brown"
+ },
+ {
+  "id": "flingor",
+  "namn": "Flingor",
+  "kategori": "mat",
+  "sokord": [
+   "flingor",
+   "cereal",
+   "frukost",
+   "müsli",
+   "cornflakes"
+  ],
+  "subject": "a simple bowl of cereal with a spoon and a splash"
+ },
+ {
+  "id": "grot",
+  "namn": "Gröt",
+  "kategori": "mat",
+  "sokord": [
+   "gröt",
+   "porridge",
+   "frukost",
+   "havregryn",
+   "grötfrukost"
+  ],
+  "subject": "a simple bowl of porridge with steam and a spoon"
+ },
+ {
+  "id": "yoghurt",
+  "namn": "Yoghurt",
+  "kategori": "mat",
+  "sokord": [
+   "yoghurt",
+   "yogurt",
+   "fil",
+   "frukost",
+   "mejeri"
+  ],
+  "subject": "a simple yogurt cup with a spoon and a berry"
+ },
+ {
+  "id": "kottbullar",
+  "namn": "Köttbullar",
+  "kategori": "mat",
+  "sokord": [
+   "köttbullar",
+   "meatballs",
+   "mat",
+   "kött",
+   "bullar"
+  ],
+  "subject": "three simple meatballs on a plate with a small flag pick"
+ },
+ {
+  "id": "tacos",
+  "namn": "Tacos",
+  "kategori": "mat",
+  "sokord": [
+   "tacos",
+   "taco",
+   "mat",
+   "fredagsmys",
+   "mexikanskt"
+  ],
+  "subject": "a simple taco with filling, yellow shell"
+ },
+ {
+  "id": "ost",
+  "namn": "Ost",
+  "kategori": "mat",
+  "sokord": [
+   "ost",
+   "cheese",
+   "mat",
+   "smörgås",
+   "ostskiva"
+  ],
+  "subject": "a simple cheese wedge with two holes, yellow"
+ },
+ {
+  "id": "brod",
+  "namn": "Bröd",
+  "kategori": "mat",
+  "sokord": [
+   "bröd",
+   "bread",
+   "limpa",
+   "mat",
+   "brödiskiva"
+  ],
+  "subject": "a simple loaf of bread with two slice lines"
+ },
+ {
+  "id": "saft",
+  "namn": "Saft",
+  "kategori": "mat",
+  "sokord": [
+   "saft",
+   "juice",
+   "dryck",
+   "dricka",
+   "blåbärssaft"
+  ],
+  "subject": "a simple pitcher of red saft and a small glass"
+ },
+ {
+  "id": "jordgubbar",
+  "namn": "Jordgubbar",
+  "kategori": "mat",
+  "sokord": [
+   "jordgubbar",
+   "jordgubbe",
+   "strawberry",
+   "frukt",
+   "bär"
+  ],
+  "subject": "a simple strawberry with seeds and a green top, red"
+ },
+ {
+  "id": "vindruvor",
+  "namn": "Vindruvor",
+  "kategori": "mat",
+  "sokord": [
+   "vindruvor",
+   "druvor",
+   "grapes",
+   "frukt",
+   "bär"
+  ],
+  "subject": "a simple bunch of grapes with a leaf, purple"
+ },
+ {
+  "id": "paron",
+  "namn": "Päron",
+  "kategori": "mat",
+  "sokord": [
+   "päron",
+   "pear",
+   "frukt",
+   "fruit"
+  ],
+  "subject": "a simple pear with a stem and leaf, green"
+ },
+ {
+  "id": "sallad",
+  "namn": "Sallad",
+  "kategori": "mat",
+  "sokord": [
+   "sallad",
+   "salad",
+   "grönsaker",
+   "mat",
+   "nyttig"
+  ],
+  "subject": "a simple bowl of salad leaves with a tomato slice"
+ },
+ {
+  "id": "bok",
+  "namn": "Bok",
+  "kategori": "foremal",
+  "sokord": [
+   "bok",
+   "book",
+   "läsa",
+   "bokpärm",
+   "lärobok"
+  ],
+  "subject": "a simple closed book with a bookmark, blue"
+ },
+ {
+  "id": "penna",
+  "namn": "Penna",
+  "kategori": "foremal",
+  "sokord": [
+   "penna",
+   "pencil",
+   "blyertspenna",
+   "skriva",
+   "pen"
+  ],
+  "subject": "a simple pencil with an eraser tip, yellow"
+ },
+ {
+  "id": "suddgummi",
+  "namn": "Suddgummi",
+  "kategori": "foremal",
+  "sokord": [
+   "suddgummi",
+   "eraser",
+   "sudda",
+   "gummi",
+   "radera"
+  ],
+  "subject": "a simple eraser with a small crumb, pink"
+ },
+ {
+  "id": "sax",
+  "namn": "Sax",
+  "kategori": "foremal",
+  "sokord": [
+   "sax",
+   "scissors",
+   "klippa",
+   "klippverktyg"
+  ],
+  "subject": "a simple pair of scissors, red handles"
+ },
+ {
+  "id": "lim",
+  "namn": "Lim",
+  "kategori": "foremal",
+  "sokord": [
+   "lim",
+   "glue",
+   "limstift",
+   "klistra",
+   "limpa"
+  ],
+  "subject": "a simple glue stick with cap, purple"
+ },
+ {
+  "id": "fargpennor",
+  "namn": "Färgpennor",
+  "kategori": "foremal",
+  "sokord": [
+   "färgpennor",
+   "kritor",
+   "färg",
+   "måla",
+   "rita",
+   "crayons"
+  ],
+  "subject": "three simple crayons in red, blue and green"
+ },
+ {
+  "id": "pensel",
+  "namn": "Pensel",
+  "kategori": "foremal",
+  "sokord": [
+   "pensel",
+   "brush",
+   "måla",
+   "borste",
+   "paintbrush"
+  ],
+  "subject": "a simple paintbrush with blue paint on the tip"
+ },
+ {
+  "id": "surfplatta",
+  "namn": "Surfplatta",
+  "kategori": "foremal",
+  "sokord": [
+   "surfplatta",
+   "platta",
+   "tablet",
+   "ipad",
+   "dator",
+   "skärm"
+  ],
+  "subject": "a simple tablet with a rounded screen, grey"
+ },
+ {
+  "id": "horlurar",
+  "namn": "Hörlurar",
+  "kategori": "foremal",
+  "sokord": [
+   "hörlurar",
+   "headphones",
+   "lurar",
+   "lyssna",
+   "musik",
+   "headset"
+  ],
+  "subject": "simple over-ear headphones, blue"
+ },
+ {
+  "id": "telefon",
+  "namn": "Telefon",
+  "kategori": "foremal",
+  "sokord": [
+   "telefon",
+   "phone",
+   "mobil",
+   "ringa",
+   "smartphone"
+  ],
+  "subject": "a simple smartphone with a call icon on screen"
+ },
+ {
+  "id": "klocka",
+  "namn": "Klocka",
+  "kategori": "foremal",
+  "sokord": [
+   "klocka",
+   "clock",
+   "tid",
+   "visare",
+   "väggklocka",
+   "time"
+  ],
+  "subject": "a simple round wall clock with two hands"
+ },
+ {
+  "id": "timer",
+  "namn": "Timer",
+  "kategori": "foremal",
+  "sokord": [
+   "timer",
+   "nedräkning",
+   "tid",
+   "vänta",
+   "time timer",
+   "minuter"
+  ],
+  "subject": "a simple round timer with a colored wedge segment, red"
+ },
+ {
+  "id": "kalender",
+  "namn": "Kalender",
+  "kategori": "foremal",
+  "sokord": [
+   "kalender",
+   "calendar",
+   "datum",
+   "dag",
+   "månad",
+   "schema"
+  ],
+  "subject": "a simple calendar page with a grid and one marked day"
+ },
+ {
+  "id": "matlada",
+  "namn": "Matlåda",
+  "kategori": "foremal",
+  "sokord": [
+   "matlåda",
+   "lunchlåda",
+   "lunch",
+   "mat",
+   "låda",
+   "lunchbox"
+  ],
+  "subject": "a simple lunch box with a handle and a small apple sticker"
+ },
+ {
+  "id": "vattenflaska",
+  "namn": "Vattenflaska",
+  "kategori": "foremal",
+  "sokord": [
+   "vattenflaska",
+   "flaska",
+   "vatten",
+   "dricka",
+   "bottle"
+  ],
+  "subject": "a simple water bottle with a cap, blue"
+ },
+ {
+  "id": "fotboll",
+  "namn": "Fotboll",
+  "kategori": "foremal",
+  "sokord": [
+   "fotboll",
+   "football",
+   "soccer",
+   "boll",
+   "sport",
+   "fotbollsmål"
+  ],
+  "subject": "a simple soccer ball with pentagon patches"
+ },
+ {
+  "id": "hopprep",
+  "namn": "Hopprep",
+  "kategori": "foremal",
+  "sokord": [
+   "hopprep",
+   "jump rope",
+   "hoppa",
+   "rep",
+   "lek",
+   "skipping"
+  ],
+  "subject": "a simple jump rope with two handles in a curve"
+ },
+ {
+  "id": "gunga",
+  "namn": "Gunga",
+  "kategori": "foremal",
+  "sokord": [
+   "gunga",
+   "swing",
+   "gunga",
+   "lek",
+   "lekplats"
+  ],
+  "subject": "a simple swing seat hanging from two ropes"
+ },
+ {
+  "id": "rutschkana",
+  "namn": "Rutschkana",
+  "kategori": "foremal",
+  "sokord": [
+   "rutschkana",
+   "slide",
+   "rutsch",
+   "lek",
+   "lekplats"
+  ],
+  "subject": "a simple playground slide with a ladder"
+ },
+ {
+  "id": "cykel",
+  "namn": "Cykel",
+  "kategori": "foremal",
+  "sokord": [
+   "cykel",
+   "bike",
+   "bicycle",
+   "cykla",
+   "hjälm"
+  ],
+  "subject": "a simple bicycle with two wheels, red"
+ },
+ {
+  "id": "hjalm",
+  "namn": "Hjälm",
+  "kategori": "foremal",
+  "sokord": [
+   "hjälm",
+   "helmet",
+   "cykelhjälm",
+   "skydd",
+   "säkerhet"
+  ],
+  "subject": "a simple bike helmet with a strap, green"
+ },
+ {
+  "id": "gitarr",
+  "namn": "Gitarr",
+  "kategori": "foremal",
+  "sokord": [
+   "gitarr",
+   "guitar",
+   "instrument",
+   "musik",
+   "spela"
+  ],
+  "subject": "a simple acoustic guitar, brown"
+ },
+ {
+  "id": "piano",
+  "namn": "Piano",
+  "kategori": "foremal",
+  "sokord": [
+   "piano",
+   "keyboard",
+   "instrument",
+   "musik",
+   "spela",
+   "tangenter"
+  ],
+  "subject": "a simple piano keyboard with a few black keys"
+ },
+ {
+  "id": "trummor",
+  "namn": "Trummor",
+  "kategori": "foremal",
+  "sokord": [
+   "trummor",
+   "drums",
+   "instrument",
+   "musik",
+   "trumma",
+   "slagverk"
+  ],
+  "subject": "a simple drum with two drumsticks"
+ },
+ {
+  "id": "hammare",
+  "namn": "Hammare",
+  "kategori": "foremal",
+  "sokord": [
+   "hammare",
+   "hammer",
+   "verktyg",
+   "slöjd",
+   "spika"
+  ],
+  "subject": "a simple hammer with a wooden handle"
+ },
+ {
+  "id": "sag",
+  "namn": "Såg",
+  "kategori": "foremal",
+  "sokord": [
+   "såg",
+   "saw",
+   "verktyg",
+   "slöjd",
+   "såga",
+   "trä"
+  ],
+  "subject": "a simple hand saw with teeth"
+ },
+ {
+  "id": "symaskin",
+  "namn": "Symaskin",
+  "kategori": "foremal",
+  "sokord": [
+   "symaskin",
+   "sewing machine",
+   "sy",
+   "slöjd",
+   "textil"
+  ],
+  "subject": "a simple sewing machine silhouette"
+ },
+ {
+  "id": "lera",
+  "namn": "Lera",
+  "kategori": "foremal",
+  "sokord": [
+   "lera",
+   "clay",
+   "forma",
+   "slöjd",
+   "modellera",
+   "keramik"
+  ],
+  "subject": "a simple lump of clay being shaped by two hands"
+ },
+ {
+  "id": "pussel",
+  "namn": "Pussel",
+  "kategori": "foremal",
+  "sokord": [
+   "pussel",
+   "puzzle",
+   "bitar",
+   "lega",
+   "problem"
+  ],
+  "subject": "two simple interlocking puzzle pieces, blue and green"
+ },
+ {
+  "id": "lego",
+  "namn": "Lego",
+  "kategori": "foremal",
+  "sokord": [
+   "lego",
+   "klossar",
+   "bygga",
+   "bygklossar",
+   "blocks",
+   "konstruktion"
+  ],
+  "subject": "three simple stacked building blocks with studs, red blue yellow"
+ },
+ {
+  "id": "klossar",
+  "namn": "Klossar",
+  "kategori": "foremal",
+  "sokord": [
+   "klossar",
+   "block",
+   "bygga",
+   "träklossar",
+   "stapla"
+  ],
+  "subject": "a simple tower of three wooden blocks"
+ },
+ {
+  "id": "kortspel",
+  "namn": "Kortspel",
+  "kategori": "foremal",
+  "sokord": [
+   "kortspel",
+   "kort",
+   "cards",
+   "spel",
+   "memory",
+   "kortlek"
+  ],
+  "subject": "two simple playing cards fanned, one with a star"
+ },
+ {
+  "id": "boll",
+  "namn": "Boll",
+  "kategori": "foremal",
+  "sokord": [
+   "boll",
+   "ball",
+   "lek",
+   "kasta",
+   "fånga",
+   "sport"
+  ],
+  "subject": "a simple round ball with a curved stripe, red"
+ },
+ {
+  "id": "present",
+  "namn": "Present",
+  "kategori": "foremal",
+  "sokord": [
+   "present",
+   "gift",
+   "paket",
+   "födelsedag",
+   "överraskning"
+  ],
+  "subject": "a simple wrapped gift box with a ribbon bow"
+ },
+ {
+  "id": "ballong",
+  "namn": "Ballong",
+  "kategori": "foremal",
+  "sokord": [
+   "ballong",
+   "balloon",
+   "kalas",
+   "födelsedag",
+   "fest"
+  ],
+  "subject": "a simple balloon on a string, red"
+ },
+ {
+  "id": "parlor",
+  "namn": "Pärlor",
+  "kategori": "foremal",
+  "sokord": [
+   "pärlor",
+   "beads",
+   "pyssel",
+   "slöjd",
+   "träda",
+   "halsband"
+  ],
+  "subject": "a simple string of beads in a curve, colorful"
+ },
+ {
+  "id": "garn",
+  "namn": "Garn",
+  "kategori": "foremal",
+  "sokord": [
+   "garn",
+   "yarn",
+   "sticka",
+   "virka",
+   "slöjd",
+   "tråd"
+  ],
+  "subject": "a simple ball of yarn with a loose thread and a knitting needle"
+ },
+ {
+  "id": "skruvmejsel",
+  "namn": "Skruvmejsel",
+  "kategori": "foremal",
+  "sokord": [
+   "skruvmejsel",
+   "screwdriver",
+   "verktyg",
+   "skruva",
+   "teknik"
+  ],
+  "subject": "a simple screwdriver with a red handle"
+ },
+ {
+  "id": "mikrofon",
+  "namn": "Mikrofon",
+  "kategori": "foremal",
+  "sokord": [
+   "mikrofon",
+   "microphone",
+   "sjunga",
+   "sång",
+   "röst",
+   "mic"
+  ],
+  "subject": "a simple handheld microphone with a round grille"
+ },
+ {
+  "id": "hund",
+  "namn": "Hund",
+  "kategori": "djur",
+  "sokord": [
+   "hund",
+   "dog",
+   "valp",
+   "djur",
+   "pet",
+   "vovve"
+  ],
+  "subject": "a simple sitting dog with a wagging tail, brown"
+ },
+ {
+  "id": "katt",
+  "namn": "Katt",
+  "kategori": "djur",
+  "sokord": [
+   "katt",
+   "cat",
+   "kisse",
+   "djur",
+   "pet",
+   "kattunge"
+  ],
+  "subject": "a simple sitting cat with a curved tail, grey"
+ },
+ {
+  "id": "hast",
+  "namn": "Häst",
+  "kategori": "djur",
+  "sokord": [
+   "häst",
+   "horse",
+   "ponny",
+   "djur",
+   "rida",
+   "hästar"
+  ],
+  "subject": "a simple horse head and neck with a mane, brown"
+ },
+ {
+  "id": "kanin",
+  "namn": "Kanin",
+  "kategori": "djur",
+  "sokord": [
+   "kanin",
+   "rabbit",
+   "bunny",
+   "djur",
+   "pet",
+   "kaniner"
+  ],
+  "subject": "a simple rabbit with long ears, white and grey"
+ },
+ {
+  "id": "fagel",
+  "namn": "Fågel",
+  "kategori": "djur",
+  "sokord": [
+   "fågel",
+   "bird",
+   "djur",
+   "fåglar",
+   "vingar"
+  ],
+  "subject": "a simple round bird with a wing and beak, blue"
+ },
+ {
+  "id": "ko",
+  "namn": "Ko",
+  "kategori": "djur",
+  "sokord": [
+   "ko",
+   "cow",
+   "djur",
+   "bondgård",
+   "kor",
+   "mjölk"
+  ],
+  "subject": "a simple cow head with horns and spots"
+ },
+ {
+  "id": "gris",
+  "namn": "Gris",
+  "kategori": "djur",
+  "sokord": [
+   "gris",
+   "pig",
+   "djur",
+   "bondgård",
+   "grisar",
+   "knorr"
+  ],
+  "subject": "a simple round pig with a snout and curly tail, pink"
+ },
+ {
+  "id": "far_djur",
+  "namn": "Får",
+  "kategori": "djur",
+  "sokord": [
+   "får",
+   "sheep",
+   "djur",
+   "bondgård",
+   "ull",
+   "lamm"
+  ],
+  "subject": "a simple fluffy sheep with a dark face"
+ },
+ {
+  "id": "alg",
+  "namn": "Älg",
+  "kategori": "djur",
+  "sokord": [
+   "älg",
+   "moose",
+   "elk",
+   "djur",
+   "skog",
+   "älgar"
+  ],
+  "subject": "a simple moose head with broad antlers, brown"
+ },
+ {
+  "id": "rav",
+  "namn": "Räv",
+  "kategori": "djur",
+  "sokord": [
+   "räv",
+   "fox",
+   "djur",
+   "skog",
+   "rävar"
+  ],
+  "subject": "a simple fox with a bushy tail, orange"
+ },
+ {
+  "id": "ekorre",
+  "namn": "Ekorre",
+  "kategori": "djur",
+  "sokord": [
+   "ekorre",
+   "squirrel",
+   "djur",
+   "skog",
+   "ekorrar",
+   "nöt"
+  ],
+  "subject": "a simple squirrel holding an acorn, red-brown"
+ },
+ {
+  "id": "igelkott",
+  "namn": "Igelkott",
+  "kategori": "djur",
+  "sokord": [
+   "igelkott",
+   "hedgehog",
+   "djur",
+   "taggar",
+   "igelkottar"
+  ],
+  "subject": "a simple hedgehog with soft spikes, brown"
+ },
+ {
+  "id": "bi",
+  "namn": "Bi",
+  "kategori": "djur",
+  "sokord": [
+   "bi",
+   "bee",
+   "insekt",
+   "djur",
+   "bin",
+   "honung"
+  ],
+  "subject": "a simple bee with stripes and small wings, yellow"
+ },
+ {
+  "id": "fjaril",
+  "namn": "Fjäril",
+  "kategori": "djur",
+  "sokord": [
+   "fjäril",
+   "butterfly",
+   "insekt",
+   "djur",
+   "fjärilar",
+   "vingar"
+  ],
+  "subject": "a simple butterfly with symmetric wings, blue and yellow"
+ },
+ {
+  "id": "spindel",
+  "namn": "Spindel",
+  "kategori": "djur",
+  "sokord": [
+   "spindel",
+   "spider",
+   "insekt",
+   "djur",
+   "nät",
+   "spindlar"
+  ],
+  "subject": "a simple round spider with eight legs and a small web corner"
+ },
+ {
+  "id": "groda",
+  "namn": "Groda",
+  "kategori": "djur",
+  "sokord": [
+   "groda",
+   "frog",
+   "djur",
+   "grodor",
+   "hoppa",
+   "damm"
+  ],
+  "subject": "a simple sitting frog with big eyes, green"
+ },
+ {
+  "id": "trad",
+  "namn": "Träd",
+  "kategori": "djur",
+  "sokord": [
+   "träd",
+   "tree",
+   "natur",
+   "skog",
+   "växt",
+   "trädgård"
+  ],
+  "subject": "a simple round-crown tree with a trunk, green"
+ },
+ {
+  "id": "blomma",
+  "namn": "Blomma",
+  "kategori": "djur",
+  "sokord": [
+   "blomma",
+   "flower",
+   "natur",
+   "växt",
+   "blommor",
+   "ros"
+  ],
+  "subject": "a simple flower with five petals and a stem, red and yellow"
+ },
+ {
+  "id": "sol",
+  "namn": "Sol",
+  "kategori": "djur",
+  "sokord": [
+   "sol",
+   "sun",
+   "väder",
+   "solsken",
+   "varmt",
+   "soligt"
+  ],
+  "subject": "a simple sun with a round face and short rays, yellow"
+ },
+ {
+  "id": "regn",
+  "namn": "Regn",
+  "kategori": "djur",
+  "sokord": [
+   "regn",
+   "rain",
+   "väder",
+   "regna",
+   "paraply",
+   "regnigt"
+  ],
+  "subject": "a simple cloud with three rain drops, blue"
+ },
+ {
+  "id": "sno",
+  "namn": "Snö",
+  "kategori": "djur",
+  "sokord": [
+   "snö",
+   "snow",
+   "väder",
+   "snöa",
+   "vinter",
+   "snöflinga",
+   "snöigt"
+  ],
+  "subject": "a simple snowflake with six arms, pale blue"
+ },
+ {
+  "id": "moln",
+  "namn": "Moln",
+  "kategori": "djur",
+  "sokord": [
+   "moln",
+   "cloud",
+   "väder",
+   "molnigt",
+   "himmel"
+  ],
+  "subject": "a simple rounded cloud, grey and white"
+ },
+ {
+  "id": "vind",
+  "namn": "Vind",
+  "kategori": "djur",
+  "sokord": [
+   "vind",
+   "wind",
+   "väder",
+   "blåst",
+   "blåsa",
+   "vindigt"
+  ],
+  "subject": "two simple curved wind swirl lines with a small leaf"
+ },
+ {
+  "id": "aska",
+  "namn": "Åska",
+  "kategori": "djur",
+  "sokord": [
+   "åska",
+   "thunder",
+   "väder",
+   "blixt",
+   "storm",
+   "åskväder"
+  ],
+  "subject": "a simple cloud with a lightning bolt, grey and yellow"
+ },
+ {
+  "id": "regnbage",
+  "namn": "Regnbåge",
+  "kategori": "djur",
+  "sokord": [
+   "regnbåge",
+   "rainbow",
+   "väder",
+   "färger",
+   "regn",
+   "sol"
+  ],
+  "subject": "a simple rainbow arc with three color bands and a small cloud"
+ },
+ {
+  "id": "mane",
+  "namn": "Måne",
+  "kategori": "djur",
+  "sokord": [
+   "måne",
+   "moon",
+   "natt",
+   "kväll",
+   "himlen",
+   "månsken"
+  ],
+  "subject": "a simple crescent moon with a small star, yellow"
+ },
+ {
+  "id": "stjarna",
+  "namn": "Stjärna",
+  "kategori": "djur",
+  "sokord": [
+   "stjärna",
+   "star",
+   "natt",
+   "himlen",
+   "stjärnor",
+   "belöning"
+  ],
+  "subject": "a simple five-pointed star, yellow"
+ },
+ {
+  "id": "snigel",
+  "namn": "Snigel",
+  "kategori": "djur",
+  "sokord": [
+   "snigel",
+   "snail",
+   "djur",
+   "krypa",
+   "sniglar",
+   "skal"
+  ],
+  "subject": "a simple snail with a spiral shell, brown"
+ },
+ {
+  "id": "myra",
+  "namn": "Myra",
+  "kategori": "djur",
+  "sokord": [
+   "myra",
+   "ant",
+   "insekt",
+   "djur",
+   "myror",
+   "stack"
+  ],
+  "subject": "a simple ant with six legs and antennae, dark"
+ },
+ {
+  "id": "orm",
+  "namn": "Orm",
+  "kategori": "djur",
+  "sokord": [
+   "orm",
+   "snake",
+   "djur",
+   "kräldjur",
+   "ormar",
+   "ringla"
+  ],
+  "subject": "a simple coiled snake with a small tongue, green"
+ },
+ {
+  "id": "fisk_djur",
+  "namn": "Fisk",
+  "kategori": "djur",
+  "sokord": [
+   "fisk",
+   "fish",
+   "djur",
+   "fiskar",
+   "simma",
+   "akvarium",
+   "guldfisk"
+  ],
+  "subject": "a simple fish with a tail and a bubble, orange"
+ },
+ {
+  "id": "morgon",
+  "namn": "Morgon",
+  "kategori": "tid",
+  "sokord": [
+   "morgon",
+   "morning",
+   "frukost",
+   "dag börjar",
+   "morgonrutin"
+  ],
+  "subject": "a simple sun rising over a horizon line with an up arrow, yellow"
+ },
+ {
+  "id": "kvall",
+  "namn": "Kväll",
+  "kategori": "tid",
+  "sokord": [
+   "kväll",
+   "evening",
+   "natt",
+   "dag slut",
+   "kvällsrutin"
+  ],
+  "subject": "a simple sun setting over a horizon line with a down arrow, orange"
+ },
+ {
+  "id": "natt",
+  "namn": "Natt",
+  "kategori": "tid",
+  "sokord": [
+   "natt",
+   "night",
+   "sova",
+   "mörkt",
+   "nattning"
+  ],
+  "subject": "a simple crescent moon and two stars on a dark rounded square"
+ },
+ {
+  "id": "idag",
+  "namn": "Idag",
+  "kategori": "tid",
+  "sokord": [
+   "idag",
+   "today",
+   "nu",
+   "denna dag",
+   "aktuellt"
+  ],
+  "subject": "a simple calendar page with a big dot on today and a small sun"
+ },
+ {
+  "id": "imorgon",
+  "namn": "Imorgon",
+  "kategori": "tid",
+  "sokord": [
+   "imorgon",
+   "tomorrow",
+   "nästa dag",
+   "framtiden",
+   "imorrn"
+  ],
+  "subject": "a simple calendar page with an arrow pointing to the next day"
+ },
+ {
+  "id": "igar",
+  "namn": "Igår",
+  "kategori": "tid",
+  "sokord": [
+   "igår",
+   "yesterday",
+   "förra dagen",
+   "då",
+   "tidigare"
+  ],
+  "subject": "a simple calendar page with an arrow pointing back to the previous day"
+ },
+ {
+  "id": "helg",
+  "namn": "Helg",
+  "kategori": "tid",
+  "sokord": [
+   "helg",
+   "weekend",
+   "lördag",
+   "söndag",
+   "ledig",
+   "lov"
+  ],
+  "subject": "a simple calendar page with two marked days and a small star"
+ },
+ {
+  "id": "sommar",
+  "namn": "Sommar",
+  "kategori": "tid",
+  "sokord": [
+   "sommar",
+   "summer",
+   "årstid",
+   "varmt",
+   "sol",
+   "sommarlov"
+  ],
+  "subject": "a simple bright sun and a small beach ball"
+ },
+ {
+  "id": "vinter",
+  "namn": "Vinter",
+  "kategori": "tid",
+  "sokord": [
+   "vinter",
+   "winter",
+   "årstid",
+   "kallt",
+   "snö",
+   "vinterlov"
+  ],
+  "subject": "a simple snowflake and a small mitten"
+ },
+ {
+  "id": "host",
+  "namn": "Höst",
+  "kategori": "tid",
+  "sokord": [
+   "höst",
+   "autumn",
+   "fall",
+   "årstid",
+   "löv",
+   "hostlov"
+  ],
+  "subject": "a simple falling leaf in orange and a small wind swirl"
+ },
+ {
+  "id": "var",
+  "namn": "Vår",
+  "kategori": "tid",
+  "sokord": [
+   "vår",
+   "spring",
+   "årstid",
+   "blommor",
+   "grönt",
+   "varlov"
+  ],
+  "subject": "a simple flower sprouting with two green leaves"
+ }
 ]

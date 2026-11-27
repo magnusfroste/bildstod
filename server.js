@@ -28,7 +28,10 @@ async function loadManifest() {
   return [];
 }
 const manifest = await loadManifest();
-const insBild = db.prepare('insert or ignore into bilder (id, namn, kategori, sokord) values (?, ?, ?, ?)');
+// Keep the table in sync with the files on disk: clear and re-insert on every start,
+// so newly generated symbols appear without a manual migration.
+try { db.exec('delete from bilder;'); } catch { /* fresh */ }
+const insBild = db.prepare('insert or replace into bilder (id, namn, kategori, sokord) values (?, ?, ?, ?)');
 for (const s of manifest) insBild.run(s.id, s.namn, s.kategori, (s.sokord || []).join(' '));
 try {
   db.exec('delete from bilder_fts;');
