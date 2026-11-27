@@ -1,0 +1,730 @@
+[
+ {
+  "id": "musik",
+  "namn": "Musik",
+  "kategori": "skola",
+  "sokord": [
+   "musik",
+   "sjunga",
+   "sång",
+   "music",
+   "rytm",
+   "instrument"
+  ]
+ },
+ {
+  "id": "bild",
+  "namn": "Bild",
+  "kategori": "skola",
+  "sokord": [
+   "bild",
+   "måla",
+   "rita",
+   "art",
+   "konst",
+   "teckna"
+  ]
+ },
+ {
+  "id": "svenska",
+  "namn": "Svenska",
+  "kategori": "skola",
+  "sokord": [
+   "svenska",
+   "läsa",
+   "bok",
+   "swedish",
+   "språk",
+   "läsning"
+  ]
+ },
+ {
+  "id": "matematik",
+  "namn": "Matematik",
+  "kategori": "skola",
+  "sokord": [
+   "matematik",
+   "matte",
+   "räkna",
+   "math",
+   "siffror",
+   "tal"
+  ]
+ },
+ {
+  "id": "engelska",
+  "namn": "Engelska",
+  "kategori": "skola",
+  "sokord": [
+   "engelska",
+   "english",
+   "språk",
+   "england"
+  ]
+ },
+ {
+  "id": "no",
+  "namn": "NO",
+  "kategori": "skola",
+  "sokord": [
+   "no",
+   "naturkunskap",
+   "natur",
+   "vetenskap",
+   "experiment",
+   "science"
+  ]
+ },
+ {
+  "id": "so",
+  "namn": "SO",
+  "kategori": "skola",
+  "sokord": [
+   "so",
+   "samhällskunskap",
+   "geografi",
+   "historia",
+   "samhälle",
+   "jordglob"
+  ]
+ },
+ {
+  "id": "idrott",
+  "namn": "Idrott",
+  "kategori": "skola",
+  "sokord": [
+   "idrott",
+   "gymnastik",
+   "sport",
+   "pe",
+   "rörelse",
+   "träna"
+  ]
+ },
+ {
+  "id": "traslojd",
+  "namn": "Träslöjd",
+  "kategori": "skola",
+  "sokord": [
+   "träslöjd",
+   "slöjd",
+   "trä",
+   "woodwork",
+   "snickra",
+   "hammare"
+  ]
+ },
+ {
+  "id": "syslojd",
+  "namn": "Syslöjd",
+  "kategori": "skola",
+  "sokord": [
+   "syslöjd",
+   "slöjd",
+   "sy",
+   "textil",
+   "tyg",
+   "nål",
+   "tråd"
+  ]
+ },
+ {
+  "id": "teknik",
+  "namn": "Teknik",
+  "kategori": "skola",
+  "sokord": [
+   "teknik",
+   "bygga",
+   "konstruktion",
+   "teknologi",
+   "kugghjul"
+  ]
+ },
+ {
+  "id": "hemkunskap",
+  "namn": "Hemkunskap",
+  "kategori": "skola",
+  "sokord": [
+   "hemkunskap",
+   "laga mat",
+   "matlagning",
+   "kök",
+   "baka"
+  ]
+ },
+ {
+  "id": "samling",
+  "namn": "Samling",
+  "kategori": "skola",
+  "sokord": [
+   "samling",
+   "morgonsamling",
+   "ring",
+   "möte",
+   "tillsammans",
+   "grupp"
+  ]
+ },
+ {
+  "id": "rast",
+  "namn": "Rast",
+  "kategori": "skola",
+  "sokord": [
+   "rast",
+   "paus",
+   "break",
+   "lek",
+   "ute",
+   "friminut"
+  ]
+ },
+ {
+  "id": "langrast",
+  "namn": "Långrast",
+  "kategori": "skola",
+  "sokord": [
+   "långrast",
+   "lång rast",
+   "stor rast",
+   "lunchrast",
+   "ute"
+  ]
+ },
+ {
+  "id": "friluftsdag",
+  "namn": "Friluftsdag",
+  "kategori": "skola",
+  "sokord": [
+   "friluftsdag",
+   "utflykt",
+   "skog",
+   "ute dag",
+   "excursion"
+  ]
+ },
+ {
+  "id": "bibliotek",
+  "namn": "Bibliotek",
+  "kategori": "skola",
+  "sokord": [
+   "bibliotek",
+   "böcker",
+   "läsa",
+   "library",
+   "bokhylla"
+  ]
+ },
+ {
+  "id": "dator",
+  "namn": "Dator",
+  "kategori": "skola",
+  "sokord": [
+   "dator",
+   "computer",
+   "skärm",
+   "digitalt",
+   "it"
+  ]
+ },
+ {
+  "id": "lasa",
+  "namn": "Läsa",
+  "kategori": "skola",
+  "sokord": [
+   "läsa",
+   "läsning",
+   "bok",
+   "read",
+   "läxa"
+  ]
+ },
+ {
+  "id": "skriva",
+  "namn": "Skriva",
+  "kategori": "skola",
+  "sokord": [
+   "skriva",
+   "skrivning",
+   "penna",
+   "write",
+   "skriv"
+  ]
+ },
+ {
+  "id": "rita",
+  "namn": "Rita",
+  "kategori": "skola",
+  "sokord": [
+   "rita",
+   "teckna",
+   "draw",
+   "penna",
+   "krita"
+  ]
+ },
+ {
+  "id": "mala",
+  "namn": "Måla",
+  "kategori": "skola",
+  "sokord": [
+   "måla",
+   "paint",
+   "pensel",
+   "färg"
+  ]
+ },
+ {
+  "id": "klippa",
+  "namn": "Klippa",
+  "kategori": "skola",
+  "sokord": [
+   "klippa",
+   "sax",
+   "cut",
+   "klipp"
+  ]
+ },
+ {
+  "id": "klistra",
+  "namn": "Klistra",
+  "kategori": "skola",
+  "sokord": [
+   "klistra",
+   "lim",
+   "glue",
+   "paste"
+  ]
+ },
+ {
+  "id": "sjunga",
+  "namn": "Sjunga",
+  "kategori": "skola",
+  "sokord": [
+   "sjunga",
+   "sång",
+   "sing",
+   "song",
+   "musik",
+   "röst"
+  ]
+ },
+ {
+  "id": "laxa",
+  "namn": "Läxa",
+  "kategori": "skola",
+  "sokord": [
+   "läxa",
+   "hemläxa",
+   "homework",
+   "läsa hemma",
+   "uppgift"
+  ]
+ },
+ {
+  "id": "prov",
+  "namn": "Prov",
+  "kategori": "skola",
+  "sokord": [
+   "prov",
+   "test",
+   "examen",
+   "quiz",
+   "skrivning"
+  ]
+ },
+ {
+  "id": "vakna",
+  "namn": "Vakna",
+  "kategori": "vardag",
+  "sokord": [
+   "vakna",
+   "wake",
+   "morgon",
+   "upp",
+   "vaknar"
+  ]
+ },
+ {
+  "id": "frukost",
+  "namn": "Frukost",
+  "kategori": "vardag",
+  "sokord": [
+   "frukost",
+   "breakfast",
+   "morgonmat",
+   "äta morgon",
+   "flingor"
+  ]
+ },
+ {
+  "id": "lunch",
+  "namn": "Lunch",
+  "kategori": "vardag",
+  "sokord": [
+   "lunch",
+   "middag i skolan",
+   "lunchtid",
+   "mat",
+   "lunchlåda"
+  ]
+ },
+ {
+  "id": "middag",
+  "namn": "Middag",
+  "kategori": "vardag",
+  "sokord": [
+   "middag",
+   "dinner",
+   "kvällsmat",
+   "äta kväll"
+  ]
+ },
+ {
+  "id": "mellanmal",
+  "namn": "Mellanmål",
+  "kategori": "vardag",
+  "sokord": [
+   "mellanmål",
+   "snack",
+   "fruktstund",
+   "äta mellan"
+  ]
+ },
+ {
+  "id": "ata",
+  "namn": "Äta",
+  "kategori": "vardag",
+  "sokord": [
+   "äta",
+   "eat",
+   "mat",
+   "måltid",
+   "tugga"
+  ]
+ },
+ {
+  "id": "dricka",
+  "namn": "Dricka",
+  "kategori": "vardag",
+  "sokord": [
+   "dricka",
+   "drink",
+   "vatten",
+   "saft",
+   "dryck"
+  ]
+ },
+ {
+  "id": "borsta_tander",
+  "namn": "Borsta tänder",
+  "kategori": "vardag",
+  "sokord": [
+   "borsta tänder",
+   "tandborste",
+   "tänder",
+   "tandhygien",
+   "brush teeth"
+  ]
+ },
+ {
+  "id": "tvatta_hander",
+  "namn": "Tvätta händer",
+  "kategori": "vardag",
+  "sokord": [
+   "tvätta händer",
+   "handtvätt",
+   "hygien",
+   "soap",
+   "tvål",
+   "händer"
+  ]
+ },
+ {
+  "id": "tvatta_ansiktet",
+  "namn": "Tvätta ansiktet",
+  "kategori": "vardag",
+  "sokord": [
+   "tvätta ansiktet",
+   "ansikte",
+   "hygien",
+   "tvätt"
+  ]
+ },
+ {
+  "id": "dusch",
+  "namn": "Dusch",
+  "kategori": "vardag",
+  "sokord": [
+   "dusch",
+   "shower",
+   "tvätta",
+   "bada",
+   "duscha"
+  ]
+ },
+ {
+  "id": "bada",
+  "namn": "Bada",
+  "kategori": "vardag",
+  "sokord": [
+   "bada",
+   "bad",
+   "bathtub",
+   "bath",
+   "tvätta"
+  ]
+ },
+ {
+  "id": "toalett",
+  "namn": "Toalett",
+  "kategori": "vardag",
+  "sokord": [
+   "toalett",
+   "toa",
+   "wc",
+   "kissa",
+   "bajsa",
+   "toalettbesök"
+  ]
+ },
+ {
+  "id": "kla_pa",
+  "namn": "Klä på sig",
+  "kategori": "vardag",
+  "sokord": [
+   "klä på sig",
+   "klä på",
+   "kläder",
+   "på med kläder",
+   "dress"
+  ]
+ },
+ {
+  "id": "kla_av",
+  "namn": "Klä av sig",
+  "kategori": "vardag",
+  "sokord": [
+   "klä av sig",
+   "klä av",
+   "av med kläder",
+   "undress"
+  ]
+ },
+ {
+  "id": "jacka",
+  "namn": "Jacka",
+  "kategori": "vardag",
+  "sokord": [
+   "jacka",
+   "ytterkläder",
+   "coat",
+   "jacka på",
+   "rock"
+  ]
+ },
+ {
+  "id": "skor",
+  "namn": "Skor",
+  "kategori": "vardag",
+  "sokord": [
+   "skor",
+   "shoes",
+   "sneakers",
+   "skor på",
+   "fötter"
+  ]
+ },
+ {
+  "id": "ryggsack",
+  "namn": "Ryggsäck",
+  "kategori": "vardag",
+  "sokord": [
+   "ryggsäck",
+   "väska",
+   "backpack",
+   "skolväska",
+   "bag"
+  ]
+ },
+ {
+  "id": "packa",
+  "namn": "Packa",
+  "kategori": "vardag",
+  "sokord": [
+   "packa",
+   "packa väskan",
+   "ryggsäck",
+   "förbereda"
+  ]
+ },
+ {
+  "id": "sova",
+  "namn": "Sova",
+  "kategori": "vardag",
+  "sokord": [
+   "sova",
+   "sov",
+   "sleep",
+   "natt",
+   "säng",
+   "lägga sig"
+  ]
+ },
+ {
+  "id": "vila",
+  "namn": "Vila",
+  "kategori": "vardag",
+  "sokord": [
+   "vila",
+   "rest",
+   "paus",
+   "lugn stund",
+   "återhämtning"
+  ]
+ },
+ {
+  "id": "paus",
+  "namn": "Paus",
+  "kategori": "vardag",
+  "sokord": [
+   "paus",
+   "pause",
+   "break",
+   "stopp",
+   "vila",
+   "timeout"
+  ]
+ },
+ {
+  "id": "laga_mat",
+  "namn": "Laga mat",
+  "kategori": "vardag",
+  "sokord": [
+   "laga mat",
+   "matlagning",
+   "cook",
+   "laga",
+   "kök"
+  ]
+ },
+ {
+  "id": "baka",
+  "namn": "Baka",
+  "kategori": "vardag",
+  "sokord": [
+   "baka",
+   "baking",
+   "bröd",
+   "deg",
+   "kaka"
+  ]
+ },
+ {
+  "id": "diska",
+  "namn": "Diska",
+  "kategori": "vardag",
+  "sokord": [
+   "diska",
+   "disk",
+   "dishes",
+   "tvätta tallrikar"
+  ]
+ },
+ {
+  "id": "stada",
+  "namn": "Städa",
+  "kategori": "vardag",
+  "sokord": [
+   "städa",
+   "clean",
+   "städning",
+   "sopa",
+   "städ"
+  ]
+ },
+ {
+  "id": "plocka_undan",
+  "namn": "Plocka undan",
+  "kategori": "vardag",
+  "sokord": [
+   "plocka undan",
+   "plocka",
+   "rensa",
+   "ordning",
+   "städa undan"
+  ]
+ },
+ {
+  "id": "borsta_haret",
+  "namn": "Borsta håret",
+  "kategori": "vardag",
+  "sokord": [
+   "borsta håret",
+   "hår",
+   "kam",
+   "borste",
+   "hair"
+  ]
+ },
+ {
+  "id": "vanta",
+  "namn": "Vänta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vänta",
+   "wait",
+   "väntan",
+   "dröj",
+   "stanna kvar"
+  ]
+ },
+ {
+  "id": "tyst",
+  "namn": "Tyst",
+  "kategori": "instruktioner",
+  "sokord": [
+   "tyst",
+   "quiet",
+   "shh",
+   "tystnad",
+   "hysch",
+   "finger på läpparna"
+  ]
+ },
+ {
+  "id": "lyssna",
+  "namn": "Lyssna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lyssna",
+   "listen",
+   "hör",
+   "öron",
+   "uppmärksam"
+  ]
+ },
+ {
+  "id": "titta",
+  "namn": "Titta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "titta",
+   "look",
+   "se",
+   "ögon",
+   "kolla"
+  ]
+ },
+ {
+  "id": "racka_upp",
+  "namn": "Räcka upp handen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "räcka upp handen",
+   "räck upp",
+   "hand",
+   "raise hand",
+   "fråga"
+  ]
+ }
+]
