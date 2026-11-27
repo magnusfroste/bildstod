@@ -1937,5 +1937,17 @@
    "bokpärm",
    "lärobok"
   ]
+ },
+ {
+  "id": "penna",
+  "namn": "Penna",
+  "kategori": "foremal",
+  "sokord": [
+   "penna",
+   "pencil",
+   "blyertspenna",
+   "skriva",
+   "pen"
+  ]
  }
 ]
