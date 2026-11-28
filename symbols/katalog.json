@@ -3189,5 +3189,6505 @@
    "varlov"
   ],
   "subject": "a simple flower sprouting with two green leaves"
+ },
+ {
+  "id": "religion",
+  "namn": "Religion",
+  "kategori": "skola",
+  "sokord": [
+   "religion",
+   "tro",
+   "gud",
+   "kyrka",
+   "andlighet"
+  ],
+  "subject": "two open hands pressed together in prayer with a small star above, no text"
+ },
+ {
+  "id": "historia",
+  "namn": "Historia",
+  "kategori": "skola",
+  "sokord": [
+   "historia",
+   "förr",
+   "gammalt",
+   "tid",
+   "förhistoria"
+  ],
+  "subject": "a clay amphora with two handles and a simple wave pattern, terracotta, no text"
+ },
+ {
+  "id": "geografi",
+  "namn": "Geografi",
+  "kategori": "skola",
+  "sokord": [
+   "geografi",
+   "karta",
+   "länder",
+   "jorden",
+   "världen"
+  ],
+  "subject": "a folded paper map with a winding road and a round location pin, no text"
+ },
+ {
+  "id": "biologi",
+  "namn": "Biologi",
+  "kategori": "skola",
+  "sokord": [
+   "biologi",
+   "natur",
+   "växter",
+   "djur",
+   "liv"
+  ],
+  "subject": "a small green sprout with two leaves growing from a brown soil mound, no text"
+ },
+ {
+  "id": "fysik",
+  "namn": "Fysik",
+  "kategori": "skola",
+  "sokord": [
+   "fysik",
+   "kraft",
+   "rörelse",
+   "experiment",
+   "naturvetenskap"
+  ],
+  "subject": "a wooden ramp with a ball rolling down and a curved motion arrow, no text"
+ },
+ {
+  "id": "kemi",
+  "namn": "Kemi",
+  "kategori": "skola",
+  "sokord": [
+   "kemi",
+   "experiment",
+   "ämnen",
+   "laboration",
+   "provrör"
+  ],
+  "subject": "two glass test tubes in a wooden rack, one holding blue liquid, no text"
+ },
+ {
+  "id": "samhallskunskap",
+  "namn": "Samhällskunskap",
+  "kategori": "skola",
+  "sokord": [
+   "samhällskunskap",
+   "demokrati",
+   "rösta",
+   "samhälle",
+   "medborgare"
+  ],
+  "subject": "a hand dropping a folded paper into a slot on a closed ballot box, no text"
+ },
+ {
+  "id": "teckensprak",
+  "namn": "Teckenspråk",
+  "kategori": "skola",
+  "sokord": [
+   "teckenspråk",
+   "tecken",
+   "händer",
+   "kommunikation",
+   "språk"
+  ],
+  "subject": "two open hands facing each other making a simple sign, blue sleeves, no text"
+ },
+ {
+  "id": "rakna",
+  "namn": "Räkna",
+  "kategori": "skola",
+  "sokord": [
+   "räkna",
+   "matte",
+   "kulram",
+   "antal",
+   "siffror"
+  ],
+  "subject": "a wooden abacus with three rows of colored beads on rods, no text"
+ },
+ {
+  "id": "grupparbete",
+  "namn": "Grupparbete",
+  "kategori": "skola",
+  "sokord": [
+   "grupparbete",
+   "grupp",
+   "samarbete",
+   "tillsammans",
+   "projekt"
+  ],
+  "subject": "four small figures around a round table with papers in the middle, no text"
+ },
+ {
+  "id": "redovisa",
+  "namn": "Redovisa",
+  "kategori": "skola",
+  "sokord": [
+   "redovisa",
+   "presentera",
+   "berätta",
+   "redovisning",
+   "framföra"
+  ],
+  "subject": "a standing figure pointing at a blank board with a short stick, no text"
+ },
+ {
+  "id": "studiedag",
+  "namn": "Studiedag",
+  "kategori": "skola",
+  "sokord": [
+   "studiedag",
+   "ledig",
+   "fri dag",
+   "kalender",
+   "planering"
+  ],
+  "subject": "a calendar page with blank squares and one large yellow star, no text"
+ },
+ {
+  "id": "skolstart",
+  "namn": "Skolstart",
+  "kategori": "skola",
+  "sokord": [
+   "skolstart",
+   "börja skolan",
+   "första dagen",
+   "skola",
+   "morgon"
+  ],
+  "subject": "a school building with an open door and a green arrow pointing inside, no text"
+ },
+ {
+  "id": "skolslut",
+  "namn": "Skolslut",
+  "kategori": "skola",
+  "sokord": [
+   "skolslut",
+   "sluta",
+   "hem",
+   "sista lektionen",
+   "eftermiddag"
+  ],
+  "subject": "a school building with an open door and an orange arrow pointing outside, no text"
+ },
+ {
+  "id": "vikarie",
+  "namn": "Vikarie",
+  "kategori": "skola",
+  "sokord": [
+   "vikarie",
+   "ersättare",
+   "ny lärare",
+   "vicka",
+   "personal"
+  ],
+  "subject": "an adult figure holding a clipboard and waving one hand, no text"
+ },
+ {
+  "id": "skap",
+  "namn": "Skåp",
+  "kategori": "skola",
+  "sokord": [
+   "skåp",
+   "förvaring",
+   "låda",
+   "hänglås",
+   "skolskåp"
+  ],
+  "subject": "a tall metal locker with a small padlock and a vent slot, no text"
+ },
+ {
+  "id": "whiteboard",
+  "namn": "Whiteboard",
+  "kategori": "skola",
+  "sokord": [
+   "whiteboard",
+   "tavla",
+   "skrivtavla",
+   "penna",
+   "sudda"
+  ],
+  "subject": "a blank white wall board with a marker and eraser on its tray, no text"
+ },
+ {
+  "id": "utvecklingssamtal",
+  "namn": "Utvecklingssamtal",
+  "kategori": "skola",
+  "sokord": [
+   "utvecklingssamtal",
+   "samtal",
+   "möte",
+   "föräldrar",
+   "lärare"
+  ],
+  "subject": "two adults and one child sitting around a small round table, no text"
+ },
+ {
+  "id": "foraldramote",
+  "namn": "Föräldramöte",
+  "kategori": "skola",
+  "sokord": [
+   "föräldramöte",
+   "möte",
+   "föräldrar",
+   "information",
+   "skola"
+  ],
+  "subject": "three adult figures seated in a row facing a blank board, no text"
+ },
+ {
+  "id": "skolskoterska",
+  "namn": "Skolsköterska",
+  "kategori": "skola",
+  "sokord": [
+   "skolsköterska",
+   "sjuksköterska",
+   "hälsa",
+   "vård",
+   "skola"
+  ],
+  "subject": "a figure with a white nurse cap and a small red cross on the chest, no text"
+ },
+ {
+  "id": "kurator",
+  "namn": "Kurator",
+  "kategori": "skola",
+  "sokord": [
+   "kurator",
+   "samtal",
+   "stöd",
+   "prata",
+   "elevhälsa"
+  ],
+  "subject": "a seated adult figure with a speech bubble holding a small heart, no text"
+ },
+ {
+  "id": "hoglasning",
+  "namn": "Högläsning",
+  "kategori": "skola",
+  "sokord": [
+   "högläsning",
+   "läsa högt",
+   "bok",
+   "berättelse",
+   "lyssna"
+  ],
+  "subject": "an adult figure holding an open book toward two seated children, no text"
+ },
+ {
+  "id": "skolavslutning",
+  "namn": "Skolavslutning",
+  "kategori": "skola",
+  "sokord": [
+   "skolavslutning",
+   "avslutning",
+   "sommar",
+   "fest",
+   "student"
+  ],
+  "subject": "a black graduation cap with a tassel and a small star, no text"
+ },
+ {
+  "id": "skolklocka",
+  "namn": "Skolklocka",
+  "kategori": "skola",
+  "sokord": [
+   "skolklocka",
+   "ringklocka",
+   "signal",
+   "lektion",
+   "klocka"
+  ],
+  "subject": "a round brass school bell with a handle and two sound arcs, no text"
+ },
+ {
+  "id": "schema",
+  "namn": "Schema",
+  "kategori": "skola",
+  "sokord": [
+   "schema",
+   "plan",
+   "vecka",
+   "tider",
+   "översikt"
+  ],
+  "subject": "a grid of twelve blank colored squares arranged in four rows, no text"
+ },
+ {
+  "id": "rektor",
+  "namn": "Rektor",
+  "kategori": "skola",
+  "sokord": [
+   "rektor",
+   "chef",
+   "skolledare",
+   "kontor",
+   "vuxen"
+  ],
+  "subject": "an adult figure with a tie standing behind a desk with a key, no text"
+ },
+ {
+  "id": "skolhus",
+  "namn": "Skolhus",
+  "kategori": "skola",
+  "sokord": [
+   "skolhus",
+   "skola",
+   "byggnad",
+   "skolgård",
+   "klassrum"
+  ],
+  "subject": "a small school building with a flagpole, a door and three windows, no text"
+ },
+ {
+  "id": "trafikvakt",
+  "namn": "Trafikvakt",
+  "kategori": "skola",
+  "sokord": [
+   "trafikvakt",
+   "skolväg",
+   "säkerhet",
+   "stopp",
+   "vuxen"
+  ],
+  "subject": "a figure in a reflective vest holding a round stop paddle, no text"
+ },
+ {
+  "id": "lagerskola",
+  "namn": "Lägerskola",
+  "kategori": "skola",
+  "sokord": [
+   "lägerskola",
+   "läger",
+   "tält",
+   "övernatta",
+   "utflykt"
+  ],
+  "subject": "a dome tent with an open flap and a small lantern beside it, no text"
+ },
+ {
+  "id": "matsack",
+  "namn": "Matsäck",
+  "kategori": "skola",
+  "sokord": [
+   "matsäck",
+   "mat",
+   "utflykt",
+   "termos",
+   "picknick"
+  ],
+  "subject": "a woven picnic basket with a thermos and a sandwich sticking out, no text"
+ },
+ {
+  "id": "idrottsklader",
+  "namn": "Idrottskläder",
+  "kategori": "skola",
+  "sokord": [
+   "idrottskläder",
+   "ombyte",
+   "shorts",
+   "tröja",
+   "gympa"
+  ],
+  "subject": "a folded t-shirt, shorts and one sneaker arranged together, no text"
+ },
+ {
+  "id": "arbetsblad",
+  "namn": "Arbetsblad",
+  "kategori": "skola",
+  "sokord": [
+   "arbetsblad",
+   "papper",
+   "uppgift",
+   "stencil",
+   "skriva"
+  ],
+  "subject": "a stack of two paper sheets with dotted writing lines and a pencil, no text"
+ },
+ {
+  "id": "staffli",
+  "namn": "Staffli",
+  "kategori": "skola",
+  "sokord": [
+   "staffli",
+   "målning",
+   "konst",
+   "duk",
+   "atelje"
+  ],
+  "subject": "a wooden easel holding a blank canvas with a paintbrush on the ledge, no text"
+ },
+ {
+  "id": "forklade",
+  "namn": "Förkläde",
+  "kategori": "skola",
+  "sokord": [
+   "förkläde",
+   "skydda",
+   "kök",
+   "slöjd",
+   "kläder"
+  ],
+  "subject": "a blue bib apron with a front pocket and two neck straps, no text"
+ },
+ {
+  "id": "visp",
+  "namn": "Visp",
+  "kategori": "skola",
+  "sokord": [
+   "visp",
+   "grädde",
+   "blanda",
+   "kök",
+   "redskap"
+  ],
+  "subject": "a metal balloon whisk with a rounded handle and wire loops, no text"
+ },
+ {
+  "id": "sandpapper",
+  "namn": "Sandpapper",
+  "kategori": "skola",
+  "sokord": [
+   "sandpapper",
+   "slipa",
+   "trä",
+   "yta",
+   "slöjd"
+  ],
+  "subject": "a rectangular sanding block with rough paper and small grit dots, no text"
+ },
+ {
+  "id": "skyddsglasogon",
+  "namn": "Skyddsglasögon",
+  "kategori": "skola",
+  "sokord": [
+   "skyddsglasögon",
+   "glasögon",
+   "skydd",
+   "experiment",
+   "slöjd"
+  ],
+  "subject": "a pair of clear safety goggles with a thick elastic strap, no text"
+ },
+ {
+  "id": "labbrock",
+  "namn": "Labbrock",
+  "kategori": "skola",
+  "sokord": [
+   "labbrock",
+   "rock",
+   "skydd",
+   "laboration",
+   "kemi"
+  ],
+  "subject": "a long white lab coat with buttons, a collar and two pockets, no text"
+ },
+ {
+  "id": "matglas",
+  "namn": "Mätglas",
+  "kategori": "skola",
+  "sokord": [
+   "mätglas",
+   "mäta",
+   "vätska",
+   "kemi",
+   "bägare"
+  ],
+  "subject": "a glass measuring beaker with tick marks and blue liquid inside, no text"
+ },
+ {
+  "id": "vag",
+  "namn": "Våg",
+  "kategori": "skola",
+  "sokord": [
+   "våg",
+   "väga",
+   "balans",
+   "tyngd",
+   "mäta"
+  ],
+  "subject": "a simple balance scale with two hanging pans and a central needle, no text"
+ },
+ {
+  "id": "magnet",
+  "namn": "Magnet",
+  "kategori": "skola",
+  "sokord": [
+   "magnet",
+   "magnetisk",
+   "fysik",
+   "dras till",
+   "metall"
+  ],
+  "subject": "a red horseshoe magnet with two pale ends and three small nails, no text"
+ },
+ {
+  "id": "skelett",
+  "namn": "Skelett",
+  "kategori": "skola",
+  "sokord": [
+   "skelett",
+   "ben",
+   "kroppen",
+   "biologi",
+   "skalle"
+  ],
+  "subject": "a friendly standing skeleton with a round skull and simple rib lines, no text"
+ },
+ {
+  "id": "lov",
+  "namn": "Löv",
+  "kategori": "skola",
+  "sokord": [
+   "löv",
+   "blad",
+   "träd",
+   "höst",
+   "natur"
+  ],
+  "subject": "a single green leaf with visible veins and a short stem, no text"
+ },
+ {
+  "id": "kikare",
+  "namn": "Kikare",
+  "kategori": "skola",
+  "sokord": [
+   "kikare",
+   "titta",
+   "fåglar",
+   "utflykt",
+   "se långt"
+  ],
+  "subject": "a pair of binoculars with two round lenses and a center hinge, no text"
+ },
+ {
+  "id": "sopsortering",
+  "namn": "Sopsortering",
+  "kategori": "skola",
+  "sokord": [
+   "sopsortering",
+   "återvinning",
+   "papperskorg",
+   "miljö",
+   "skräp"
+  ],
+  "subject": "three small bins in green, blue and grey standing in a row, no text"
+ },
+ {
+  "id": "pennvassare",
+  "namn": "Pennvässare",
+  "kategori": "skola",
+  "sokord": [
+   "pennvässare",
+   "vässa",
+   "penna",
+   "redskap",
+   "skrivande"
+  ],
+  "subject": "a small block pencil sharpener with a pencil inserted in the hole, no text"
+ },
+ {
+  "id": "pennfack",
+  "namn": "Pennfack",
+  "kategori": "skola",
+  "sokord": [
+   "pennfack",
+   "pencil case",
+   "pennor",
+   "förvaring",
+   "skolväska"
+  ],
+  "subject": "an open fabric pencil case with three pencils and a ruler inside, no text"
+ },
+ {
+  "id": "overstrykningspenna",
+  "namn": "Överstrykningspenna",
+  "kategori": "skola",
+  "sokord": [
+   "överstrykningspenna",
+   "markera",
+   "penna",
+   "färg",
+   "studera"
+  ],
+  "subject": "a thick yellow highlighter pen with a bright yellow stroke beside it, no text"
+ },
+ {
+  "id": "mapp",
+  "namn": "Mapp",
+  "kategori": "skola",
+  "sokord": [
+   "mapp",
+   "papper",
+   "dokument",
+   "förvaring",
+   "skola"
+  ],
+  "subject": "a cardboard folder with papers sticking out of the top, no text"
+ },
+ {
+  "id": "parm",
+  "namn": "Pärm",
+  "kategori": "skola",
+  "sokord": [
+   "pärm",
+   "ringpärm",
+   "papper",
+   "förvaring",
+   "dokument"
+  ],
+  "subject": "a ring binder with metal rings and a few blank pages, no text"
+ },
+ {
+  "id": "haftapparat",
+  "namn": "Häftapparat",
+  "kategori": "skola",
+  "sokord": [
+   "häftapparat",
+   "häfta",
+   "papper",
+   "kontor",
+   "redskap"
+  ],
+  "subject": "a stapler pressing one staple into two paper sheets, no text"
+ },
+ {
+  "id": "gem",
+  "namn": "Gem",
+  "kategori": "skola",
+  "sokord": [
+   "gem",
+   "pappersklämma",
+   "hålla ihop",
+   "kontor",
+   "papper"
+  ],
+  "subject": "a single metal paperclip bent in a double loop, no text"
+ },
+ {
+  "id": "tejp",
+  "namn": "Tejp",
+  "kategori": "skola",
+  "sokord": [
+   "tejp",
+   "tejpa",
+   "limma",
+   "rulle",
+   "kontor"
+  ],
+  "subject": "a tape dispenser with a roll of clear tape and a cut strip, no text"
+ },
+ {
+  "id": "linjal",
+  "namn": "Linjal",
+  "kategori": "skola",
+  "sokord": [
+   "linjal",
+   "mäta",
+   "rita rakt",
+   "längd",
+   "redskap"
+  ],
+  "subject": "a straight wooden ruler with small tick marks and no numbers, no text"
+ },
+ {
+  "id": "gradskiva",
+  "namn": "Gradskiva",
+  "kategori": "skola",
+  "sokord": [
+   "gradskiva",
+   "vinkel",
+   "mäta",
+   "matematik",
+   "rita"
+  ],
+  "subject": "a clear semicircular protractor with tick marks along its curved edge, no text"
+ },
+ {
+  "id": "passare",
+  "namn": "Passare",
+  "kategori": "skola",
+  "sokord": [
+   "passare",
+   "cirkel",
+   "rita",
+   "matematik",
+   "redskap"
+  ],
+  "subject": "a metal drawing compass with two pointed legs drawing a circle, no text"
+ },
+ {
+  "id": "raknedosa",
+  "namn": "Räknedosa",
+  "kategori": "skola",
+  "sokord": [
+   "räknedosa",
+   "miniräknare",
+   "räkna",
+   "matte",
+   "knappar"
+  ],
+  "subject": "a small calculator with a blank screen and rows of round buttons, no text"
+ },
+ {
+  "id": "krita",
+  "namn": "Krita",
+  "kategori": "skola",
+  "sokord": [
+   "krita",
+   "tavla",
+   "skriva",
+   "rita",
+   "färg"
+  ],
+  "subject": "two thick white chalk sticks with a little chalk dust, no text"
+ },
+ {
+  "id": "kartbok",
+  "namn": "Kartbok",
+  "kategori": "skola",
+  "sokord": [
+   "kartbok",
+   "atlas",
+   "karta",
+   "länder",
+   "geografi"
+  ],
+  "subject": "an open atlas book showing a simple map with blue water, no text"
+ },
+ {
+  "id": "mikroskop",
+  "namn": "Mikroskop",
+  "kategori": "skola",
+  "sokord": [
+   "mikroskop",
+   "titta nära",
+   "biologi",
+   "lins",
+   "laboration"
+  ],
+  "subject": "a simple microscope with an eyepiece, stage and round mirror, no text"
+ },
+ {
+  "id": "kompass",
+  "namn": "Kompass",
+  "kategori": "skola",
+  "sokord": [
+   "kompass",
+   "riktning",
+   "norr",
+   "hitta",
+   "utflykt"
+  ],
+  "subject": "a round compass with a red and white needle and a small ring, no text"
+ },
+ {
+  "id": "gips",
+  "namn": "Gips",
+  "kategori": "skola",
+  "sokord": [
+   "gips",
+   "bruten arm",
+   "skada",
+   "skydda",
+   "sjukvård"
+  ],
+  "subject": "a white plaster cast wrapped around a bent forearm and hand, no text"
+ },
+ {
+  "id": "horselkapor",
+  "namn": "Hörselkåpor",
+  "kategori": "skola",
+  "sokord": [
+   "hörselkåpor",
+   "skydda öron",
+   "ljud",
+   "koncentration",
+   "skola"
+  ],
+  "subject": "a pair of blue ear defenders with a padded headband, no text"
+ },
+ {
+  "id": "bokmarke",
+  "namn": "Bokmärke",
+  "kategori": "skola",
+  "sokord": [
+   "bokmärke",
+   "bok",
+   "läsa",
+   "minnas sida",
+   "tassel"
+  ],
+  "subject": "a long paper bookmark with a tassel and a small star at the top, no text"
+ },
+ {
+  "id": "papperskorg",
+  "namn": "Papperskorg",
+  "kategori": "skola",
+  "sokord": [
+   "papperskorg",
+   "skräp",
+   "slänga",
+   "städa",
+   "korg"
+  ],
+  "subject": "a small wire waste basket with two crumpled paper balls inside, no text"
+ },
+ {
+  "id": "mandag",
+  "namn": "Måndag",
+  "kategori": "tid",
+  "sokord": [
+   "måndag",
+   "veckodag",
+   "må",
+   "arbetsdag",
+   "vecka"
+  ],
+  "subject": "a row of seven blank calendar squares with the first filled red, no text"
+ },
+ {
+  "id": "tisdag",
+  "namn": "Tisdag",
+  "kategori": "tid",
+  "sokord": [
+   "tisdag",
+   "veckodag",
+   "ti",
+   "arbetsdag",
+   "vecka"
+  ],
+  "subject": "a row of seven blank calendar squares with the second filled blue, no text"
+ },
+ {
+  "id": "onsdag",
+  "namn": "Onsdag",
+  "kategori": "tid",
+  "sokord": [
+   "onsdag",
+   "veckodag",
+   "on",
+   "arbetsdag",
+   "vecka"
+  ],
+  "subject": "a row of seven blank calendar squares with the third filled green, no text"
+ },
+ {
+  "id": "torsdag",
+  "namn": "Torsdag",
+  "kategori": "tid",
+  "sokord": [
+   "torsdag",
+   "veckodag",
+   "to",
+   "arbetsdag",
+   "vecka"
+  ],
+  "subject": "a row of seven blank calendar squares with the fourth filled yellow, no text"
+ },
+ {
+  "id": "fredag",
+  "namn": "Fredag",
+  "kategori": "tid",
+  "sokord": [
+   "fredag",
+   "veckodag",
+   "fre",
+   "arbetsdag",
+   "vecka"
+  ],
+  "subject": "a row of seven blank calendar squares with the fifth filled orange, no text"
+ },
+ {
+  "id": "lordag",
+  "namn": "Lördag",
+  "kategori": "tid",
+  "sokord": [
+   "lördag",
+   "veckodag",
+   "lö",
+   "helg",
+   "vecka"
+  ],
+  "subject": "a row of seven blank calendar squares with the sixth filled purple, no text"
+ },
+ {
+  "id": "sondag",
+  "namn": "Söndag",
+  "kategori": "tid",
+  "sokord": [
+   "söndag",
+   "veckodag",
+   "sö",
+   "helg",
+   "vecka"
+  ],
+  "subject": "a row of seven blank calendar squares with the seventh filled teal, no text"
+ },
+ {
+  "id": "nu",
+  "namn": "Nu",
+  "kategori": "tid",
+  "sokord": [
+   "nu",
+   "genast",
+   "direkt",
+   "just nu",
+   "tid"
+  ],
+  "subject": "a round clock face with a solid dot in the center and two hands, no text"
+ },
+ {
+  "id": "snart",
+  "namn": "Snart",
+  "kategori": "tid",
+  "sokord": [
+   "snart",
+   "strax",
+   "om lite",
+   "tid",
+   "vänta"
+  ],
+  "subject": "a round clock with hands close together and two small motion arcs, no text"
+ },
+ {
+  "id": "senare",
+  "namn": "Senare",
+  "kategori": "tid",
+  "sokord": [
+   "senare",
+   "efteråt",
+   "om ett tag",
+   "tid",
+   "sen"
+  ],
+  "subject": "a round clock with a curved clockwise arrow and a small crescent moon, no text"
+ },
+ {
+  "id": "forst",
+  "namn": "Först",
+  "kategori": "tid",
+  "sokord": [
+   "först",
+   "första",
+   "börja",
+   "ordning",
+   "tid"
+  ],
+  "subject": "three round dots in a row with the left dot large and yellow, no text"
+ },
+ {
+  "id": "sedan",
+  "namn": "Sedan",
+  "kategori": "tid",
+  "sokord": [
+   "sedan",
+   "därefter",
+   "sen",
+   "ordning",
+   "tid"
+  ],
+  "subject": "three round dots in a row with a thick arrow to the middle dot, no text"
+ },
+ {
+  "id": "sist",
+  "namn": "Sist",
+  "kategori": "tid",
+  "sokord": [
+   "sist",
+   "sista",
+   "slut",
+   "ordning",
+   "tid"
+  ],
+  "subject": "three round dots in a row with the right dot large and orange, no text"
+ },
+ {
+  "id": "fore",
+  "namn": "Före",
+  "kategori": "tid",
+  "sokord": [
+   "före",
+   "innan",
+   "först",
+   "ordning",
+   "tid"
+  ],
+  "subject": "two square blocks side by side with an arrow pointing right to left, no text"
+ },
+ {
+  "id": "efter",
+  "namn": "Efter",
+  "kategori": "tid",
+  "sokord": [
+   "efter",
+   "sedan",
+   "därefter",
+   "ordning",
+   "tid"
+  ],
+  "subject": "two square blocks side by side with an arrow pointing left to right, no text"
+ },
+ {
+  "id": "timme",
+  "namn": "Timme",
+  "kategori": "tid",
+  "sokord": [
+   "timme",
+   "60 minuter",
+   "klocka",
+   "tid",
+   "lång stund"
+  ],
+  "subject": "a round clock face with a full circular arrow around its edge, no text"
+ },
+ {
+  "id": "minut",
+  "namn": "Minut",
+  "kategori": "tid",
+  "sokord": [
+   "minut",
+   "kort stund",
+   "klocka",
+   "tid",
+   "snabb"
+  ],
+  "subject": "a round clock face with one small pie slice shaded blue, no text"
+ },
+ {
+  "id": "vecka",
+  "namn": "Vecka",
+  "kategori": "tid",
+  "sokord": [
+   "vecka",
+   "7 dagar",
+   "kalender",
+   "tid",
+   "schema"
+  ],
+  "subject": "a calendar strip of seven blank squares with a bracket underneath, no text"
+ },
+ {
+  "id": "manad",
+  "namn": "Månad",
+  "kategori": "tid",
+  "sokord": [
+   "månad",
+   "kalender",
+   "fyra veckor",
+   "tid",
+   "datum"
+  ],
+  "subject": "a calendar page with four rows of blank squares and a corner fold, no text"
+ },
+ {
+  "id": "ar",
+  "namn": "År",
+  "kategori": "tid",
+  "sokord": [
+   "år",
+   "tolv månader",
+   "kalender",
+   "tid",
+   "årstid"
+  ],
+  "subject": "a calendar page with a small tree, sun, leaf and snowflake around it, no text"
+ },
+ {
+  "id": "stationar_dator",
+  "namn": "Stationär dator",
+  "kategori": "teknik",
+  "sokord": [
+   "dator",
+   "stationär",
+   "datortorn",
+   "skrivbord",
+   "pc"
+  ],
+  "subject": "a desktop computer tower beside a monitor with a blank screen, no text"
+ },
+ {
+  "id": "laptop",
+  "namn": "Laptop",
+  "kategori": "teknik",
+  "sokord": [
+   "laptop",
+   "bärbar dator",
+   "dator",
+   "skärm",
+   "tangentbord"
+  ],
+  "subject": "an open laptop with a blank screen and a visible keyboard, no text"
+ },
+ {
+  "id": "tangentbord",
+  "namn": "Tangentbord",
+  "kategori": "teknik",
+  "sokord": [
+   "tangentbord",
+   "knappar",
+   "skriva",
+   "dator",
+   "tillbehör"
+  ],
+  "subject": "a rectangular keyboard with rows of blank keys, no text"
+ },
+ {
+  "id": "dator_mus",
+  "namn": "Datormus",
+  "kategori": "teknik",
+  "sokord": [
+   "datormus",
+   "mus",
+   "klicka",
+   "dator",
+   "tillbehör"
+  ],
+  "subject": "a computer mouse with a scroll wheel and a short cable, no text"
+ },
+ {
+  "id": "skarm",
+  "namn": "Skärm",
+  "kategori": "teknik",
+  "sokord": [
+   "skärm",
+   "bildskärm",
+   "monitor",
+   "dator",
+   "bild"
+  ],
+  "subject": "a wide flat monitor on a stand with a blank pale screen, no text"
+ },
+ {
+  "id": "laddare",
+  "namn": "Laddare",
+  "kategori": "teknik",
+  "sokord": [
+   "laddare",
+   "ladda",
+   "ström",
+   "sladd",
+   "adapter"
+  ],
+  "subject": "a wall charger plug with a coiled cable and a small connector, no text"
+ },
+ {
+  "id": "batteri",
+  "namn": "Batteri",
+  "kategori": "teknik",
+  "sokord": [
+   "batteri",
+   "ström",
+   "energi",
+   "ladda",
+   "plus"
+  ],
+  "subject": "a single cylindrical battery with a plus cap and a lightning symbol, no text"
+ },
+ {
+  "id": "wifi",
+  "namn": "Wifi",
+  "kategori": "teknik",
+  "sokord": [
+   "wifi",
+   "nät",
+   "internet",
+   "router",
+   "signal"
+  ],
+  "subject": "a small router with three curved signal waves above it, no text"
+ },
+ {
+  "id": "hogtalare",
+  "namn": "Högtalare",
+  "kategori": "teknik",
+  "sokord": [
+   "högtalare",
+   "ljud",
+   "musik",
+   "spela",
+   "tillbehör"
+  ],
+  "subject": "a rectangular speaker with a round woofer and a small tweeter, no text"
+ },
+ {
+  "id": "kamera",
+  "namn": "Kamera",
+  "kategori": "teknik",
+  "sokord": [
+   "kamera",
+   "fota",
+   "bild",
+   "lins",
+   "tillbehör"
+  ],
+  "subject": "a compact camera with a round lens and a small flash, no text"
+ },
+ {
+  "id": "usb_minne",
+  "namn": "USB-minne",
+  "kategori": "teknik",
+  "sokord": [
+   "usb-minne",
+   "minne",
+   "lagra",
+   "dator",
+   "tillbehör"
+  ],
+  "subject": "a small USB stick with a metal connector and a key ring, no text"
+ },
+ {
+  "id": "skrivare",
+  "namn": "Skrivare",
+  "kategori": "teknik",
+  "sokord": [
+   "skrivare",
+   "skriva ut",
+   "papper",
+   "kontor",
+   "dator"
+  ],
+  "subject": "a desktop printer with a sheet of paper coming out, no text"
+ },
+ {
+  "id": "robot",
+  "namn": "Robot",
+  "kategori": "teknik",
+  "sokord": [
+   "robot",
+   "maskin",
+   "programmera",
+   "teknik",
+   "hjälpreda"
+  ],
+  "subject": "a friendly robot with a round head, antenna and two arms, no text"
+ },
+ {
+  "id": "app",
+  "namn": "App",
+  "kategori": "teknik",
+  "sokord": [
+   "app",
+   "program",
+   "telefon",
+   "ikon",
+   "digital"
+  ],
+  "subject": "a smartphone with a grid of four rounded app icons on screen, no text"
+ },
+ {
+  "id": "spelkontroll",
+  "namn": "Spelkontroll",
+  "kategori": "teknik",
+  "sokord": [
+   "spelkontroll",
+   "handkontroll",
+   "spela",
+   "knappar",
+   "tv-spel"
+  ],
+  "subject": "a game controller with two grips, a stick and four buttons, no text"
+ },
+ {
+  "id": "fjarrkontroll",
+  "namn": "Fjärrkontroll",
+  "kategori": "teknik",
+  "sokord": [
+   "fjärrkontroll",
+   "byta kanal",
+   "knappar",
+   "tv",
+   "tillbehör"
+  ],
+  "subject": "a remote control with a grid of buttons and one red button, no text"
+ },
+ {
+  "id": "sladd",
+  "namn": "Sladd",
+  "kategori": "teknik",
+  "sokord": [
+   "sladd",
+   "kabel",
+   "ström",
+   "ladda",
+   "trassel"
+  ],
+  "subject": "a coiled black cable with two different plugs at its ends, no text"
+ },
+ {
+  "id": "eluttag",
+  "namn": "Eluttag",
+  "kategori": "teknik",
+  "sokord": [
+   "eluttag",
+   "vägguttag",
+   "ström",
+   "kontakt",
+   "el"
+  ],
+  "subject": "a white wall socket with two round holes and a grounding pin, no text"
+ },
+ {
+  "id": "dronare",
+  "namn": "Drönare",
+  "kategori": "teknik",
+  "sokord": [
+   "drönare",
+   "flyga",
+   "kamera",
+   "robot",
+   "teknik"
+  ],
+  "subject": "a small quadcopter drone with four rotors and a camera, no text"
+ },
+ {
+  "id": "powerbank",
+  "namn": "Powerbank",
+  "kategori": "teknik",
+  "sokord": [
+   "powerbank",
+   "ladda",
+   "batteri",
+   "ström",
+   "portabel"
+  ],
+  "subject": "a flat power bank with four small lights and a USB port, no text"
+ },
+ {
+  "id": "stiga_upp",
+  "namn": "Stiga upp",
+  "kategori": "vardag",
+  "sokord": [
+   "stiga upp",
+   "gå upp",
+   "morgon",
+   "ur sängen",
+   "vakna"
+  ],
+  "subject": "a child sitting on the edge of a bed with feet on the floor and arms stretching up, no text"
+ },
+ {
+  "id": "badda_sangen",
+  "namn": "Bädda sängen",
+  "kategori": "vardag",
+  "sokord": [
+   "bädda",
+   "sängen",
+   "täcke",
+   "kudde",
+   "bädda säng"
+  ],
+  "subject": "a neatly made bed with a smooth blanket, one pillow and a folded corner, no text"
+ },
+ {
+  "id": "knyta_skor",
+  "namn": "Knyta skor",
+  "kategori": "vardag",
+  "sokord": [
+   "knyta skor",
+   "skosnöre",
+   "sko",
+   "knut",
+   "knyta"
+  ],
+  "subject": "two hands tying a bow on a single shoe with thick laces, no text"
+ },
+ {
+  "id": "ga_till_skolan",
+  "namn": "Gå till skolan",
+  "kategori": "vardag",
+  "sokord": [
+   "gå till skolan",
+   "skolväg",
+   "till skolan",
+   "ryggsäck",
+   "skola"
+  ],
+  "subject": "a child with a backpack walking toward a small school building with a flag, no text"
+ },
+ {
+  "id": "knappa_jackan",
+  "namn": "Knäppa jackan",
+  "kategori": "vardag",
+  "sokord": [
+   "knäppa",
+   "jacka",
+   "blixtlås",
+   "stänga jackan",
+   "dra upp"
+  ],
+  "subject": "two hands closing the zipper of a blue jacket, front view, no text"
+ },
+ {
+  "id": "torka_haret",
+  "namn": "Torka håret",
+  "kategori": "vardag",
+  "sokord": [
+   "torka hår",
+   "fön",
+   "hårtork",
+   "hår",
+   "torrt"
+  ],
+  "subject": "a hand holding a hairdryer blowing air at simple hair strands, no text"
+ },
+ {
+  "id": "ta_pa_pyjamas",
+  "namn": "Ta på pyjamas",
+  "kategori": "vardag",
+  "sokord": [
+   "pyjamas",
+   "nattkläder",
+   "ta på",
+   "kväll",
+   "sova"
+  ],
+  "subject": "a folded pajama top and trousers with a small moon above, no text"
+ },
+ {
+  "id": "slacka_lampan",
+  "namn": "Släcka lampan",
+  "kategori": "vardag",
+  "sokord": [
+   "släcka",
+   "lampa",
+   "knapp",
+   "mörkt",
+   "kväll"
+  ],
+  "subject": "a hand turning off a bedside lamp, dark room, small click lines, no text"
+ },
+ {
+  "id": "godnatt",
+  "namn": "Godnatt",
+  "kategori": "vardag",
+  "sokord": [
+   "godnatt",
+   "hejdå",
+   "natt",
+   "sova",
+   "vinka"
+  ],
+  "subject": "a small child hand waving beside a crescent moon and one star, no text"
+ },
+ {
+  "id": "godnattsaga",
+  "namn": "Godnattsaga",
+  "kategori": "vardag",
+  "sokord": [
+   "saga",
+   "godnattsaga",
+   "bok",
+   "läsa",
+   "natt"
+  ],
+  "subject": "an open picture book with a moon and two stars floating above it, no text"
+ },
+ {
+  "id": "dammsuga",
+  "namn": "Dammsuga",
+  "kategori": "vardag",
+  "sokord": [
+   "dammsuga",
+   "sug",
+   "damm",
+   "städa",
+   "golv"
+  ],
+  "subject": "a vacuum cleaner with a long hose and a floor nozzle, one dust speck, no text"
+ },
+ {
+  "id": "tvatta_klader",
+  "namn": "Tvätta kläder",
+  "kategori": "vardag",
+  "sokord": [
+   "tvätta kläder",
+   "tvättmaskin",
+   "tvätt",
+   "kläder",
+   "tvättid"
+  ],
+  "subject": "a front-loading washing machine with a round door and clothes inside, no text"
+ },
+ {
+  "id": "hanga_tvatt",
+  "namn": "Hänga tvätt",
+  "kategori": "vardag",
+  "sokord": [
+   "hänga tvätt",
+   "tvättlina",
+   "klädnypa",
+   "tvätt",
+   "torka"
+  ],
+  "subject": "a t-shirt and a sock hanging on a clothesline with two clothespins, no text"
+ },
+ {
+  "id": "vika_tvatt",
+  "namn": "Vika tvätt",
+  "kategori": "vardag",
+  "sokord": [
+   "vika tvätt",
+   "vika",
+   "handduk",
+   "tvätt",
+   "vikt"
+  ],
+  "subject": "two hands folding a rectangular towel on a flat surface, no text"
+ },
+ {
+  "id": "slanga_skrap",
+  "namn": "Slänga skräp",
+  "kategori": "vardag",
+  "sokord": [
+   "slänga skräp",
+   "sopor",
+   "papperskorg",
+   "skräp",
+   "kasta"
+  ],
+  "subject": "a hand dropping a tied trash bag into a round bin, no text"
+ },
+ {
+  "id": "kallsortera",
+  "namn": "Källsortera",
+  "kategori": "vardag",
+  "sokord": [
+   "källsortera",
+   "sortera",
+   "återvinning",
+   "panta",
+   "miljö"
+  ],
+  "subject": "three sorting bins in a row with a bottle, a can and a paper, no text"
+ },
+ {
+  "id": "vattna_blommor",
+  "namn": "Vattna blommor",
+  "kategori": "vardag",
+  "sokord": [
+   "vattna",
+   "blommor",
+   "vattenkanna",
+   "växt",
+   "sköta"
+  ],
+  "subject": "a watering can pouring water onto a potted flower, no text"
+ },
+ {
+  "id": "mata_katten",
+  "namn": "Mata katten",
+  "kategori": "vardag",
+  "sokord": [
+   "mata katten",
+   "katt",
+   "mat",
+   "skål",
+   "djur"
+  ],
+  "subject": "a cat eating from a small bowl on the floor, no text"
+ },
+ {
+  "id": "duka_bordet",
+  "namn": "Duka bordet",
+  "kategori": "vardag",
+  "sokord": [
+   "duka",
+   "bord",
+   "tallrik",
+   "bestick",
+   "glas"
+  ],
+  "subject": "a plate with a fork, knife and glass placed on a table, no text"
+ },
+ {
+  "id": "torka_av_bordet",
+  "namn": "Torka av bordet",
+  "kategori": "vardag",
+  "sokord": [
+   "torka bord",
+   "trasa",
+   "bord",
+   "städa",
+   "torka"
+  ],
+  "subject": "a hand with a cloth wiping a rectangular table top, no text"
+ },
+ {
+  "id": "torka_disk",
+  "namn": "Torka disk",
+  "kategori": "vardag",
+  "sokord": [
+   "torka disk",
+   "disk",
+   "handduk",
+   "tallrik",
+   "diska"
+  ],
+  "subject": "a plate standing in a dish rack with a drying cloth beside it, no text"
+ },
+ {
+  "id": "moppa_golvet",
+  "namn": "Moppa golvet",
+  "kategori": "vardag",
+  "sokord": [
+   "moppa",
+   "golv",
+   "mopp",
+   "städa",
+   "blött"
+  ],
+  "subject": "a mop with a long handle on a floor with two wet streaks, no text"
+ },
+ {
+  "id": "handla_mat",
+  "namn": "Handla mat",
+  "kategori": "vardag",
+  "sokord": [
+   "handla",
+   "mat",
+   "kundvagn",
+   "affär",
+   "veckohandla"
+  ],
+  "subject": "a shopping cart with a loaf of bread and a milk carton inside, no text"
+ },
+ {
+  "id": "stryka_klader",
+  "namn": "Stryka kläder",
+  "kategori": "vardag",
+  "sokord": [
+   "stryka",
+   "strykjärn",
+   "skjorta",
+   "kläder",
+   "slät"
+  ],
+  "subject": "an iron pressing a shirt on an ironing board with one steam curl, no text"
+ },
+ {
+  "id": "troja",
+  "namn": "Tröja",
+  "kategori": "vardag",
+  "sokord": [
+   "tröja",
+   "sweater",
+   "långärmad",
+   "kläder",
+   "överdel"
+  ],
+  "subject": "a long-sleeved sweater seen from the front, plain, red, no text"
+ },
+ {
+  "id": "byxor",
+  "namn": "Byxor",
+  "kategori": "vardag",
+  "sokord": [
+   "byxor",
+   "trousers",
+   "byxa",
+   "kläder",
+   "ben"
+  ],
+  "subject": "a pair of trousers seen from the front with two legs, blue, no text"
+ },
+ {
+  "id": "mossa",
+  "namn": "Mössa",
+  "kategori": "vardag",
+  "sokord": [
+   "mössa",
+   "hatt",
+   "vinter",
+   "pompom",
+   "kläder"
+  ],
+  "subject": "a knitted winter hat with a folded brim and a pompom, no text"
+ },
+ {
+  "id": "vantar",
+  "namn": "Vantar",
+  "kategori": "vardag",
+  "sokord": [
+   "vantar",
+   "vante",
+   "handskar",
+   "vinter",
+   "händer"
+  ],
+  "subject": "a pair of thick mittens with two thumbs, red, no text"
+ },
+ {
+  "id": "halsduk",
+  "namn": "Halsduk",
+  "kategori": "vardag",
+  "sokord": [
+   "halsduk",
+   "scarf",
+   "vinter",
+   "varm",
+   "hals"
+  ],
+  "subject": "a long scarf curled in a loop with fringed ends, no text"
+ },
+ {
+  "id": "stovlar",
+  "namn": "Stövlar",
+  "kategori": "vardag",
+  "sokord": [
+   "stövlar",
+   "stövel",
+   "gummistövlar",
+   "skor",
+   "regn"
+  ],
+  "subject": "a pair of tall rain boots standing side by side, yellow, no text"
+ },
+ {
+  "id": "regnklader",
+  "namn": "Regnkläder",
+  "kategori": "vardag",
+  "sokord": [
+   "regnkläder",
+   "regnställ",
+   "jacka",
+   "byxor",
+   "regn"
+  ],
+  "subject": "a rain jacket and rain trousers hanging together with a hood, no text"
+ },
+ {
+  "id": "strumpor",
+  "namn": "Strumpor",
+  "kategori": "vardag",
+  "sokord": [
+   "strumpor",
+   "strumpa",
+   "sockor",
+   "fötter",
+   "kläder"
+  ],
+  "subject": "a pair of striped socks side by side, no text"
+ },
+ {
+  "id": "underklader",
+  "namn": "Underkläder",
+  "kategori": "vardag",
+  "sokord": [
+   "underkläder",
+   "kalsonger",
+   "trosor",
+   "linne",
+   "kläder"
+  ],
+  "subject": "a pair of plain underpants and a simple vest, front view, no text"
+ },
+ {
+  "id": "tandborste",
+  "namn": "Tandborste",
+  "kategori": "vardag",
+  "sokord": [
+   "tandborste",
+   "borsta",
+   "tänder",
+   "tandhygien",
+   "badrum"
+  ],
+  "subject": "a single toothbrush standing upright in a small cup, no text"
+ },
+ {
+  "id": "tandkram",
+  "namn": "Tandkräm",
+  "kategori": "vardag",
+  "sokord": [
+   "tandkräm",
+   "tandpasta",
+   "tub",
+   "tänder",
+   "borsta"
+  ],
+  "subject": "a squeezed toothpaste tube with a small paste curl on a brush, no text"
+ },
+ {
+  "id": "tval",
+  "namn": "Tvål",
+  "kategori": "vardag",
+  "sokord": [
+   "tvål",
+   "handtvål",
+   "bubblor",
+   "tvätta",
+   "hygien"
+  ],
+  "subject": "a rectangular bar of soap with three bubbles, no text"
+ },
+ {
+  "id": "schampo",
+  "namn": "Schampo",
+  "kategori": "vardag",
+  "sokord": [
+   "schampo",
+   "flaska",
+   "hår",
+   "tvätta",
+   "dusch"
+  ],
+  "subject": "a shampoo bottle with a flip cap and one bubble, no text"
+ },
+ {
+  "id": "handduk",
+  "namn": "Handduk",
+  "kategori": "vardag",
+  "sokord": [
+   "handduk",
+   "torkhandduk",
+   "bad",
+   "hänga",
+   "torka"
+  ],
+  "subject": "a folded towel hanging on a wall hook, no text"
+ },
+ {
+  "id": "potta",
+  "namn": "Potta",
+  "kategori": "vardag",
+  "sokord": [
+   "potta",
+   "toalett",
+   "kissa",
+   "barn",
+   "badrum"
+  ],
+  "subject": "a small child's potty on the floor, simple rounded shape, no text"
+ },
+ {
+  "id": "bloja",
+  "namn": "Blöja",
+  "kategori": "vardag",
+  "sokord": [
+   "blöja",
+   "baby",
+   "bebis",
+   "byta",
+   "hygien"
+  ],
+  "subject": "a folded baby diaper with two tape tabs, no text"
+ },
+ {
+  "id": "nasduk",
+  "namn": "Näsduk",
+  "kategori": "vardag",
+  "sokord": [
+   "näsduk",
+   "papper",
+   "snyta",
+   "förkylning",
+   "hygien"
+  ],
+  "subject": "a paper tissue pulled from a small box, no text"
+ },
+ {
+  "id": "plaster",
+  "namn": "Plåster",
+  "kategori": "vardag",
+  "sokord": [
+   "plåster",
+   "sår",
+   "bandage",
+   "skada",
+   "lapp"
+  ],
+  "subject": "a single adhesive bandage with a soft pad in the middle, no text"
+ },
+ {
+  "id": "tandtrad",
+  "namn": "Tandtråd",
+  "kategori": "vardag",
+  "sokord": [
+   "tandtråd",
+   "flossa",
+   "tänder",
+   "hygien",
+   "rengöra"
+  ],
+  "subject": "a small floss container with a thread loop between two fingers, no text"
+ },
+ {
+  "id": "klippa_naglarna",
+  "namn": "Klippa naglarna",
+  "kategori": "vardag",
+  "sokord": [
+   "klippa naglar",
+   "nagel",
+   "nagelsax",
+   "hygien",
+   "klippa"
+  ],
+  "subject": "a pair of nail scissors trimming one fingernail, no text"
+ },
+ {
+  "id": "snyta_sig",
+  "namn": "Snyta sig",
+  "kategori": "vardag",
+  "sokord": [
+   "snyta sig",
+   "näsduk",
+   "näsa",
+   "förkylning",
+   "snuva"
+  ],
+  "subject": "a child's face blowing its nose into a tissue, no text"
+ },
+ {
+  "id": "byta_bloja",
+  "namn": "Byta blöja",
+  "kategori": "vardag",
+  "sokord": [
+   "byta blöja",
+   "blöja",
+   "bebis",
+   "sköta",
+   "hygien"
+  ],
+  "subject": "two hands lifting a baby's legs while changing a diaper, no text"
+ },
+ {
+  "id": "ta_tempen",
+  "namn": "Ta tempen",
+  "kategori": "vardag",
+  "sokord": [
+   "temperatur",
+   "termometer",
+   "feber",
+   "sjuk",
+   "mäta"
+  ],
+  "subject": "a digital thermometer held under a child's arm, no text"
+ },
+ {
+  "id": "oppna_fonstret",
+  "namn": "Öppna fönstret",
+  "kategori": "vardag",
+  "sokord": [
+   "öppna fönster",
+   "vädra",
+   "fönster",
+   "luft",
+   "öppna"
+  ],
+  "subject": "a window swung open with a curtain moving and two air lines, no text"
+ },
+ {
+  "id": "satta_forklade",
+  "namn": "Sätta på förkläde",
+  "kategori": "vardag",
+  "sokord": [
+   "förkläde",
+   "baka",
+   "laga mat",
+   "skydda",
+   "kläder"
+  ],
+  "subject": "a simple apron with a neck loop and waist ties, no text"
+ },
+ {
+  "id": "titta_pa_tv",
+  "namn": "Titta på tv",
+  "kategori": "vardag",
+  "sokord": [
+   "titta tv",
+   "tv",
+   "television",
+   "fjärrkontroll",
+   "program"
+  ],
+  "subject": "a television set on a low stand with a remote control, no text"
+ },
+ {
+  "id": "dansa",
+  "namn": "Dansa",
+  "kategori": "vardag",
+  "sokord": [
+   "dansa",
+   "dans",
+   "rörelse",
+   "musik",
+   "glad"
+  ],
+  "subject": "a simple child figure dancing with one arm up and two music notes, no text"
+ },
+ {
+  "id": "lasa_tidning",
+  "namn": "Läsa tidning",
+  "kategori": "vardag",
+  "sokord": [
+   "tidning",
+   "läsa",
+   "nyheter",
+   "papper",
+   "morgon"
+  ],
+  "subject": "a folded newspaper with simple line columns and a cup beside it, no text"
+ },
+ {
+  "id": "tvatta_fonstret",
+  "namn": "Tvätta fönstret",
+  "kategori": "vardag",
+  "sokord": [
+   "tvätta fönster",
+   "fönster",
+   "putsa",
+   "trasa",
+   "städa"
+  ],
+  "subject": "a hand with a cloth wiping a square window pane with a spray bottle, no text"
+ },
+ {
+  "id": "hanga_upp_jackan",
+  "namn": "Hänga upp jackan",
+  "kategori": "vardag",
+  "sokord": [
+   "hänga jacka",
+   "jacka",
+   "krok",
+   "hall",
+   "hänga"
+  ],
+  "subject": "a jacket hanging on a wall hook above a pair of shoes, no text"
+ },
+ {
+  "id": "ta_av_skorna",
+  "namn": "Ta av skorna",
+  "kategori": "vardag",
+  "sokord": [
+   "ta av skor",
+   "skor",
+   "hall",
+   "av",
+   "stövelknekt"
+  ],
+  "subject": "a child bending to pull off one shoe beside a shoe rack, no text"
+ },
+ {
+  "id": "kaffe",
+  "namn": "Kaffe",
+  "kategori": "mat",
+  "sokord": [
+   "kaffe",
+   "kaffekopp",
+   "varm dryck",
+   "morgon",
+   "dryck"
+  ],
+  "subject": "a white coffee cup on a saucer with a thin steam curl, no text"
+ },
+ {
+  "id": "te",
+  "namn": "Te",
+  "kategori": "mat",
+  "sokord": [
+   "te",
+   "tekopp",
+   "varm dryck",
+   "påse",
+   "dryck"
+  ],
+  "subject": "a glass teacup with a tea bag string and a lemon slice, no text"
+ },
+ {
+  "id": "vafflor",
+  "namn": "Våfflor",
+  "kategori": "mat",
+  "sokord": [
+   "våffla",
+   "våfflor",
+   "fika",
+   "hjärtform",
+   "sylt"
+  ],
+  "subject": "two heart-shaped waffles on a plate with a small jam dot, no text"
+ },
+ {
+  "id": "broccoli",
+  "namn": "Broccoli",
+  "kategori": "mat",
+  "sokord": [
+   "broccoli",
+   "grönsak",
+   "grön",
+   "bukett",
+   "nyttig"
+  ],
+  "subject": "a single broccoli floret with a thick pale stalk, green, no text"
+ },
+ {
+  "id": "paprika",
+  "namn": "Paprika",
+  "kategori": "mat",
+  "sokord": [
+   "paprika",
+   "grönsak",
+   "röd",
+   "paprikaring",
+   "sallad"
+  ],
+  "subject": "a whole bell pepper with a green stem and one cut slice, red, no text"
+ },
+ {
+  "id": "melon",
+  "namn": "Melon",
+  "kategori": "mat",
+  "sokord": [
+   "melon",
+   "frukt",
+   "klyfta",
+   "frön",
+   "sommar"
+  ],
+  "subject": "a melon wedge with a green rind and dark seeds, orange flesh, no text"
+ },
+ {
+  "id": "smor",
+  "namn": "Smör",
+  "kategori": "mat",
+  "sokord": [
+   "smör",
+   "smörklick",
+   "bröd",
+   "mejeri",
+   "pålägg"
+  ],
+  "subject": "a block of butter on a small dish with a butter knife, no text"
+ },
+ {
+  "id": "notter",
+  "namn": "Nötter",
+  "kategori": "mat",
+  "sokord": [
+   "nötter",
+   "nöt",
+   "mandel",
+   "snack",
+   "frö"
+  ],
+  "subject": "a small pile of mixed nuts and two walnut shells, no text"
+ },
+ {
+  "id": "godis",
+  "namn": "Godis",
+  "kategori": "mat",
+  "sokord": [
+   "godis",
+   "karamell",
+   "klubba",
+   "sött",
+   "snask"
+  ],
+  "subject": "three wrapped candies and one striped lollipop, colorful, no text"
+ },
+ {
+  "id": "kex",
+  "namn": "Kex",
+  "kategori": "mat",
+  "sokord": [
+   "kex",
+   "cracker",
+   "smörgåskex",
+   "snack",
+   "torrt"
+  ],
+  "subject": "three square crackers stacked with small holes, no text"
+ },
+ {
+  "id": "russin",
+  "namn": "Russin",
+  "kategori": "mat",
+  "sokord": [
+   "russin",
+   "torkad frukt",
+   "snack",
+   "söt",
+   "skål"
+  ],
+  "subject": "a small bowl filled with wrinkled dark raisins, no text"
+ },
+ {
+  "id": "honung",
+  "namn": "Honung",
+  "kategori": "mat",
+  "sokord": [
+   "honung",
+   "burk",
+   "söt",
+   "sked",
+   "pålägg"
+  ],
+  "subject": "a honey jar with a dipper dripping one golden drop, no text"
+ },
+ {
+  "id": "sylt",
+  "namn": "Sylt",
+  "kategori": "mat",
+  "sokord": [
+   "sylt",
+   "jam",
+   "burk",
+   "bär",
+   "pålägg"
+  ],
+  "subject": "a jam jar with a checkered lid and a spoon of red jam, no text"
+ },
+ {
+  "id": "majs",
+  "namn": "Majs",
+  "kategori": "mat",
+  "sokord": [
+   "majs",
+   "kolv",
+   "gul",
+   "grönsak",
+   "burk"
+  ],
+  "subject": "a corn cob with green husk leaves pulled back, yellow kernels, no text"
+ },
+ {
+  "id": "artor",
+  "namn": "Ärtor",
+  "kategori": "mat",
+  "sokord": [
+   "ärtor",
+   "ärta",
+   "balja",
+   "grön",
+   "grönsak"
+  ],
+  "subject": "an open pea pod with five round green peas, no text"
+ },
+ {
+  "id": "blabar",
+  "namn": "Blåbär",
+  "kategori": "mat",
+  "sokord": [
+   "blåbär",
+   "bär",
+   "frukt",
+   "skog",
+   "små"
+  ],
+  "subject": "five round blueberries with tiny crowns and one leaf, no text"
+ },
+ {
+  "id": "hallon",
+  "namn": "Hallon",
+  "kategori": "mat",
+  "sokord": [
+   "hallon",
+   "bär",
+   "röda",
+   "frukt",
+   "buske"
+  ],
+  "subject": "three raspberries with bumpy round segments and a leaf, no text"
+ },
+ {
+  "id": "citron",
+  "namn": "Citron",
+  "kategori": "mat",
+  "sokord": [
+   "citron",
+   "gul",
+   "sur",
+   "frukt",
+   "citronskiva"
+  ],
+  "subject": "a whole lemon and one half with two segment lines, yellow, no text"
+ },
+ {
+  "id": "kiwi",
+  "namn": "Kiwi",
+  "kategori": "mat",
+  "sokord": [
+   "kiwi",
+   "frukt",
+   "grön",
+   "frön",
+   "halva"
+  ],
+  "subject": "a kiwi cut in half showing a green center and black seeds, no text"
+ },
+ {
+  "id": "ananas",
+  "namn": "Ananas",
+  "kategori": "mat",
+  "sokord": [
+   "ananas",
+   "frukt",
+   "tropisk",
+   "gul",
+   "skiva"
+  ],
+  "subject": "a pineapple with a spiky crown and a diamond pattern, no text"
+ },
+ {
+  "id": "radisa",
+  "namn": "Rädisa",
+  "kategori": "mat",
+  "sokord": [
+   "rädisa",
+   "grönsak",
+   "röd",
+   "rotfrukt",
+   "sallad"
+  ],
+  "subject": "a round radish with a long root and green leaves, red, no text"
+ },
+ {
+  "id": "blomkal",
+  "namn": "Blomkål",
+  "kategori": "mat",
+  "sokord": [
+   "blomkål",
+   "grönsak",
+   "vit",
+   "huvud",
+   "kål"
+  ],
+  "subject": "a whole cauliflower with a pale bumpy head and green leaves, no text"
+ },
+ {
+  "id": "svamp",
+  "namn": "Svamp",
+  "kategori": "mat",
+  "sokord": [
+   "svamp",
+   "champinjon",
+   "grönsak",
+   "skog",
+   "stekt"
+  ],
+  "subject": "two brown mushrooms with round caps and short stems, no text"
+ },
+ {
+  "id": "lok",
+  "namn": "Lök",
+  "kategori": "mat",
+  "sokord": [
+   "lök",
+   "gul lök",
+   "grönsak",
+   "hacka",
+   "smak"
+  ],
+  "subject": "a single yellow onion with papery skin and a green sprout, no text"
+ },
+ {
+  "id": "avokado",
+  "namn": "Avokado",
+  "kategori": "mat",
+  "sokord": [
+   "avokado",
+   "frukt",
+   "grön",
+   "kärna",
+   "halva"
+  ],
+  "subject": "a halved avocado with a round pit and green flesh, no text"
+ },
+ {
+  "id": "mango",
+  "namn": "Mango",
+  "kategori": "mat",
+  "sokord": [
+   "mango",
+   "frukt",
+   "tropisk",
+   "orange",
+   "söt"
+  ],
+  "subject": "a whole mango and one slice with orange flesh, no text"
+ },
+ {
+  "id": "persika",
+  "namn": "Persika",
+  "kategori": "mat",
+  "sokord": [
+   "persika",
+   "frukt",
+   "söt",
+   "orange",
+   "sten"
+  ],
+  "subject": "a round peach with a soft crease and one green leaf, no text"
+ },
+ {
+  "id": "plommon",
+  "namn": "Plommon",
+  "kategori": "mat",
+  "sokord": [
+   "plommon",
+   "frukt",
+   "lila",
+   "söt",
+   "sten"
+  ],
+  "subject": "two purple plums with a crease and a small stem, no text"
+ },
+ {
+  "id": "korsbar",
+  "namn": "Körsbär",
+  "kategori": "mat",
+  "sokord": [
+   "körsbär",
+   "bär",
+   "röda",
+   "frukt",
+   "par"
+  ],
+  "subject": "a pair of red cherries joined by two stems and a leaf, no text"
+ },
+ {
+  "id": "smoothie",
+  "namn": "Smoothie",
+  "kategori": "mat",
+  "sokord": [
+   "smoothie",
+   "dryck",
+   "frukt",
+   "glas",
+   "sugrör"
+  ],
+  "subject": "a tall glass of thick fruit smoothie with a straw and a berry, no text"
+ },
+ {
+  "id": "varm_choklad",
+  "namn": "Varm choklad",
+  "kategori": "mat",
+  "sokord": [
+   "varm choklad",
+   "choklad",
+   "dryck",
+   "mugg",
+   "marshmallow"
+  ],
+  "subject": "a mug of hot chocolate with a marshmallow and steam, no text"
+ },
+ {
+  "id": "knackebrod",
+  "namn": "Knäckebröd",
+  "kategori": "mat",
+  "sokord": [
+   "knäckebröd",
+   "bröd",
+   "håligt",
+   "knäcke",
+   "frukost"
+  ],
+  "subject": "two square crispbread slices with small holes on a plate, no text"
+ },
+ {
+  "id": "omelett",
+  "namn": "Omelett",
+  "kategori": "mat",
+  "sokord": [
+   "omelett",
+   "ägg",
+   "frukost",
+   "stekt",
+   "mat"
+  ],
+  "subject": "a folded omelette on a plate with a fork, no text"
+ },
+ {
+  "id": "kott",
+  "namn": "Kött",
+  "kategori": "mat",
+  "sokord": [
+   "kött",
+   "stek",
+   "biff",
+   "mat",
+   "middag"
+  ],
+  "subject": "a cooked steak on a plate with a fork and knife, no text"
+ },
+ {
+  "id": "hamburgare",
+  "namn": "Hamburgare",
+  "kategori": "mat",
+  "sokord": [
+   "hamburgare",
+   "burgare",
+   "mat",
+   "bröd",
+   "snabbmat"
+  ],
+  "subject": "a burger with a bun, patty, lettuce and cheese, no text"
+ },
+ {
+  "id": "huvud",
+  "namn": "Huvud",
+  "kategori": "kroppen",
+  "sokord": [
+   "huvud",
+   "hjärna",
+   "kropp",
+   "ansikte",
+   "skalle"
+  ],
+  "subject": "a simple round human head in profile with a neutral face, no text"
+ },
+ {
+  "id": "har",
+  "namn": "Hår",
+  "kategori": "kroppen",
+  "sokord": [
+   "hår",
+   "frisyr",
+   "strån",
+   "huvud",
+   "borsta"
+  ],
+  "subject": "a close view of wavy hair strands framing a face outline, no text"
+ },
+ {
+  "id": "oga",
+  "namn": "Öga",
+  "kategori": "kroppen",
+  "sokord": [
+   "öga",
+   "ögon",
+   "se",
+   "blick",
+   "syn"
+  ],
+  "subject": "a single large open eye with lashes and a round iris, no text"
+ },
+ {
+  "id": "ora",
+  "namn": "Öra",
+  "kategori": "kroppen",
+  "sokord": [
+   "öra",
+   "öron",
+   "höra",
+   "lyssna",
+   "hörsel"
+  ],
+  "subject": "a single human ear with a curved inner fold, no text"
+ },
+ {
+  "id": "nasa",
+  "namn": "Näsa",
+  "kategori": "kroppen",
+  "sokord": [
+   "näsa",
+   "lukta",
+   "anda",
+   "näsborrar",
+   "ansikte"
+  ],
+  "subject": "a simple human nose in profile with two nostrils, no text"
+ },
+ {
+  "id": "mun",
+  "namn": "Mun",
+  "kategori": "kroppen",
+  "sokord": [
+   "mun",
+   "läppar",
+   "prata",
+   "le",
+   "äta"
+  ],
+  "subject": "a smiling mouth with closed lips and a small tongue, no text"
+ },
+ {
+  "id": "tand",
+  "namn": "Tand",
+  "kategori": "kroppen",
+  "sokord": [
+   "tand",
+   "tänder",
+   "tugga",
+   "vit",
+   "mun"
+  ],
+  "subject": "a single white molar tooth with two roots, no text"
+ },
+ {
+  "id": "hals",
+  "namn": "Hals",
+  "kategori": "kroppen",
+  "sokord": [
+   "hals",
+   "strupe",
+   "svälja",
+   "röst",
+   "nacke"
+  ],
+  "subject": "a head tilted back showing the throat and neck, no text"
+ },
+ {
+  "id": "arm",
+  "namn": "Arm",
+  "kategori": "kroppen",
+  "sokord": [
+   "arm",
+   "armbåge",
+   "hand",
+   "kropp",
+   "lyfta"
+  ],
+  "subject": "a bent arm with an elbow and a simple hand, no text"
+ },
+ {
+  "id": "hand",
+  "namn": "Hand",
+  "kategori": "kroppen",
+  "sokord": [
+   "hand",
+   "handflata",
+   "fingrar",
+   "kropp",
+   "vinka"
+  ],
+  "subject": "an open human hand with five fingers, palm forward, no text"
+ },
+ {
+  "id": "finger",
+  "namn": "Finger",
+  "kategori": "kroppen",
+  "sokord": [
+   "finger",
+   "fingrar",
+   "peka",
+   "nagel",
+   "hand"
+  ],
+  "subject": "a single index finger pointing up with a visible nail, no text"
+ },
+ {
+  "id": "mage",
+  "namn": "Mage",
+  "kategori": "kroppen",
+  "sokord": [
+   "mage",
+   "buk",
+   "navel",
+   "kropp",
+   "äta"
+  ],
+  "subject": "a simple round belly with a navel, front view, no text"
+ },
+ {
+  "id": "ben",
+  "namn": "Ben",
+  "kategori": "kroppen",
+  "sokord": [
+   "ben",
+   "kropp",
+   "knä",
+   "stå",
+   "gå"
+  ],
+  "subject": "a standing leg with a knee and a foot, side view, no text"
+ },
+ {
+  "id": "fot",
+  "namn": "Fot",
+  "kategori": "kroppen",
+  "sokord": [
+   "fot",
+   "fötter",
+   "tår",
+   "kropp",
+   "gå"
+  ],
+  "subject": "a bare human foot seen from the side with five toes, no text"
+ },
+ {
+  "id": "kna",
+  "namn": "Knä",
+  "kategori": "kroppen",
+  "sokord": [
+   "knä",
+   "ben",
+   "kropp",
+   "böja",
+   "led"
+  ],
+  "subject": "a bent knee joint with the leg above and below, no text"
+ },
+ {
+  "id": "hoppa_upp",
+  "namn": "Hoppa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "hoppa",
+   "hopp",
+   "skutta",
+   "jump",
+   "upp"
+  ],
+  "subject": "child jumping with both arms up and knees bent, small arc under feet, no text"
+ },
+ {
+  "id": "sitta_golv",
+  "namn": "Sitta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sitta",
+   "sitt",
+   "sit",
+   "på golvet",
+   "skräddare"
+  ],
+  "subject": "child sitting cross legged on the floor, hands on knees, front view, no text"
+ },
+ {
+  "id": "sta_rak",
+  "namn": "Stå",
+  "kategori": "instruktioner",
+  "sokord": [
+   "stå",
+   "stå still",
+   "stand",
+   "upprätt",
+   "rak"
+  ],
+  "subject": "child standing straight with arms at sides, both feet together, front view, no text"
+ },
+ {
+  "id": "ligga_ner",
+  "namn": "Ligga",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ligga",
+   "ligg",
+   "lie",
+   "vila",
+   "på mattan"
+  ],
+  "subject": "child lying on the back on a simple mat, arms at sides, side view, no text"
+ },
+ {
+  "id": "krypa_golv",
+  "namn": "Krypa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "krypa",
+   "kryp",
+   "crawl",
+   "på alla fyra",
+   "golvet"
+  ],
+  "subject": "child crawling on hands and knees with head forward, side view, no text"
+ },
+ {
+  "id": "klattra_stege",
+  "namn": "Klättra",
+  "kategori": "instruktioner",
+  "sokord": [
+   "klättra",
+   "klättring",
+   "climb",
+   "stege",
+   "klätterställning"
+  ],
+  "subject": "child climbing a short ladder, one hand and one foot on the rungs, no text"
+ },
+ {
+  "id": "kasta_boll",
+  "namn": "Kasta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "kasta",
+   "kast",
+   "throw",
+   "boll",
+   "slänga"
+  ],
+  "subject": "child throwing a round ball with one arm extended, motion arc at the ball, no text"
+ },
+ {
+  "id": "fanga_boll",
+  "namn": "Fånga",
+  "kategori": "instruktioner",
+  "sokord": [
+   "fånga",
+   "fång",
+   "catch",
+   "gripa",
+   "boll"
+  ],
+  "subject": "two open hands cupped around a ball, ball between the palms, front view, no text"
+ },
+ {
+  "id": "sparka_boll",
+  "namn": "Sparka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sparka",
+   "spark",
+   "kick",
+   "fotboll",
+   "boll"
+  ],
+  "subject": "child kicking a ball with one leg forward, arms out for balance, no text"
+ },
+ {
+  "id": "rulla_boll",
+  "namn": "Rulla",
+  "kategori": "instruktioner",
+  "sokord": [
+   "rulla",
+   "rull",
+   "roll",
+   "boll",
+   "snurra"
+  ],
+  "subject": "both hands pushing a ball along a ground line, one curved motion arrow, no text"
+ },
+ {
+  "id": "lyfta_lada",
+  "namn": "Lyfta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lyfta",
+   "lyft",
+   "lift",
+   "låda",
+   "tungt"
+  ],
+  "subject": "child lifting a box with both hands, knees bent, box held at waist, no text"
+ },
+ {
+  "id": "bara_vaska",
+  "namn": "Bära",
+  "kategori": "instruktioner",
+  "sokord": [
+   "bära",
+   "bär",
+   "carry",
+   "väska",
+   "hålla"
+  ],
+  "subject": "child carrying a bag with both hands in front, leaning slightly back, no text"
+ },
+ {
+  "id": "dra_vagn",
+  "namn": "Dra",
+  "kategori": "instruktioner",
+  "sokord": [
+   "dra",
+   "dragen",
+   "pull",
+   "vagn",
+   "släpa"
+  ],
+  "subject": "child pulling a small cart by its handle, leaning forward, side view, no text"
+ },
+ {
+  "id": "skjuta_dorr",
+  "namn": "Skjuta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skjuta",
+   "skjut",
+   "push",
+   "knuffa",
+   "framåt"
+  ],
+  "subject": "child pushing a box forward with both flat hands, straight arms, side view, no text"
+ },
+ {
+  "id": "stanga_dorr",
+  "namn": "Stänga",
+  "kategori": "instruktioner",
+  "sokord": [
+   "stänga",
+   "stäng",
+   "close",
+   "dörr",
+   "igen"
+  ],
+  "subject": "a flat palm pushing a door shut, straight arrow toward the frame, no text"
+ },
+ {
+  "id": "trycka_knapp",
+  "namn": "Trycka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "trycka",
+   "tryck",
+   "press",
+   "knapp",
+   "knappa"
+  ],
+  "subject": "one finger pressing a round button on a small panel, two click arcs, no text"
+ },
+ {
+  "id": "peka_fram",
+  "namn": "Peka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "peka",
+   "pek",
+   "point",
+   "finger",
+   "visa"
+  ],
+  "subject": "a hand with the index finger pointing forward, other fingers curled, no text"
+ },
+ {
+  "id": "klappa_glatt",
+  "namn": "Klappa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "klappa",
+   "applåd",
+   "clap",
+   "händer",
+   "beröm"
+  ],
+  "subject": "two open palms meeting at an angle with three short clap lines, no text"
+ },
+ {
+  "id": "krama_om",
+  "namn": "Krama",
+  "kategori": "instruktioner",
+  "sokord": [
+   "krama",
+   "kram",
+   "hug",
+   "omfamning",
+   "nära"
+  ],
+  "subject": "two children with arms around each other, heads tilted together, no text"
+ },
+ {
+  "id": "tvatta_hander_tval",
+  "namn": "Tvätta händerna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "tvätta händerna",
+   "handtvätt",
+   "tvål",
+   "hygien",
+   "händer"
+  ],
+  "subject": "two hands rubbing together under a tap with soap bubbles around them, no text"
+ },
+ {
+  "id": "torka_hand",
+  "namn": "Torka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "torka",
+   "tork",
+   "dry",
+   "handduk",
+   "torr"
+  ],
+  "subject": "two hands drying on a hanging towel, three water drops falling below, no text"
+ },
+ {
+  "id": "borsta_av",
+  "namn": "Borsta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "borsta",
+   "borste",
+   "brush",
+   "kläder",
+   "damm"
+  ],
+  "subject": "a hand brushing a jacket sleeve with a small clothes brush, two dust specks, no text"
+ },
+ {
+  "id": "kamma_har",
+  "namn": "Kamma",
+  "kategori": "instruktioner",
+  "sokord": [
+   "kamma",
+   "kam",
+   "comb",
+   "hår",
+   "reda"
+  ],
+  "subject": "a comb moving through shoulder length hair, head seen in profile, no text"
+ },
+ {
+  "id": "knappa_knapp",
+  "namn": "Knäppa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "knäppa",
+   "knapp",
+   "button",
+   "jacka",
+   "stänga"
+  ],
+  "subject": "two hands fastening a round button through a jacket buttonhole, no text"
+ },
+ {
+  "id": "dra_blixtlas",
+  "namn": "Dra blixtlås",
+  "kategori": "instruktioner",
+  "sokord": [
+   "dra blixtlås",
+   "blixtlås",
+   "dragkedja",
+   "zipper",
+   "jacka"
+  ],
+  "subject": "a hand pulling a zipper tab up a jacket front, closed teeth below, no text"
+ },
+ {
+  "id": "halla_vatten",
+  "namn": "Hälla",
+  "kategori": "instruktioner",
+  "sokord": [
+   "hälla",
+   "häll",
+   "pour",
+   "vatten",
+   "kanna"
+  ],
+  "subject": "a jug tilted pouring water into a cup, one curved water stream, no text"
+ },
+ {
+  "id": "rora_om",
+  "namn": "Röra",
+  "kategori": "instruktioner",
+  "sokord": [
+   "röra",
+   "röra om",
+   "stir",
+   "sked",
+   "blanda"
+  ],
+  "subject": "a spoon stirring a bowl, two circular motion arrows above the bowl, no text"
+ },
+ {
+  "id": "smaka_mat",
+  "namn": "Smaka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "smaka",
+   "smak",
+   "taste",
+   "sked",
+   "mat"
+  ],
+  "subject": "child with a spoon at open lips, tongue slightly out and eyes closed, no text"
+ },
+ {
+  "id": "tugga_mat",
+  "namn": "Tugga",
+  "kategori": "instruktioner",
+  "sokord": [
+   "tugga",
+   "tugg",
+   "chew",
+   "äta",
+   "mat"
+  ],
+  "subject": "child face in profile chewing with one round cheek, small crumb at lips, no text"
+ },
+ {
+  "id": "svalja",
+  "namn": "Svälja",
+  "kategori": "instruktioner",
+  "sokord": [
+   "svälja",
+   "svälj",
+   "swallow",
+   "dricka",
+   "hals"
+  ],
+  "subject": "child head tilted back with a hand at the throat, one down arrow inside, no text"
+ },
+ {
+  "id": "andas",
+  "namn": "Andas",
+  "kategori": "instruktioner",
+  "sokord": [
+   "andas",
+   "andning",
+   "breathe",
+   "lugn",
+   "luft"
+  ],
+  "subject": "calm child face with one hand on the chest, two air arrows at the nose, no text"
+ },
+ {
+  "id": "blasa",
+  "namn": "Blåsa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "blåsa",
+   "blås",
+   "blow",
+   "luft",
+   "vind"
+  ],
+  "subject": "child with pursed lips blowing, three air lines toward a small pinwheel, no text"
+ },
+ {
+  "id": "viska",
+  "namn": "Viska",
+  "kategori": "instruktioner",
+  "sokord": [
+   "viska",
+   "viskning",
+   "whisper",
+   "tyst",
+   "hemlighet"
+  ],
+  "subject": "one child leaning to another child's ear with a hand cupped at the mouth, no text"
+ },
+ {
+  "id": "ropa",
+  "namn": "Ropa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ropa",
+   "rop",
+   "shout",
+   "högt",
+   "kalla"
+  ],
+  "subject": "child with both hands cupped around an open mouth, three sound lines outward, no text"
+ },
+ {
+  "id": "vika_papper",
+  "namn": "Vika",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vika",
+   "vik",
+   "fold",
+   "papper",
+   "veck"
+  ],
+  "subject": "two hands folding a paper sheet along a dashed center line, no text"
+ },
+ {
+  "id": "bygga_klossar",
+  "namn": "Bygga",
+  "kategori": "instruktioner",
+  "sokord": [
+   "bygga",
+   "bygg",
+   "build",
+   "klossar",
+   "torn"
+  ],
+  "subject": "two hands stacking one block on a small tower of three blocks, no text"
+ },
+ {
+  "id": "riva_ner",
+  "namn": "Riva",
+  "kategori": "instruktioner",
+  "sokord": [
+   "riva",
+   "rasa",
+   "knock",
+   "torn",
+   "klossar"
+  ],
+  "subject": "a hand knocking over a block tower, blocks tumbling with motion lines, no text"
+ },
+ {
+  "id": "sortera_lador",
+  "namn": "Sortera",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sortera",
+   "sortering",
+   "sort",
+   "lådor",
+   "ordning"
+  ],
+  "subject": "three small boxes in a row, a hand placing a red block into the middle one, no text"
+ },
+ {
+  "id": "lukta_blomma",
+  "namn": "Lukta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lukta",
+   "doft",
+   "smell",
+   "blomma",
+   "näsa"
+  ],
+  "subject": "child nose close to a flower, two scent curls rising from the petals, no text"
+ },
+ {
+  "id": "kanna_tyg",
+  "namn": "Känna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "känna",
+   "känn",
+   "touch",
+   "tyg",
+   "händer"
+  ],
+  "subject": "one hand touching a soft folded cloth, fingertips resting on the fabric, no text"
+ },
+ {
+  "id": "gomma_sig",
+  "namn": "Gömma",
+  "kategori": "instruktioner",
+  "sokord": [
+   "gömma",
+   "gömma sig",
+   "hide",
+   "kurragömma",
+   "bakom"
+  ],
+  "subject": "child hiding behind a curtain, only head and hands peeking out, no text"
+ },
+ {
+  "id": "leta_sak",
+  "namn": "Leta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "leta",
+   "söka",
+   "search",
+   "letande",
+   "hitta"
+  ],
+  "subject": "child kneeling and looking under a table, one hand shading the eyes, no text"
+ },
+ {
+  "id": "hitta_sak",
+  "namn": "Hitta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "hitta",
+   "hittat",
+   "find",
+   "hitta fram",
+   "glad"
+  ],
+  "subject": "child holding up a small toy with both hands, a small star above, no text"
+ },
+ {
+  "id": "dela_ut",
+  "namn": "Dela ut",
+  "kategori": "instruktioner",
+  "sokord": [
+   "dela ut",
+   "dela",
+   "hand out",
+   "papper",
+   "ge"
+  ],
+  "subject": "a hand giving a paper sheet to another open hand at chest height, no text"
+ },
+ {
+  "id": "samla_ihop",
+  "namn": "Samla",
+  "kategori": "instruktioner",
+  "sokord": [
+   "samla",
+   "samla ihop",
+   "collect",
+   "hög",
+   "plocka"
+  ],
+  "subject": "two hands gathering small blocks into a pile, two curved arrows inward, no text"
+ },
+ {
+  "id": "racka_fram",
+  "namn": "Räcka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "räcka",
+   "räck",
+   "hand",
+   "ge",
+   "överlämna"
+  ],
+  "subject": "a hand holding out a pencil toward another open hand, no text"
+ },
+ {
+  "id": "putta",
+  "namn": "Putta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "putta",
+   "knuffa",
+   "push",
+   "händer",
+   "rygg"
+  ],
+  "subject": "two children, one with both palms on the other's back, other leaning forward, no text"
+ },
+ {
+  "id": "saga_hej",
+  "namn": "Säga hej",
+  "kategori": "socialt",
+  "sokord": [
+   "säga hej",
+   "hej",
+   "hälsa",
+   "välkomna",
+   "hello"
+  ],
+  "subject": "child waving with a speech bubble holding a small waving hand, no text"
+ },
+ {
+  "id": "saga_tack",
+  "namn": "Säga tack",
+  "kategori": "socialt",
+  "sokord": [
+   "säga tack",
+   "tack",
+   "thanks",
+   "tacksam",
+   "snäll"
+  ],
+  "subject": "child with a small bow and hands together, speech bubble with a heart, no text"
+ },
+ {
+  "id": "saga_forlat",
+  "namn": "Säga förlåt",
+  "kategori": "socialt",
+  "sokord": [
+   "säga förlåt",
+   "förlåt",
+   "sorry",
+   "förlåtelse",
+   "ledsen"
+  ],
+  "subject": "child with head down and hands clasped, speech bubble with a small flower, no text"
+ },
+ {
+  "id": "saga_snalla",
+  "namn": "Säga snälla",
+  "kategori": "socialt",
+  "sokord": [
+   "säga snälla",
+   "snälla",
+   "please",
+   "be",
+   "fråga snällt"
+  ],
+  "subject": "child with hands clasped in front of the chest, speech bubble with a star, no text"
+ },
+ {
+  "id": "turas_om",
+  "namn": "Turas om",
+  "kategori": "socialt",
+  "sokord": [
+   "turas om",
+   "tur",
+   "byta",
+   "take turns",
+   "dela"
+  ],
+  "subject": "two children passing a toy car between them, one circular arrow above, no text"
+ },
+ {
+  "id": "trosta",
+  "namn": "Trösta",
+  "kategori": "socialt",
+  "sokord": [
+   "trösta",
+   "tröst",
+   "comfort",
+   "kram",
+   "ledsen"
+  ],
+  "subject": "one child with an arm around a crying child, hand patting the shoulder, no text"
+ },
+ {
+  "id": "lyssna_pa_andra",
+  "namn": "Lyssna på andra",
+  "kategori": "socialt",
+  "sokord": [
+   "lyssna på andra",
+   "lyssna",
+   "kompis",
+   "prata",
+   "öra"
+  ],
+  "subject": "one child speaking while another leans in with a large ear forward, no text"
+ },
+ {
+  "id": "ta_i_hand",
+  "namn": "Ta i hand",
+  "kategori": "socialt",
+  "sokord": [
+   "ta i hand",
+   "handskakning",
+   "handshake",
+   "hälsa",
+   "möta"
+  ],
+  "subject": "two hands clasped in a handshake, front view, sleeves in different colors, no text"
+ },
+ {
+  "id": "ge_present",
+  "namn": "Ge present",
+  "kategori": "socialt",
+  "sokord": [
+   "ge present",
+   "present",
+   "gåva",
+   "paket",
+   "gift"
+  ],
+  "subject": "two hands passing a wrapped gift box with a ribbon bow, no text"
+ },
+ {
+  "id": "bjuda_in",
+  "namn": "Bjuda in",
+  "kategori": "socialt",
+  "sokord": [
+   "bjuda in",
+   "bjuda",
+   "invite",
+   "välkommen",
+   "dörr"
+  ],
+  "subject": "child holding a door open with one arm, other hand beckoning inward, no text"
+ },
+ {
+  "id": "leka_tillsammans",
+  "namn": "Leka tillsammans",
+  "kategori": "socialt",
+  "sokord": [
+   "leka tillsammans",
+   "leka",
+   "tillsammans",
+   "play",
+   "kompisar"
+  ],
+  "subject": "two children building one block tower together, four hands on the blocks, no text"
+ },
+ {
+  "id": "vanta_pa_sin_tur",
+  "namn": "Vänta på sin tur",
+  "kategori": "socialt",
+  "sokord": [
+   "vänta på sin tur",
+   "tur",
+   "kö",
+   "vänta",
+   "tålamod"
+  ],
+  "subject": "three children in a short line, the first holding a ball, others waiting, no text"
+ },
+ {
+  "id": "svara",
+  "namn": "Svara",
+  "kategori": "socialt",
+  "sokord": [
+   "svara",
+   "svar",
+   "answer",
+   "prata",
+   "fråga"
+  ],
+  "subject": "child with one hand raised and mouth open, speech bubble with three dots, no text"
+ },
+ {
+  "id": "beratta",
+  "namn": "Berätta",
+  "kategori": "socialt",
+  "sokord": [
+   "berätta",
+   "berättelse",
+   "tell",
+   "prata",
+   "story"
+  ],
+  "subject": "child gesturing with both open hands, a large speech bubble with a star, no text"
+ },
+ {
+  "id": "halla_hand",
+  "namn": "Hålla hand",
+  "kategori": "socialt",
+  "sokord": [
+   "hålla hand",
+   "hand i hand",
+   "hold hands",
+   "kompis",
+   "gå"
+  ],
+  "subject": "two children walking side by side holding hands, side view, no text"
+ },
+ {
+  "id": "sitta_bredvid",
+  "namn": "Sitta bredvid",
+  "kategori": "socialt",
+  "sokord": [
+   "sitta bredvid",
+   "bredvid",
+   "sitta",
+   "bänk",
+   "nära"
+  ],
+  "subject": "two children sitting side by side on a bench, front view, no text"
+ },
+ {
+  "id": "saga_stopp",
+  "namn": "Säga stopp",
+  "kategori": "socialt",
+  "sokord": [
+   "säga stopp",
+   "stopp",
+   "nej",
+   "gräns",
+   "stop"
+  ],
+  "subject": "child with a palm forward and a serious face, speech bubble with a stop hand, no text"
+ },
+ {
+  "id": "saga_nej",
+  "namn": "Säga nej",
+  "kategori": "socialt",
+  "sokord": [
+   "säga nej",
+   "nej",
+   "no",
+   "vägra",
+   "gräns"
+  ],
+  "subject": "child shaking the head with one palm out, speech bubble with a small cross, no text"
+ },
+ {
+  "id": "be_om_hjalp",
+  "namn": "Be om hjälp",
+  "kategori": "socialt",
+  "sokord": [
+   "be om hjälp",
+   "hjälp",
+   "help",
+   "fråga",
+   "stöd"
+  ],
+  "subject": "child with both hands raised toward a taller figure, speech bubble with a hand, no text"
+ },
+ {
+  "id": "kramas",
+  "namn": "Kramas",
+  "kategori": "socialt",
+  "sokord": [
+   "kramas",
+   "kram",
+   "hug",
+   "omfamning",
+   "vänner"
+  ],
+  "subject": "two children hugging tightly with arms around backs, eyes closed, no text"
+ },
+ {
+  "id": "high_five",
+  "namn": "High five",
+  "kategori": "socialt",
+  "sokord": [
+   "high five",
+   "highfive",
+   "handflata",
+   "beröm",
+   "kompis"
+  ],
+  "subject": "two open palms meeting high above with fingers spread, three spark lines, no text"
+ },
+ {
+  "id": "nicka",
+  "namn": "Nicka",
+  "kategori": "socialt",
+  "sokord": [
+   "nicka",
+   "nick",
+   "nod",
+   "ja",
+   "huvud"
+  ],
+  "subject": "head in profile nodding down, two curved arrows under the chin, no text"
+ },
+ {
+  "id": "skaka_pa_huvudet",
+  "namn": "Skaka på huvudet",
+  "kategori": "socialt",
+  "sokord": [
+   "skaka på huvudet",
+   "skaka",
+   "nej",
+   "huvud",
+   "shake"
+  ],
+  "subject": "head front view tilted to one side, two curved arrows on both sides, no text"
+ },
+ {
+  "id": "saga_hejda",
+  "namn": "Säga hejdå",
+  "kategori": "socialt",
+  "sokord": [
+   "säga hejdå",
+   "hejdå",
+   "bye",
+   "vinka",
+   "gå hem"
+  ],
+  "subject": "child walking away while looking back and waving, small bag on the back, no text"
+ },
+ {
+  "id": "saga_varsagod",
+  "namn": "Säga varsågod",
+  "kategori": "socialt",
+  "sokord": [
+   "säga varsågod",
+   "varsågod",
+   "bjuda",
+   "ge",
+   "artig"
+  ],
+  "subject": "child offering a plate with both hands to another child, small heart above, no text"
+ },
+ {
+  "id": "pigg",
+  "namn": "Pigg",
+  "kategori": "kanslor",
+  "sokord": [
+   "pigg",
+   "alert",
+   "vaken",
+   "energi",
+   "fräsch"
+  ],
+  "subject": "round face with bright open eyes and a wide smile, a small sun above, no text"
+ },
+ {
+  "id": "generad",
+  "namn": "Generad",
+  "kategori": "kanslor",
+  "sokord": [
+   "generad",
+   "blyg",
+   "shy",
+   "rodna",
+   "förlägen"
+  ],
+  "subject": "round face with blush circles on the cheeks, eyes looking down, no text"
+ },
+ {
+  "id": "orolig",
+  "namn": "Orolig",
+  "kategori": "kanslor",
+  "sokord": [
+   "orolig",
+   "oro",
+   "worry",
+   "nervös",
+   "ängslig"
+  ],
+  "subject": "round face with raised brows, wide eyes glancing sideways and two sweat drops, no text"
+ },
+ {
+  "id": "nyfiken",
+  "namn": "Nyfiken",
+  "kategori": "kanslor",
+  "sokord": [
+   "nyfiken",
+   "curious",
+   "vilja veta",
+   "undra",
+   "fråga"
+  ],
+  "subject": "round face leaning forward with big eyes and a small magnifying glass beside, no text"
+ },
+ {
+  "id": "besviken",
+  "namn": "Besviken",
+  "kategori": "kanslor",
+  "sokord": [
+   "besviken",
+   "disappointed",
+   "ledsen",
+   "missnöjd",
+   "tråkigt"
+  ],
+  "subject": "round face with a flat mouth and drooping eyes, a small deflated balloon beside, no text"
+ },
+ {
+  "id": "avundsjuk",
+  "namn": "Avundsjuk",
+  "kategori": "kanslor",
+  "sokord": [
+   "avundsjuk",
+   "avund",
+   "jealous",
+   "vilja ha",
+   "snegla"
+  ],
+  "subject": "one round face looking sideways at a small figure holding a toy, no text"
+ },
+ {
+  "id": "ensam",
+  "namn": "Ensam",
+  "kategori": "kanslor",
+  "sokord": [
+   "ensam",
+   "alone",
+   "själv",
+   "utan kompis",
+   "övergiven"
+  ],
+  "subject": "one child sitting alone on a bench, an empty space beside them, no text"
+ },
+ {
+  "id": "trygg",
+  "namn": "Trygg",
+  "kategori": "kanslor",
+  "sokord": [
+   "trygg",
+   "safe",
+   "skyddad",
+   "lugn",
+   "säker"
+  ],
+  "subject": "child standing calm under a large umbrella, rain lines falling outside, no text"
+ },
+ {
+  "id": "forvirrad",
+  "namn": "Förvirrad",
+  "kategori": "kanslor",
+  "sokord": [
+   "förvirrad",
+   "confused",
+   "förstår inte",
+   "virrig",
+   "osäker"
+  ],
+  "subject": "round face with one eye squinting and a spiral line above the head, no text"
+ },
+ {
+  "id": "uttrakad",
+  "namn": "Uttråkad",
+  "kategori": "kanslor",
+  "sokord": [
+   "uttråkad",
+   "tråkigt",
+   "bored",
+   "less",
+   "inget att göra"
+  ],
+  "subject": "round face resting on one hand with half closed eyes and three dots above, no text"
+ },
+ {
+  "id": "peppad",
+  "namn": "Peppad",
+  "kategori": "kanslor",
+  "sokord": [
+   "peppad",
+   "pepp",
+   "redo",
+   "motiverad",
+   "heja"
+  ],
+  "subject": "round face with a big grin and both fists raised, two spark lines, no text"
+ },
+ {
+  "id": "irriterad",
+  "namn": "Irriterad",
+  "kategori": "kanslor",
+  "sokord": [
+   "irriterad",
+   "störd",
+   "irritated",
+   "sur",
+   "gnällig"
+  ],
+  "subject": "round face with tight flat mouth, one raised brow and a small storm cloud, no text"
+ },
+ {
+  "id": "tacksam",
+  "namn": "Tacksam",
+  "kategori": "kanslor",
+  "sokord": [
+   "tacksam",
+   "tack",
+   "grateful",
+   "glad",
+   "nöjd"
+  ],
+  "subject": "round face with a soft smile and both hands held over the heart, no text"
+ },
+ {
+  "id": "hoppfull",
+  "namn": "Hoppfull",
+  "kategori": "kanslor",
+  "sokord": [
+   "hoppfull",
+   "hopp",
+   "hopeful",
+   "förväntan",
+   "framtid"
+  ],
+  "subject": "round face looking upward with a small smile, a tiny star above, no text"
+ },
+ {
+  "id": "rastlos",
+  "namn": "Rastlös",
+  "kategori": "kanslor",
+  "sokord": [
+   "rastlös",
+   "kan inte sitta still",
+   "restless",
+   "orolig",
+   "spring i benen"
+  ],
+  "subject": "child standing with bouncing legs and swinging arms, two motion arcs, no text"
+ },
+ {
+  "id": "vardcentral",
+  "namn": "Vårdcentral",
+  "kategori": "platser",
+  "sokord": [
+   "vårdcentral",
+   "hälsocentral",
+   "läkarmottagning",
+   "vård",
+   "klinik"
+  ],
+  "subject": "a small clinic building with a green medical cross on its front wall, no text"
+ },
+ {
+  "id": "frisor",
+  "namn": "Frisör",
+  "kategori": "platser",
+  "sokord": [
+   "frisör",
+   "frisersalong",
+   "klippa håret",
+   "salong",
+   "hårklippning"
+  ],
+  "subject": "a salon chair facing a round mirror with scissors and a comb beside it, no text"
+ },
+ {
+  "id": "park",
+  "namn": "Park",
+  "kategori": "platser",
+  "sokord": [
+   "park",
+   "grönområde",
+   "bänk",
+   "träd",
+   "utomhus"
+  ],
+  "subject": "a park bench under one leafy tree with a small flower bed, no text"
+ },
+ {
+  "id": "strand",
+  "namn": "Strand",
+  "kategori": "platser",
+  "sokord": [
+   "strand",
+   "badstrand",
+   "sand",
+   "beach",
+   "sommar"
+  ],
+  "subject": "a sandy beach with a striped parasol, a bucket and gentle wave lines, no text"
+ },
+ {
+  "id": "sjo",
+  "namn": "Sjö",
+  "kategori": "platser",
+  "sokord": [
+   "sjö",
+   "vatten",
+   "insjö",
+   "brygga",
+   "bada"
+  ],
+  "subject": "a round blue lake with two small wave lines and a wooden jetty, no text"
+ },
+ {
+  "id": "busshallplats",
+  "namn": "Busshållplats",
+  "kategori": "platser",
+  "sokord": [
+   "busshållplats",
+   "hållplats",
+   "buss",
+   "vänta",
+   "skylt"
+  ],
+  "subject": "a bus stop sign on a pole beside a small bench and shelter roof, no text"
+ },
+ {
+  "id": "station",
+  "namn": "Station",
+  "kategori": "platser",
+  "sokord": [
+   "station",
+   "järnvägsstation",
+   "tåg",
+   "perrong",
+   "resa"
+  ],
+  "subject": "a station building with a clock above the entrance and a small train beside it, no text"
+ },
+ {
+  "id": "flygplats",
+  "namn": "Flygplats",
+  "kategori": "platser",
+  "sokord": [
+   "flygplats",
+   "flyg",
+   "flygplan",
+   "resa",
+   "terminal"
+  ],
+  "subject": "a control tower beside a runway with a small airplane taking off, no text"
+ },
+ {
+  "id": "restaurang",
+  "namn": "Restaurang",
+  "kategori": "platser",
+  "sokord": [
+   "restaurang",
+   "äta ute",
+   "mat",
+   "bord",
+   "servitör"
+  ],
+  "subject": "a restaurant table with a plate, cutlery and a small candle, no text"
+ },
+ {
+  "id": "cafe",
+  "namn": "Café",
+  "kategori": "platser",
+  "sokord": [
+   "café",
+   "fika",
+   "kaffe",
+   "kafé",
+   "bulle"
+  ],
+  "subject": "a coffee cup on a saucer with a small steam curl and a pastry, no text"
+ },
+ {
+  "id": "biograf",
+  "namn": "Biograf",
+  "kategori": "platser",
+  "sokord": [
+   "biograf",
+   "bio",
+   "film",
+   "popcorn",
+   "duk"
+  ],
+  "subject": "a cinema screen with a striped curtain and a bucket of popcorn, no text"
+ },
+ {
+  "id": "museum",
+  "namn": "Museum",
+  "kategori": "platser",
+  "sokord": [
+   "museum",
+   "konst",
+   "utställning",
+   "tavla",
+   "kultur"
+  ],
+  "subject": "a building with four columns and a framed painting on its wall, no text"
+ },
+ {
+  "id": "kyrka",
+  "namn": "Kyrka",
+  "kategori": "platser",
+  "sokord": [
+   "kyrka",
+   "gudstjänst",
+   "torn",
+   "kors",
+   "församling"
+  ],
+  "subject": "a small church with a pointed steeple and a round window, no text"
+ },
+ {
+  "id": "moske",
+  "namn": "Moské",
+  "kategori": "platser",
+  "sokord": [
+   "moské",
+   "bön",
+   "kupol",
+   "minaret",
+   "islam"
+  ],
+  "subject": "a mosque with a large dome and one slender minaret, no text"
+ },
+ {
+  "id": "forskoa",
+  "namn": "Förskola",
+  "kategori": "platser",
+  "sokord": [
+   "förskola",
+   "dagis",
+   "barn",
+   "leka",
+   "fröken"
+  ],
+  "subject": "a low building with a sun on the wall and a small tricycle outside, no text"
+ },
+ {
+  "id": "fritids",
+  "namn": "Fritids",
+  "kategori": "platser",
+  "sokord": [
+   "fritids",
+   "fritidshem",
+   "eftermiddag",
+   "leka",
+   "barn"
+  ],
+  "subject": "a playroom shelf with a toy block, a ball and a row of coat hooks, no text"
+ },
+ {
+  "id": "torg",
+  "namn": "Torg",
+  "kategori": "platser",
+  "sokord": [
+   "torg",
+   "marknad",
+   "stånd",
+   "stad",
+   "handla"
+  ],
+  "subject": "an open square with a market stall, a crate of apples and cobblestone dots, no text"
+ },
+ {
+  "id": "bondgard",
+  "namn": "Bondgård",
+  "kategori": "platser",
+  "sokord": [
+   "bondgård",
+   "gård",
+   "lada",
+   "lantbruk",
+   "djur"
+  ],
+  "subject": "a red barn with a silo and a small fence beside it, no text"
+ },
+ {
+  "id": "zoo",
+  "namn": "Zoo",
+  "kategori": "platser",
+  "sokord": [
+   "zoo",
+   "djurpark",
+   "djur",
+   "giraff",
+   "besöka"
+  ],
+  "subject": "a zoo gate with a giraffe head peeking above the fence, no text"
+ },
+ {
+  "id": "brandstation",
+  "namn": "Brandstation",
+  "kategori": "platser",
+  "sokord": [
+   "brandstation",
+   "brandbil",
+   "brandman",
+   "utryckning",
+   "station"
+  ],
+  "subject": "a garage with a red fire engine parked in the open doorway, no text"
+ },
+ {
+  "id": "polisstation",
+  "namn": "Polisstation",
+  "kategori": "platser",
+  "sokord": [
+   "polisstation",
+   "polis",
+   "station",
+   "anmäla",
+   "trygghet"
+  ],
+  "subject": "a building with a blue lamp above the door and a star badge on the wall, no text"
+ },
+ {
+  "id": "apotek",
+  "namn": "Apotek",
+  "kategori": "platser",
+  "sokord": [
+   "apotek",
+   "medicin",
+   "grönt kors",
+   "hämta",
+   "recept"
+  ],
+  "subject": "a shop front with a green cross and a medicine bottle in the window, no text"
+ },
+ {
+  "id": "bank",
+  "namn": "Bank",
+  "kategori": "platser",
+  "sokord": [
+   "bank",
+   "pengar",
+   "spara",
+   "kort",
+   "kontor"
+  ],
+  "subject": "a building with a round coin sign above the door and coins by the step, no text"
+ },
+ {
+  "id": "hotell",
+  "namn": "Hotell",
+  "kategori": "platser",
+  "sokord": [
+   "hotell",
+   "sova",
+   "resa",
+   "rum",
+   "övernatta"
+  ],
+  "subject": "a tall building with a bed sign hanging above the entrance, no text"
+ },
+ {
+  "id": "postombud",
+  "namn": "Postombud",
+  "kategori": "platser",
+  "sokord": [
+   "postombud",
+   "post",
+   "paket",
+   "skicka",
+   "brev"
+  ],
+  "subject": "a counter with a parcel and a red postbox beside it, no text"
+ },
+ {
+  "id": "bensinstation",
+  "namn": "Bensinstation",
+  "kategori": "platser",
+  "sokord": [
+   "bensinstation",
+   "bensin",
+   "tanka",
+   "pump",
+   "bil"
+  ],
+  "subject": "a fuel pump with a hose nozzle under a flat canopy, no text"
+ },
+ {
+  "id": "fotbollsplan",
+  "namn": "Fotbollsplan",
+  "kategori": "platser",
+  "sokord": [
+   "fotbollsplan",
+   "fotboll",
+   "mål",
+   "plan",
+   "spela"
+  ],
+  "subject": "a soccer goal on green grass with a ball and a white line, no text"
+ },
+ {
+  "id": "byggarbetsplats",
+  "namn": "Byggarbetsplats",
+  "kategori": "platser",
+  "sokord": [
+   "byggarbetsplats",
+   "bygge",
+   "kran",
+   "arbete",
+   "hus"
+  ],
+  "subject": "a crane lifting a brick above a small stack of planks, no text"
+ },
+ {
+  "id": "hamn",
+  "namn": "Hamn",
+  "kategori": "platser",
+  "sokord": [
+   "hamn",
+   "båt",
+   "brygga",
+   "fiskare",
+   "sjö"
+  ],
+  "subject": "a wooden pier with a moored boat, a bollard and two seagulls, no text"
+ },
+ {
+  "id": "parkeringsplats",
+  "namn": "Parkeringsplats",
+  "kategori": "platser",
+  "sokord": [
+   "parkeringsplats",
+   "parkering",
+   "bil",
+   "p-plats",
+   "stanna"
+  ],
+  "subject": "a parking space marked by white lines with a small car and a pole sign, no text"
+ },
+ {
+  "id": "syster",
+  "namn": "Syster",
+  "kategori": "manniskor",
+  "sokord": [
+   "syster",
+   "syrra",
+   "flicka",
+   "familj",
+   "storasyster"
+  ],
+  "subject": "a girl figure with a ponytail and a small heart on her shirt, no text"
+ },
+ {
+  "id": "bror",
+  "namn": "Bror",
+  "kategori": "manniskor",
+  "sokord": [
+   "bror",
+   "brorsa",
+   "pojke",
+   "familj",
+   "storebror"
+  ],
+  "subject": "a boy figure with a baseball cap and a striped shirt, no text"
+ },
+ {
+  "id": "farmor",
+  "namn": "Farmor",
+  "kategori": "manniskor",
+  "sokord": [
+   "farmor",
+   "mormor",
+   "gammal",
+   "familj",
+   "barnbarn"
+  ],
+  "subject": "an elderly woman figure with a bun, glasses and a knitted cardigan, no text"
+ },
+ {
+  "id": "farfar",
+  "namn": "Farfar",
+  "kategori": "manniskor",
+  "sokord": [
+   "farfar",
+   "morfar",
+   "gammal",
+   "familj",
+   "barnbarn"
+  ],
+  "subject": "an elderly man figure with glasses, a flat cap and a walking stick, no text"
+ },
+ {
+  "id": "moster",
+  "namn": "Moster",
+  "kategori": "manniskor",
+  "sokord": [
+   "moster",
+   "tant",
+   "familj",
+   "släkt",
+   "kvinna"
+  ],
+  "subject": "a woman figure with a shoulder bag and a flower on her blouse, no text"
+ },
+ {
+  "id": "faster",
+  "namn": "Faster",
+  "kategori": "manniskor",
+  "sokord": [
+   "faster",
+   "tant",
+   "familj",
+   "släkt",
+   "kvinna"
+  ],
+  "subject": "a woman figure with a scarf around her neck and a small gift box, no text"
+ },
+ {
+  "id": "morbror",
+  "namn": "Morbror",
+  "kategori": "manniskor",
+  "sokord": [
+   "morbror",
+   "farbror",
+   "familj",
+   "släkt",
+   "man"
+  ],
+  "subject": "a man figure with a beard and a folded newspaper under his arm, no text"
+ },
+ {
+  "id": "farbror",
+  "namn": "Farbror",
+  "kategori": "manniskor",
+  "sokord": [
+   "farbror",
+   "morbror",
+   "familj",
+   "släkt",
+   "man"
+  ],
+  "subject": "a man figure with a moustache and a flat cap holding a mug, no text"
+ },
+ {
+  "id": "kusin",
+  "namn": "Kusin",
+  "kategori": "manniskor",
+  "sokord": [
+   "kusin",
+   "familj",
+   "släkt",
+   "barn",
+   "leka"
+  ],
+  "subject": "a child figure with a striped sweater waving one hand, no text"
+ },
+ {
+  "id": "bastis",
+  "namn": "Bästis",
+  "kategori": "manniskor",
+  "sokord": [
+   "bästis",
+   "kompis",
+   "vän",
+   "nära",
+   "tillsammans"
+  ],
+  "subject": "two child figures side by side with arms around shoulders and a heart above, no text"
+ },
+ {
+  "id": "granne",
+  "namn": "Granne",
+  "kategori": "manniskor",
+  "sokord": [
+   "granne",
+   "grannar",
+   "hus",
+   "bredvid",
+   "vinka"
+  ],
+  "subject": "a figure holding a key beside a small fence and two houses, no text"
+ },
+ {
+  "id": "polis",
+  "namn": "Polis",
+  "kategori": "manniskor",
+  "sokord": [
+   "polis",
+   "polisuniform",
+   "trygg",
+   "hjälpa",
+   "lag"
+  ],
+  "subject": "a figure in a police cap with a badge and a raised stop hand, no text"
+ },
+ {
+  "id": "brandman",
+  "namn": "Brandman",
+  "kategori": "manniskor",
+  "sokord": [
+   "brandman",
+   "brand",
+   "släcka",
+   "hjälm",
+   "utryckning"
+  ],
+  "subject": "a figure in a fire helmet and thick jacket holding a coiled hose, no text"
+ },
+ {
+  "id": "bibliotekarie",
+  "namn": "Bibliotekarie",
+  "kategori": "manniskor",
+  "sokord": [
+   "bibliotekarie",
+   "bibliotek",
+   "böcker",
+   "låna",
+   "personal"
+  ],
+  "subject": "a figure holding a book and pushing a small trolley of books, no text"
+ },
+ {
+  "id": "vaktmastare",
+  "namn": "Vaktmästare",
+  "kategori": "manniskor",
+  "sokord": [
+   "vaktmästare",
+   "städ",
+   "reparera",
+   "skola",
+   "personal"
+  ],
+  "subject": "a figure in overalls holding a toolbox and a long-handled broom, no text"
+ },
+ {
+  "id": "dagisfroken",
+  "namn": "Förskollärare",
+  "kategori": "manniskor",
+  "sokord": [
+   "förskollärare",
+   "fröken",
+   "dagis",
+   "barn",
+   "personal"
+  ],
+  "subject": "a figure kneeling with open arms beside two small children, no text"
+ },
+ {
+  "id": "brevbarare",
+  "namn": "Brevbärare",
+  "kategori": "manniskor",
+  "sokord": [
+   "brevbärare",
+   "post",
+   "brev",
+   "dela ut",
+   "låda"
+  ],
+  "subject": "a figure with a mail bag handing a letter into a mailbox, no text"
+ },
+ {
+  "id": "snickare",
+  "namn": "Snickare",
+  "kategori": "manniskor",
+  "sokord": [
+   "snickare",
+   "hantverkare",
+   "hammare",
+   "trä",
+   "bygga"
+  ],
+  "subject": "a figure in a tool belt holding a hammer and a wooden plank, no text"
+ },
+ {
+  "id": "bonde",
+  "namn": "Bonde",
+  "kategori": "manniskor",
+  "sokord": [
+   "bonde",
+   "lantbrukare",
+   "gård",
+   "hö",
+   "djur"
+  ],
+  "subject": "a figure in a straw hat holding a pitchfork beside a hay bale, no text"
+ },
+ {
+  "id": "fiskare",
+  "namn": "Fiskare",
+  "kategori": "manniskor",
+  "sokord": [
+   "fiskare",
+   "fiske",
+   "fisk",
+   "båt",
+   "spö"
+  ],
+  "subject": "a figure in a rain hat holding a fishing rod with a fish on the line, no text"
+ },
+ {
+  "id": "servitor",
+  "namn": "Servitör",
+  "kategori": "manniskor",
+  "sokord": [
+   "servitör",
+   "restaurang",
+   "bricka",
+   "mat",
+   "personal"
+  ],
+  "subject": "a figure in an apron carrying a tray with a plate and glass, no text"
+ },
+ {
+  "id": "vaktare",
+  "namn": "Väktare",
+  "kategori": "manniskor",
+  "sokord": [
+   "väktare",
+   "vakt",
+   "uniform",
+   "trygg",
+   "lampa"
+  ],
+  "subject": "a figure in a uniform with a peaked cap and a small torch, no text"
+ },
+ {
+  "id": "bagare",
+  "namn": "Bagare",
+  "kategori": "manniskor",
+  "sokord": [
+   "bagare",
+   "baka",
+   "bröd",
+   "kock",
+   "deg"
+  ],
+  "subject": "a figure in a white apron and cap holding a loaf of bread, no text"
+ },
+ {
+  "id": "elefant",
+  "namn": "Elefant",
+  "kategori": "djur",
+  "sokord": [
+   "elefant",
+   "djur",
+   "snabel",
+   "stor",
+   "afrika"
+  ],
+  "subject": "a grey elephant standing in profile with a long trunk and one tusk, no text"
+ },
+ {
+  "id": "lejon",
+  "namn": "Lejon",
+  "kategori": "djur",
+  "sokord": [
+   "lejon",
+   "djur",
+   "man",
+   "kung",
+   "afrika"
+  ],
+  "subject": "a lion head with a big round mane and a calm face, no text"
+ },
+ {
+  "id": "tiger",
+  "namn": "Tiger",
+  "kategori": "djur",
+  "sokord": [
+   "tiger",
+   "djur",
+   "randig",
+   "kattdjur",
+   "afrika"
+  ],
+  "subject": "a tiger standing in profile with black stripes and a long tail, no text"
+ },
+ {
+  "id": "apa",
+  "namn": "Apa",
+  "kategori": "djur",
+  "sokord": [
+   "apa",
+   "djur",
+   "klättra",
+   "svans",
+   "banan"
+  ],
+  "subject": "a brown monkey sitting with a long curled tail and round ears, no text"
+ },
+ {
+  "id": "bjorn",
+  "namn": "Björn",
+  "kategori": "djur",
+  "sokord": [
+   "björn",
+   "djur",
+   "skog",
+   "brun",
+   "stor"
+  ],
+  "subject": "a brown bear standing on four legs with a round snout, no text"
+ },
+ {
+  "id": "varg",
+  "namn": "Varg",
+  "kategori": "djur",
+  "sokord": [
+   "varg",
+   "djur",
+   "skog",
+   "ulv",
+   "grå"
+  ],
+  "subject": "a grey wolf standing in profile with pointed ears and a bushy tail, no text"
+ },
+ {
+  "id": "radjur",
+  "namn": "Rådjur",
+  "kategori": "djur",
+  "sokord": [
+   "rådjur",
+   "djur",
+   "skog",
+   "hjort",
+   "antilop"
+  ],
+  "subject": "a small deer standing with thin legs and short branched antlers, no text"
+ },
+ {
+  "id": "sal",
+  "namn": "Säl",
+  "kategori": "djur",
+  "sokord": [
+   "säl",
+   "djur",
+   "hav",
+   "simma",
+   "grå"
+  ],
+  "subject": "a grey seal lying on its belly with flippers and whiskers, no text"
+ },
+ {
+  "id": "delfin",
+  "namn": "Delfin",
+  "kategori": "djur",
+  "sokord": [
+   "delfin",
+   "djur",
+   "hav",
+   "simma",
+   "hoppa"
+  ],
+  "subject": "a blue dolphin leaping in an arc above two wave lines, no text"
+ },
+ {
+  "id": "haj",
+  "namn": "Haj",
+  "kategori": "djur",
+  "sokord": [
+   "haj",
+   "djur",
+   "hav",
+   "fena",
+   "tänder"
+  ],
+  "subject": "a grey shark in profile with a tall dorsal fin and open mouth, no text"
+ },
+ {
+  "id": "pingvin",
+  "namn": "Pingvin",
+  "kategori": "djur",
+  "sokord": [
+   "pingvin",
+   "djur",
+   "is",
+   "fågel",
+   "svartvit"
+  ],
+  "subject": "a black and white penguin standing upright with orange feet, no text"
+ },
+ {
+  "id": "uggla",
+  "namn": "Uggla",
+  "kategori": "djur",
+  "sokord": [
+   "uggla",
+   "djur",
+   "fågel",
+   "natt",
+   "ögon"
+  ],
+  "subject": "a brown owl perched with big round eyes and small ear tufts, no text"
+ },
+ {
+  "id": "orn",
+  "namn": "Örn",
+  "kategori": "djur",
+  "sokord": [
+   "örn",
+   "djur",
+   "fågel",
+   "vingar",
+   "flyga"
+  ],
+  "subject": "an eagle with spread wings and a hooked yellow beak, front view, no text"
+ },
+ {
+  "id": "svan",
+  "namn": "Svan",
+  "kategori": "djur",
+  "sokord": [
+   "svan",
+   "djur",
+   "fågel",
+   "vit",
+   "vatten"
+  ],
+  "subject": "a white swan floating with a long curved neck and orange beak, no text"
+ },
+ {
+  "id": "anka",
+  "namn": "Anka",
+  "kategori": "djur",
+  "sokord": [
+   "anka",
+   "djur",
+   "fågel",
+   "vatten",
+   "näbb"
+  ],
+  "subject": "a yellow duck floating with a flat orange bill and one wing, no text"
+ },
+ {
+  "id": "hona",
+  "namn": "Höna",
+  "kategori": "djur",
+  "sokord": [
+   "höna",
+   "djur",
+   "fågel",
+   "ägg",
+   "gård"
+  ],
+  "subject": "a brown hen standing with a red comb and a small wing, no text"
+ },
+ {
+  "id": "tupp",
+  "namn": "Tupp",
+  "kategori": "djur",
+  "sokord": [
+   "tupp",
+   "djur",
+   "fågel",
+   "gala",
+   "gård"
+  ],
+  "subject": "a rooster standing with a red comb, wattle and curled tail feathers, no text"
+ },
+ {
+  "id": "get",
+  "namn": "Get",
+  "kategori": "djur",
+  "sokord": [
+   "get",
+   "djur",
+   "gård",
+   "horn",
+   "skägg"
+  ],
+  "subject": "a white goat standing with a small beard and curved horns, no text"
+ },
+ {
+  "id": "kamel",
+  "namn": "Kamel",
+  "kategori": "djur",
+  "sokord": [
+   "kamel",
+   "djur",
+   "öken",
+   "puckel",
+   "sand"
+  ],
+  "subject": "a brown camel with one hump standing in profile, no text"
+ },
+ {
+  "id": "giraff",
+  "namn": "Giraff",
+  "kategori": "djur",
+  "sokord": [
+   "giraff",
+   "djur",
+   "hals",
+   "fläckig",
+   "zoo"
+  ],
+  "subject": "a tall giraffe with a long neck and brown spots, no text"
+ },
+ {
+  "id": "zebra",
+  "namn": "Zebra",
+  "kategori": "djur",
+  "sokord": [
+   "zebra",
+   "djur",
+   "randig",
+   "häst",
+   "afrika"
+  ],
+  "subject": "a zebra standing in profile with black and white stripes, no text"
+ },
+ {
+  "id": "flodhast",
+  "namn": "Flodhäst",
+  "kategori": "djur",
+  "sokord": [
+   "flodhäst",
+   "djur",
+   "flod",
+   "stor",
+   "grå"
+  ],
+  "subject": "a grey hippo with a wide open mouth and tiny ears, no text"
+ },
+ {
+  "id": "krokodil",
+  "namn": "Krokodil",
+  "kategori": "djur",
+  "sokord": [
+   "krokodil",
+   "djur",
+   "grön",
+   "tänder",
+   "flod"
+  ],
+  "subject": "a green crocodile in profile with a long snout and ridged back, no text"
+ },
+ {
+  "id": "skoldpadda",
+  "namn": "Sköldpadda",
+  "kategori": "djur",
+  "sokord": [
+   "sköldpadda",
+   "djur",
+   "skal",
+   "långsam",
+   "grön"
+  ],
+  "subject": "a green turtle with a patterned shell and four short legs, no text"
+ },
+ {
+  "id": "hare",
+  "namn": "Hare",
+  "kategori": "djur",
+  "sokord": [
+   "hare",
+   "djur",
+   "öron",
+   "hoppa",
+   "snabb"
+  ],
+  "subject": "a brown hare sitting upright with two long ears, no text"
+ },
+ {
+  "id": "sparvagn",
+  "namn": "Spårvagn",
+  "kategori": "trafik",
+  "sokord": [
+   "spårvagn",
+   "tåg",
+   "spår",
+   "åka",
+   "stad"
+  ],
+  "subject": "a blue tram on rails with a pantograph and two windows, no text"
+ },
+ {
+  "id": "tunnelbana",
+  "namn": "Tunnelbana",
+  "kategori": "trafik",
+  "sokord": [
+   "tunnelbana",
+   "tåg",
+   "tunnel",
+   "åka",
+   "stad"
+  ],
+  "subject": "a subway train emerging from a round tunnel mouth, front view, no text"
+ },
+ {
+  "id": "moped",
+  "namn": "Moped",
+  "kategori": "trafik",
+  "sokord": [
+   "moped",
+   "åka",
+   "hjul",
+   "motor",
+   "liten"
+  ],
+  "subject": "a small moped with two wheels, handlebars and a round headlight, no text"
+ },
+ {
+  "id": "motorcykel",
+  "namn": "Motorcykel",
+  "kategori": "trafik",
+  "sokord": [
+   "motorcykel",
+   "mc",
+   "åka",
+   "hjul",
+   "motor"
+  ],
+  "subject": "a red motorcycle in profile with two wheels and handlebars, no text"
+ },
+ {
+  "id": "lastbil",
+  "namn": "Lastbil",
+  "kategori": "trafik",
+  "sokord": [
+   "lastbil",
+   "frakt",
+   "åka",
+   "hjul",
+   "stor"
+  ],
+  "subject": "a blue truck with a box trailer and three wheels, no text"
+ },
+ {
+  "id": "traktor",
+  "namn": "Traktor",
+  "kategori": "trafik",
+  "sokord": [
+   "traktor",
+   "gård",
+   "jordbruk",
+   "hjul",
+   "bonde"
+  ],
+  "subject": "a green tractor with big rear wheels and a small front wheel, no text"
+ },
+ {
+  "id": "flygplan",
+  "namn": "Flygplan",
+  "kategori": "trafik",
+  "sokord": [
+   "flygplan",
+   "flyga",
+   "resa",
+   "flygplats",
+   "pilot"
+  ],
+  "subject": "a white airplane in profile with two wings and a tail fin, no text"
+ },
+ {
+  "id": "helikopter",
+  "namn": "Helikopter",
+  "kategori": "trafik",
+  "sokord": [
+   "helikopter",
+   "flyga",
+   "rotor",
+   "resa",
+   "rädda"
+  ],
+  "subject": "a helicopter with a round body, tail rotor and spinning top rotor, no text"
+ },
+ {
+  "id": "bat",
+  "namn": "Båt",
+  "kategori": "trafik",
+  "sokord": [
+   "båt",
+   "ro",
+   "vatten",
+   "sjö",
+   "åka"
+  ],
+  "subject": "a small rowing boat with two oars on gentle wave lines, no text"
+ },
+ {
+  "id": "farja",
+  "namn": "Färja",
+  "kategori": "trafik",
+  "sokord": [
+   "färja",
+   "båt",
+   "åka",
+   "bil",
+   "vatten"
+  ],
+  "subject": "a ferry with a flat deck, two windows and a small car aboard, no text"
+ },
+ {
+  "id": "fartyg",
+  "namn": "Fartyg",
+  "kategori": "trafik",
+  "sokord": [
+   "fartyg",
+   "skepp",
+   "last",
+   "hamn",
+   "vatten"
+  ],
+  "subject": "a large cargo ship with a tall bridge and stacked containers, no text"
+ },
+ {
+  "id": "kanot",
+  "namn": "Kanot",
+  "kategori": "trafik",
+  "sokord": [
+   "kanot",
+   "paddla",
+   "vatten",
+   "båt",
+   "sjö"
+  ],
+  "subject": "a red canoe with one paddle and a pointed bow, no text"
+ },
+ {
+  "id": "sparkcykel",
+  "namn": "Sparkcykel",
+  "kategori": "trafik",
+  "sokord": [
+   "sparkcykel",
+   "åka",
+   "hjul",
+   "stå",
+   "stad"
+  ],
+  "subject": "a kick scooter with two wheels, a deck and tall handlebars, no text"
+ },
+ {
+  "id": "rullskridskor",
+  "namn": "Rullskridskor",
+  "kategori": "trafik",
+  "sokord": [
+   "rullskridskor",
+   "åka",
+   "hjul",
+   "skridskor",
+   "lek"
+  ],
+  "subject": "a single roller skate with four wheels and a high boot, no text"
+ },
+ {
+  "id": "trafikljus",
+  "namn": "Trafikljus",
+  "kategori": "trafik",
+  "sokord": [
+   "trafikljus",
+   "ljus",
+   "röd",
+   "grön",
+   "stanna"
+  ],
+  "subject": "a traffic light with red, yellow and green round lamps, no text"
+ },
+ {
+  "id": "overgangsstalle",
+  "namn": "Övergångsställe",
+  "kategori": "trafik",
+  "sokord": [
+   "övergångsställe",
+   "zebraränder",
+   "gå",
+   "väg",
+   "trafik"
+  ],
+  "subject": "a zebra crossing with white stripes across a grey road, no text"
+ },
+ {
+  "id": "vagskylt",
+  "namn": "Vägskylt",
+  "kategori": "trafik",
+  "sokord": [
+   "vägskylt",
+   "skylt",
+   "pil",
+   "väg",
+   "trafik"
+  ],
+  "subject": "a blue road sign with a white arrow pointing right, no text"
+ },
+ {
+  "id": "stoppskylt",
+  "namn": "Stoppskylt",
+  "kategori": "trafik",
+  "sokord": [
+   "stoppskylt",
+   "stopp",
+   "skylt",
+   "röd",
+   "trafik"
+  ],
+  "subject": "a red octagonal stop sign on a grey pole, blank center, no text"
+ },
+ {
+  "id": "bilbalte",
+  "namn": "Bilbälte",
+  "kategori": "trafik",
+  "sokord": [
+   "bilbälte",
+   "bälte",
+   "säkerhet",
+   "bil",
+   "spänn"
+  ],
+  "subject": "a car seat belt buckle with a diagonal strap across a seat, no text"
+ },
+ {
+  "id": "rondell",
+  "namn": "Rondell",
+  "kategori": "trafik",
+  "sokord": [
+   "rondell",
+   "cirkulation",
+   "väg",
+   "bil",
+   "trafik"
+  ],
+  "subject": "a roundabout seen from above with a centre island and three roads, no text"
+ },
+ {
+  "id": "bro",
+  "namn": "Bro",
+  "kategori": "trafik",
+  "sokord": [
+   "bro",
+   "vatten",
+   "gå",
+   "över",
+   "väg"
+  ],
+  "subject": "an arched bridge over blue water with two railings, no text"
+ },
+ {
+  "id": "tunnel",
+  "namn": "Tunnel",
+  "kategori": "trafik",
+  "sokord": [
+   "tunnel",
+   "mörk",
+   "väg",
+   "tåg",
+   "under"
+  ],
+  "subject": "a road disappearing into a dark arched tunnel mouth in a hill, no text"
+ },
+ {
+  "id": "cykelhjalme",
+  "namn": "Cykelhjälm",
+  "kategori": "trafik",
+  "sokord": [
+   "cykelhjälm",
+   "hjälm",
+   "cykel",
+   "säkerhet",
+   "huvud"
+  ],
+  "subject": "a bicycle helmet with ventilation slots and a chin strap, no text"
+ },
+ {
+  "id": "trafikkon",
+  "namn": "Trafikkon",
+  "kategori": "trafik",
+  "sokord": [
+   "trafikkon",
+   "kon",
+   "orange",
+   "väg",
+   "bygge"
+  ],
+  "subject": "an orange traffic cone with two white stripes on a flat base, no text"
+ },
+ {
+  "id": "innebandy",
+  "namn": "Innebandy",
+  "kategori": "fritid",
+  "sokord": [
+   "innebandy",
+   "floorball",
+   "klubba",
+   "boll",
+   "spela"
+  ],
+  "subject": "a floorball stick with a perforated plastic ball beside it, no text"
+ },
+ {
+  "id": "basket",
+  "namn": "Basket",
+  "kategori": "fritid",
+  "sokord": [
+   "basket",
+   "basketboll",
+   "korg",
+   "korgboll",
+   "spela"
+  ],
+  "subject": "a basketball hoop with an orange ball dropping through the net, no text"
+ },
+ {
+  "id": "handboll",
+  "namn": "Handboll",
+  "kategori": "fritid",
+  "sokord": [
+   "handboll",
+   "boll",
+   "kasta",
+   "mål",
+   "spela"
+  ],
+  "subject": "a white and blue handball with curved seams beside a small goal frame, no text"
+ },
+ {
+  "id": "volleyboll",
+  "namn": "Volleyboll",
+  "kategori": "fritid",
+  "sokord": [
+   "volleyboll",
+   "boll",
+   "nät",
+   "kasta",
+   "spela"
+  ],
+  "subject": "a volleyball with three curved panel lines above a net tape, no text"
+ },
+ {
+  "id": "tennis",
+  "namn": "Tennis",
+  "kategori": "fritid",
+  "sokord": [
+   "tennis",
+   "racket",
+   "boll",
+   "grus",
+   "spela"
+  ],
+  "subject": "a tennis racket and a yellow ball with a white seam, no text"
+ },
+ {
+  "id": "badminton",
+  "namn": "Badminton",
+  "kategori": "fritid",
+  "sokord": [
+   "badminton",
+   "fjäderboll",
+   "racket",
+   "smash",
+   "spela"
+  ],
+  "subject": "a badminton racket and a shuttlecock with a feathered skirt, no text"
+ },
+ {
+  "id": "pingis",
+  "namn": "Pingis",
+  "kategori": "fritid",
+  "sokord": [
+   "pingis",
+   "bordtennis",
+   "racket",
+   "boll",
+   "spela"
+  ],
+  "subject": "a table tennis paddle and a small orange ball beside a net line, no text"
+ },
+ {
+  "id": "golf",
+  "namn": "Golf",
+  "kategori": "fritid",
+  "sokord": [
+   "golf",
+   "klubba",
+   "boll",
+   "hål",
+   "green"
+  ],
+  "subject": "a golf club and a ball on a tee beside a hole with a flag, no text"
+ },
+ {
+  "id": "simning",
+  "namn": "Simning",
+  "kategori": "fritid",
+  "sokord": [
+   "simning",
+   "simma",
+   "bassäng",
+   "crawl",
+   "vatten"
+  ],
+  "subject": "a swimmer with one arm forward in crawl stroke above two wave lines, no text"
+ },
+ {
+  "id": "skidor",
+  "namn": "Skidor",
+  "kategori": "fritid",
+  "sokord": [
+   "skidor",
+   "skidåkning",
+   "skidstav",
+   "snö",
+   "vinter"
+  ],
+  "subject": "a pair of crossed skis with two ski poles leaning against them, no text"
+ },
+ {
+  "id": "skridskor",
+  "namn": "Skridskor",
+  "kategori": "fritid",
+  "sokord": [
+   "skridskor",
+   "åka skridskor",
+   "is",
+   "skridsko",
+   "vinter"
+  ],
+  "subject": "a pair of ice skates with laces and a curved blade, side view, no text"
+ },
+ {
+  "id": "snowboard",
+  "namn": "Snowboard",
+  "kategori": "fritid",
+  "sokord": [
+   "snowboard",
+   "bräda",
+   "snö",
+   "åkning",
+   "vinter"
+  ],
+  "subject": "a snowboard with two bindings, tilted at an angle, no text"
+ },
+ {
+  "id": "klattring",
+  "namn": "Klättring",
+  "kategori": "fritid",
+  "sokord": [
+   "klättring",
+   "klättra",
+   "vägg",
+   "grepp",
+   "klätterhall"
+  ],
+  "subject": "a climber on a wall with three coloured holds and a rope, no text"
+ },
+ {
+  "id": "dans",
+  "namn": "Dans",
+  "kategori": "fritid",
+  "sokord": [
+   "dans",
+   "dansa",
+   "rörelse",
+   "musik",
+   "par"
+  ],
+  "subject": "two simple figures holding hands and dancing with motion arcs, no text"
+ },
+ {
+  "id": "balett",
+  "namn": "Balett",
+  "kategori": "fritid",
+  "sokord": [
+   "balett",
+   "dans",
+   "balettdansös",
+   "tutu",
+   "snurr"
+  ],
+  "subject": "a ballet dancer in a tutu standing on one toe with arms raised, no text"
+ },
+ {
+  "id": "gymnastik",
+  "namn": "Gymnastik",
+  "kategori": "fritid",
+  "sokord": [
+   "gymnastik",
+   "hjulet",
+   "rulla",
+   "rörelse",
+   "matta"
+  ],
+  "subject": "a child figure doing a cartwheel on a mat with a motion arc, no text"
+ },
+ {
+  "id": "yoga",
+  "namn": "Yoga",
+  "kategori": "fritid",
+  "sokord": [
+   "yoga",
+   "ställning",
+   "lugn",
+   "matta",
+   "stretch"
+  ],
+  "subject": "a figure sitting in lotus pose on a mat with two calm arcs, no text"
+ },
+ {
+  "id": "judo",
+  "namn": "Judo",
+  "kategori": "fritid",
+  "sokord": [
+   "judo",
+   "brottning",
+   "dräkt",
+   "bälte",
+   "grepp"
+  ],
+  "subject": "two figures in judo suits gripping each other's sleeves, no text"
+ },
+ {
+  "id": "karate",
+  "namn": "Karate",
+  "kategori": "fritid",
+  "sokord": [
+   "karate",
+   "kampsport",
+   "spark",
+   "bälte",
+   "dräkt"
+  ],
+  "subject": "a figure in a white karate suit throwing a high kick, no text"
+ },
+ {
+  "id": "boxning",
+  "namn": "Boxning",
+  "kategori": "fritid",
+  "sokord": [
+   "boxning",
+   "handskar",
+   "ring",
+   "slag",
+   "kampsport"
+  ],
+  "subject": "a pair of red boxing gloves hanging by their laces, no text"
+ },
+ {
+  "id": "rida",
+  "namn": "Rida",
+  "kategori": "fritid",
+  "sokord": [
+   "rida",
+   "häst",
+   "ridning",
+   "sadel",
+   "stall"
+  ],
+  "subject": "a rider sitting on a horse and holding the reins, side view, no text"
+ },
+ {
+  "id": "fiska",
+  "namn": "Fiska",
+  "kategori": "fritid",
+  "sokord": [
+   "fiska",
+   "fiske",
+   "spö",
+   "fisk",
+   "mete"
+  ],
+  "subject": "a fishing rod with a line and a fish biting the hook, no text"
+ },
+ {
+  "id": "vandra",
+  "namn": "Vandra",
+  "kategori": "fritid",
+  "sokord": [
+   "vandra",
+   "vandring",
+   "ryggsäck",
+   "stig",
+   "ute"
+  ],
+  "subject": "a hiker with a backpack and a walking stick on a small path, no text"
+ },
+ {
+  "id": "campa",
+  "namn": "Campa",
+  "kategori": "fritid",
+  "sokord": [
+   "campa",
+   "tält",
+   "camping",
+   "natur",
+   "ute"
+  ],
+  "subject": "a dome tent with an open flap and two pegs in the ground, no text"
+ },
+ {
+  "id": "grilla",
+  "namn": "Grilla",
+  "kategori": "fritid",
+  "sokord": [
+   "grilla",
+   "grill",
+   "korv",
+   "kol",
+   "ute"
+  ],
+  "subject": "a round grill with two sausages and three smoke curls, no text"
+ },
+ {
+  "id": "skateboard",
+  "namn": "Skateboard",
+  "kategori": "fritid",
+  "sokord": [
+   "skateboard",
+   "bräda",
+   "hjul",
+   "åkning",
+   "ramp"
+  ],
+  "subject": "a skateboard with four wheels, tilted upward at one end, no text"
+ },
+ {
+  "id": "schack",
+  "namn": "Schack",
+  "kategori": "fritid",
+  "sokord": [
+   "schack",
+   "pjäser",
+   "spel",
+   "bräde",
+   "kung"
+  ],
+  "subject": "a chess knight piece standing beside a small pawn, no text"
+ },
+ {
+  "id": "bowling",
+  "namn": "Bowling",
+  "kategori": "fritid",
+  "sokord": [
+   "bowling",
+   "klot",
+   "kägla",
+   "bana",
+   "spela"
+  ],
+  "subject": "a bowling ball with three finger holes beside one standing pin, no text"
+ },
+ {
+  "id": "biljard",
+  "namn": "Biljard",
+  "kategori": "fritid",
+  "sokord": [
+   "biljard",
+   "kö",
+   "boll",
+   "bord",
+   "spela"
+  ],
+  "subject": "a billiard cue aimed at a white ball beside a red ball, no text"
+ },
+ {
+  "id": "dart",
+  "namn": "Dart",
+  "kategori": "fritid",
+  "sokord": [
+   "dart",
+   "piltavla",
+   "pil",
+   "tavla",
+   "spela"
+  ],
+  "subject": "a dart stuck in the bullseye of a round dartboard, no text"
+ },
+ {
+  "id": "frisbee",
+  "namn": "Frisbee",
+  "kategori": "fritid",
+  "sokord": [
+   "frisbee",
+   "disc",
+   "kasta",
+   "fånga",
+   "ute"
+  ],
+  "subject": "a flying disc with two curved motion lines above it, no text"
+ },
+ {
+  "id": "flojt",
+  "namn": "Flöjt",
+  "kategori": "fritid",
+  "sokord": [
+   "flöjt",
+   "blåsinstrument",
+   "musik",
+   "spela",
+   "ton"
+  ],
+  "subject": "a silver transverse flute with three finger holes and a curved mouthpiece, no text"
+ },
+ {
+  "id": "fiol",
+  "namn": "Fiol",
+  "kategori": "fritid",
+  "sokord": [
+   "fiol",
+   "violin",
+   "stråke",
+   "musik",
+   "spela"
+  ],
+  "subject": "a violin with f-holes and a bow crossing its strings, no text"
+ },
+ {
+  "id": "trumpet",
+  "namn": "Trumpet",
+  "kategori": "fritid",
+  "sokord": [
+   "trumpet",
+   "blåsinstrument",
+   "musik",
+   "spela",
+   "munstycke"
+  ],
+  "subject": "a brass trumpet with three valves and a flared bell, no text"
+ },
+ {
+  "id": "orkester",
+  "namn": "Orkester",
+  "kategori": "fritid",
+  "sokord": [
+   "orkester",
+   "instrument",
+   "grupp",
+   "musik",
+   "spela"
+  ],
+  "subject": "a small group of a violin, a trumpet and a drum side by side, no text"
+ },
+ {
+  "id": "kor",
+  "namn": "Kör",
+  "kategori": "fritid",
+  "sokord": [
+   "kör",
+   "sjunga",
+   "grupp",
+   "musik",
+   "stämma"
+  ],
+  "subject": "three simple singing figures with open mouths and two music notes, no text"
+ },
+ {
+  "id": "teater",
+  "namn": "Teater",
+  "kategori": "fritid",
+  "sokord": [
+   "teater",
+   "scen",
+   "masker",
+   "skådespel",
+   "drama"
+  ],
+  "subject": "two theatre masks, one smiling and one frowning, side by side, no text"
+ },
+ {
+  "id": "bio",
+  "namn": "Bio",
+  "kategori": "fritid",
+  "sokord": [
+   "bio",
+   "film",
+   "popcorn",
+   "biograf",
+   "duk"
+  ],
+  "subject": "a film reel beside a striped popcorn bucket, no text"
+ },
+ {
+  "id": "tv_spel",
+  "namn": "Dataspel",
+  "kategori": "fritid",
+  "sokord": [
+   "tv-spel",
+   "spel",
+   "kontroll",
+   "konsol",
+   "spela"
+  ],
+  "subject": "a game controller with two thumbsticks and four round buttons, no text"
+ },
+ {
+  "id": "mobilspel",
+  "namn": "Mobilspel",
+  "kategori": "fritid",
+  "sokord": [
+   "mobilspel",
+   "mobil",
+   "spel",
+   "app",
+   "spela"
+  ],
+  "subject": "a smartphone held sideways with two round game buttons on the screen, no text"
+ },
+ {
+  "id": "fodelsedag",
+  "namn": "Födelsedag",
+  "kategori": "hogtider",
+  "sokord": [
+   "födelsedag",
+   "kalas",
+   "tårta",
+   "ljus",
+   "fira"
+  ],
+  "subject": "a birthday cake with three lit candles and a party hat beside it, no text"
+ },
+ {
+  "id": "tarta",
+  "namn": "Tårta",
+  "kategori": "hogtider",
+  "sokord": [
+   "tårta",
+   "bakelse",
+   "kalas",
+   "grädde",
+   "fira"
+  ],
+  "subject": "a slice of layered cake with cream and a strawberry on a plate, no text"
+ },
+ {
+  "id": "ljus",
+  "namn": "Ljus",
+  "kategori": "hogtider",
+  "sokord": [
+   "ljus",
+   "stearinljus",
+   "låga",
+   "tända",
+   "sken"
+  ],
+  "subject": "a single lit candle with a bright flame and two wax drips, no text"
+ },
+ {
+  "id": "konfetti",
+  "namn": "Konfetti",
+  "kategori": "hogtider",
+  "sokord": [
+   "konfetti",
+   "fest",
+   "pappersbitar",
+   "kalas",
+   "glädje"
+  ],
+  "subject": "a party popper shooting colourful confetti pieces into the air, no text"
+ },
+ {
+  "id": "julgran",
+  "namn": "Julgran",
+  "kategori": "hogtider",
+  "sokord": [
+   "julgran",
+   "jul",
+   "gran",
+   "grön",
+   "pynt"
+  ],
+  "subject": "a decorated christmas tree with a star on top and four baubles, no text"
+ },
+ {
+  "id": "tomte",
+  "namn": "Tomte",
+  "kategori": "hogtider",
+  "sokord": [
+   "tomte",
+   "jultomte",
+   "jul",
+   "skägg",
+   "säck"
+  ],
+  "subject": "a santa figure with a red hat, white beard and a gift sack, no text"
+ },
+ {
+  "id": "pepparkaka",
+  "namn": "Pepparkaka",
+  "kategori": "hogtider",
+  "sokord": [
+   "pepparkaka",
+   "jul",
+   "kaka",
+   "ingefära",
+   "baka"
+  ],
+  "subject": "a gingerbread man cookie with icing buttons and a smile, no text"
+ },
+ {
+  "id": "advent",
+  "namn": "Advent",
+  "kategori": "hogtider",
+  "sokord": [
+   "advent",
+   "ljus",
+   "fyra",
+   "jul",
+   "tända"
+  ],
+  "subject": "four candles in a row on a green wreath, the first one lit, no text"
+ },
+ {
+  "id": "pask",
+  "namn": "Påsk",
+  "kategori": "hogtider",
+  "sokord": [
+   "påsk",
+   "fjädrar",
+   "björk",
+   "vår",
+   "ägg"
+  ],
+  "subject": "a birch twig with three bright coloured feathers in a small vase, no text"
+ },
+ {
+  "id": "paskagg",
+  "namn": "Påskägg",
+  "kategori": "hogtider",
+  "sokord": [
+   "påskägg",
+   "ägg",
+   "påsk",
+   "målad",
+   "färg"
+  ],
+  "subject": "a decorated easter egg with stripes, dots and a zigzag band, no text"
+ },
+ {
+  "id": "midsommar",
+  "namn": "Midsommar",
+  "kategori": "hogtider",
+  "sokord": [
+   "midsommar",
+   "blomkrans",
+   "sommar",
+   "blommor",
+   "fira"
+  ],
+  "subject": "a round flower wreath with five blossoms and two green leaves, no text"
+ },
+ {
+  "id": "midsommarstang",
+  "namn": "Midsommarstång",
+  "kategori": "hogtider",
+  "sokord": [
+   "midsommarstång",
+   "midsommar",
+   "stång",
+   "blommor",
+   "löv"
+  ],
+  "subject": "a tall pole with two leaf-covered rings and flowers on top, no text"
+ },
+ {
+  "id": "halloween",
+  "namn": "Halloween",
+  "kategori": "hogtider",
+  "sokord": [
+   "halloween",
+   "spöke",
+   "läskig",
+   "pumpa",
+   "fest"
+  ],
+  "subject": "a friendly white ghost with two dot eyes and a wavy bottom, no text"
+ },
+ {
+  "id": "pumpa",
+  "namn": "Pumpa",
+  "kategori": "hogtider",
+  "sokord": [
+   "pumpa",
+   "halloween",
+   "lykta",
+   "ansikte",
+   "orange"
+  ],
+  "subject": "a carved orange pumpkin lantern with a smiling face and a green stem, no text"
+ },
+ {
+  "id": "alla_hjartans_dag",
+  "namn": "Alla hjärtans dag",
+  "kategori": "hogtider",
+  "sokord": [
+   "alla hjärtans dag",
+   "hjärta",
+   "kärlek",
+   "kort",
+   "blommor"
+  ],
+  "subject": "a red heart pierced by a small arrow with a lace border, no text"
+ },
+ {
+  "id": "nyar",
+  "namn": "Nyår",
+  "kategori": "hogtider",
+  "sokord": [
+   "nyår",
+   "midnatt",
+   "klocka",
+   "fest",
+   "fira"
+  ],
+  "subject": "a party hat beside a round clock with its hands at twelve, no text"
+ },
+ {
+  "id": "fyrverkeri",
+  "namn": "Fyrverkeri",
+  "kategori": "hogtider",
+  "sokord": [
+   "fyrverkeri",
+   "raketer",
+   "nyår",
+   "stjärnor",
+   "smäll"
+  ],
+  "subject": "a rocket shooting up into a burst of star-shaped sparks, no text"
+ },
+ {
+  "id": "lucia",
+  "namn": "Lucia",
+  "kategori": "hogtider",
+  "sokord": [
+   "lucia",
+   "ljuskrona",
+   "vit",
+   "december",
+   "tåg"
+  ],
+  "subject": "a figure in a white gown with a wreath of lit candles on her head, no text"
+ },
+ {
+  "id": "brollop",
+  "namn": "Bröllop",
+  "kategori": "hogtider",
+  "sokord": [
+   "bröllop",
+   "ringar",
+   "vigsel",
+   "kärlek",
+   "brud"
+  ],
+  "subject": "two interlocking gold wedding rings with a small heart above, no text"
+ },
+ {
+  "id": "student",
+  "namn": "Student",
+  "kategori": "hogtider",
+  "sokord": [
+   "student",
+   "mössa",
+   "examen",
+   "skolavslutning",
+   "fira"
+  ],
+  "subject": "a graduation cap with a tassel above a rolled diploma with a ribbon, no text"
+ },
+ {
+  "id": "varmt",
+  "namn": "Varmt",
+  "kategori": "vader",
+  "sokord": [
+   "varmt",
+   "hetta",
+   "sol",
+   "sommar",
+   "temperatur"
+  ],
+  "subject": "a bright sun with three wavy heat lines rising from the ground, no text"
+ },
+ {
+  "id": "blixt",
+  "namn": "Blixt",
+  "kategori": "vader",
+  "sokord": [
+   "blixt",
+   "åska",
+   "ljus",
+   "elektrisk",
+   "himmel"
+  ],
+  "subject": "a single jagged yellow lightning bolt with a white glow, no text"
+ },
+ {
+  "id": "hagel",
+  "namn": "Hagel",
+  "kategori": "vader",
+  "sokord": [
+   "hagel",
+   "is",
+   "väder",
+   "kulor",
+   "storm"
+  ],
+  "subject": "a grey cloud dropping six round white ice pellets, no text"
+ },
+ {
+  "id": "dimma",
+  "namn": "Dimma",
+  "kategori": "vader",
+  "sokord": [
+   "dimma",
+   "dis",
+   "grå",
+   "morgon",
+   "sikt"
+  ],
+  "subject": "three horizontal wavy mist bands in front of a faint tree, no text"
+ },
+ {
+  "id": "frost",
+  "namn": "Frost",
+  "kategori": "vader",
+  "sokord": [
+   "frost",
+   "kallt",
+   "is",
+   "vinter",
+   "kristaller"
+  ],
+  "subject": "a green leaf with white frost crystals along its edges, no text"
+ },
+ {
+  "id": "is",
+  "namn": "Is",
+  "kategori": "vader",
+  "sokord": [
+   "is",
+   "frusen",
+   "kallt",
+   "vinter",
+   "blank"
+  ],
+  "subject": "a block of ice with white cracks and a bright shine, no text"
+ },
+ {
+  "id": "pol",
+  "namn": "Pöl",
+  "kategori": "vader",
+  "sokord": [
+   "pöl",
+   "vatten",
+   "regn",
+   "blöt",
+   "mark"
+  ],
+  "subject": "an oval puddle with three ripple rings and a reflected cloud, no text"
+ },
+ {
+  "id": "paraply",
+  "namn": "Paraply",
+  "kategori": "vader",
+  "sokord": [
+   "paraply",
+   "regn",
+   "skydd",
+   "öppet",
+   "blöt"
+  ],
+  "subject": "an open umbrella with a curved handle and two rain drops, no text"
+ },
+ {
+  "id": "solglasogon",
+  "namn": "Solglasögon",
+  "kategori": "vader",
+  "sokord": [
+   "solglasögon",
+   "sol",
+   "skydd",
+   "ögon",
+   "sommar"
+  ],
+  "subject": "a pair of sunglasses with dark lenses and a thin frame, no text"
+ },
+ {
+  "id": "solkram",
+  "namn": "Solkräm",
+  "kategori": "vader",
+  "sokord": [
+   "solkräm",
+   "sol",
+   "skydd",
+   "sommar",
+   "tub"
+  ],
+  "subject": "a sunscreen tube with a small sun symbol and a lotion drop, no text"
+ },
+ {
+  "id": "termometer",
+  "namn": "Termometer",
+  "kategori": "vader",
+  "sokord": [
+   "termometer",
+   "temperatur",
+   "grad",
+   "mäta",
+   "väder"
+  ],
+  "subject": "a thermometer with a red column and a small sun beside it, no text"
+ },
+ {
+  "id": "snoflinga",
+  "namn": "Snöflinga",
+  "kategori": "vader",
+  "sokord": [
+   "snöflinga",
+   "snö",
+   "vinter",
+   "kallt",
+   "kristall"
+  ],
+  "subject": "a single six-armed snowflake with small branches on each arm, no text"
+ },
+ {
+  "id": "regndroppe",
+  "namn": "Regndroppe",
+  "kategori": "vader",
+  "sokord": [
+   "regndroppe",
+   "regn",
+   "vatten",
+   "droppe",
+   "blöt"
+  ],
+  "subject": "a large blue water drop with a smaller drop above it, no text"
+ },
+ {
+  "id": "mulet",
+  "namn": "Mulet",
+  "kategori": "vader",
+  "sokord": [
+   "mulet",
+   "moln",
+   "grå",
+   "himmel",
+   "väder"
+  ],
+  "subject": "a thick layer of grey clouds covering a pale hidden sun, no text"
+ },
+ {
+  "id": "kallt",
+  "namn": "Kallt",
+  "kategori": "vader",
+  "sokord": [
+   "kallt",
+   "vinter",
+   "frysa",
+   "kyla",
+   "väder"
+  ],
+  "subject": "a child figure in a scarf and hat shivering with small blue lines, no text"
+ },
+ {
+  "id": "tallrik",
+  "namn": "Tallrik",
+  "kategori": "mat",
+  "sokord": [
+   "tallrik",
+   "mat",
+   "äta",
+   "porslin",
+   "rund"
+  ],
+  "subject": "a round plate seen from above with a raised rim, no text"
+ },
+ {
+  "id": "glas",
+  "namn": "Glas",
+  "kategori": "mat",
+  "sokord": [
+   "glas",
+   "dricka",
+   "vatten",
+   "dryck",
+   "porslin"
+  ],
+  "subject": "a clear drinking glass half filled with water, no text"
+ },
+ {
+  "id": "mugg",
+  "namn": "Mugg",
+  "kategori": "mat",
+  "sokord": [
+   "mugg",
+   "kopp",
+   "dryck",
+   "handtag",
+   "varm"
+  ],
+  "subject": "a mug with a handle and two small steam curls, no text"
+ },
+ {
+  "id": "skal",
+  "namn": "Skål",
+  "kategori": "mat",
+  "sokord": [
+   "skål",
+   "mat",
+   "servera",
+   "porslin",
+   "rund"
+  ],
+  "subject": "a wide bowl with a thick rim seen from the side, no text"
+ },
+ {
+  "id": "gaffel",
+  "namn": "Gaffel",
+  "kategori": "mat",
+  "sokord": [
+   "gaffel",
+   "bestick",
+   "äta",
+   "mat",
+   "tänder"
+  ],
+  "subject": "a fork with four tines and a rounded handle, no text"
+ },
+ {
+  "id": "kniv",
+  "namn": "Kniv",
+  "kategori": "mat",
+  "sokord": [
+   "kniv",
+   "bestick",
+   "äta",
+   "skära",
+   "mat"
+  ],
+  "subject": "a table knife with a rounded blade and a handle, no text"
+ },
+ {
+  "id": "sked",
+  "namn": "Sked",
+  "kategori": "mat",
+  "sokord": [
+   "sked",
+   "bestick",
+   "äta",
+   "soppa",
+   "mat"
+  ],
+  "subject": "a spoon with an oval bowl and a long handle, no text"
+ },
+ {
+  "id": "servett",
+  "namn": "Servett",
+  "kategori": "mat",
+  "sokord": [
+   "servett",
+   "papper",
+   "bord",
+   "äta",
+   "vika"
+  ],
+  "subject": "a folded square paper napkin with a diagonal crease, no text"
+ },
+ {
+  "id": "kastrull",
+  "namn": "Kastrull",
+  "kategori": "mat",
+  "sokord": [
+   "kastrull",
+   "koka",
+   "gryta",
+   "lock",
+   "spis"
+  ],
+  "subject": "a saucepan with a lid and two side handles, no text"
+ },
+ {
+  "id": "stekpanna",
+  "namn": "Stekpanna",
+  "kategori": "mat",
+  "sokord": [
+   "stekpanna",
+   "steka",
+   "panna",
+   "handtag",
+   "spis"
+  ],
+  "subject": "a frying pan with a long handle seen from above, no text"
+ },
+ {
+  "id": "slev",
+  "namn": "Slev",
+  "kategori": "mat",
+  "sokord": [
+   "slev",
+   "soppa",
+   "servera",
+   "köksredskap",
+   "handtag"
+  ],
+  "subject": "a ladle with a deep round bowl and a long handle, no text"
+ },
+ {
+  "id": "skarbrada",
+  "namn": "Skärbräda",
+  "kategori": "mat",
+  "sokord": [
+   "skärbräda",
+   "skära",
+   "bräda",
+   "kök",
+   "matlagning"
+  ],
+  "subject": "a rectangular wooden cutting board with a small handle hole, no text"
+ },
+ {
+  "id": "kylskap",
+  "namn": "Kylskåp",
+  "kategori": "mat",
+  "sokord": [
+   "kylskåp",
+   "kall",
+   "mat",
+   "förvaring",
+   "kök"
+  ],
+  "subject": "a tall fridge with two doors and two vertical handles, no text"
+ },
+ {
+  "id": "spis",
+  "namn": "Spis",
+  "kategori": "mat",
+  "sokord": [
+   "spis",
+   "laga mat",
+   "plattor",
+   "kök",
+   "ugn"
+  ],
+  "subject": "a stove seen from the front with four round burners and three knobs, no text"
+ },
+ {
+  "id": "ugn",
+  "namn": "Ugn",
+  "kategori": "mat",
+  "sokord": [
+   "ugn",
+   "baka",
+   "grädda",
+   "kök",
+   "lucka"
+  ],
+  "subject": "an oven with a glass door and two round knobs above it, no text"
+ },
+ {
+  "id": "mikro",
+  "namn": "Mikrovågsugn",
+  "kategori": "mat",
+  "sokord": [
+   "mikro",
+   "mikrovågsugn",
+   "värma",
+   "kök",
+   "lucka"
+  ],
+  "subject": "a microwave oven with a windowed door and four round buttons, no text"
+ },
+ {
+  "id": "vattenkokare",
+  "namn": "Vattenkokare",
+  "kategori": "mat",
+  "sokord": [
+   "vattenkokare",
+   "koka",
+   "vatten",
+   "kök",
+   "te"
+  ],
+  "subject": "an electric kettle with a spout, a handle and a lid, no text"
+ },
+ {
+  "id": "brodrost",
+  "namn": "Brödrost",
+  "kategori": "mat",
+  "sokord": [
+   "brödrost",
+   "rostat bröd",
+   "bröd",
+   "frukost",
+   "kök"
+  ],
+  "subject": "a toaster with two slices of bread popping up, no text"
+ },
+ {
+  "id": "diskborste",
+  "namn": "Diskborste",
+  "kategori": "mat",
+  "sokord": [
+   "diskborste",
+   "diska",
+   "borste",
+   "kök",
+   "rengöring"
+  ],
+  "subject": "a dish brush with stiff bristles and a soap bubble, no text"
+ },
+ {
+  "id": "diskmedel",
+  "namn": "Diskmedel",
+  "kategori": "mat",
+  "sokord": [
+   "diskmedel",
+   "disk",
+   "flaska",
+   "tvål",
+   "kök"
+  ],
+  "subject": "a dish soap bottle with a flip cap and a soap drop, no text"
+ },
+ {
+  "id": "kockmossa",
+  "namn": "Kockmössa",
+  "kategori": "mat",
+  "sokord": [
+   "kockmössa",
+   "kock",
+   "hatt",
+   "kök",
+   "baka"
+  ],
+  "subject": "a tall white chef hat with pleats and a wide band, no text"
+ },
+ {
+  "id": "bakform",
+  "namn": "Bakform",
+  "kategori": "mat",
+  "sokord": [
+   "bakform",
+   "baka",
+   "kaka",
+   "form",
+   "kök"
+  ],
+  "subject": "a round bundt cake tin with a central tube and a handle, no text"
+ },
+ {
+  "id": "matt",
+  "namn": "Mått",
+  "kategori": "mat",
+  "sokord": [
+   "mått",
+   "mäta",
+   "bakning",
+   "köksredskap",
+   "volym"
+  ],
+  "subject": "a measuring jug with a spout and three level lines, no text"
+ },
+ {
+  "id": "korkskruv",
+  "namn": "Korkskruv",
+  "kategori": "mat",
+  "sokord": [
+   "korkskruv",
+   "kork",
+   "vin",
+   "öppna",
+   "köksredskap"
+  ],
+  "subject": "a corkscrew with a spiral screw and two curved handles, no text"
+ },
+ {
+  "id": "burkoppnare",
+  "namn": "Burköppnare",
+  "kategori": "mat",
+  "sokord": [
+   "burköppnare",
+   "konserv",
+   "öppna",
+   "burk",
+   "köksredskap"
+  ],
+  "subject": "a can opener with a crank and a small opened can, no text"
+ },
+ {
+  "id": "slickepott",
+  "namn": "Slickepott",
+  "kategori": "mat",
+  "sokord": [
+   "slickepott",
+   "spatel",
+   "bakning",
+   "skrapa",
+   "kök"
+  ],
+  "subject": "a spatula with a flat silicone head and a wooden handle, no text"
  }
 ]

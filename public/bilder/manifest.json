@@ -1949,5 +1949,546 @@
    "skriva",
    "pen"
   ]
+ },
+ {
+  "id": "suddgummi",
+  "namn": "Suddgummi",
+  "kategori": "foremal",
+  "sokord": [
+   "suddgummi",
+   "eraser",
+   "sudda",
+   "gummi",
+   "radera"
+  ]
+ },
+ {
+  "id": "sax",
+  "namn": "Sax",
+  "kategori": "foremal",
+  "sokord": [
+   "sax",
+   "scissors",
+   "klippa",
+   "klippverktyg"
+  ]
+ },
+ {
+  "id": "lim",
+  "namn": "Lim",
+  "kategori": "foremal",
+  "sokord": [
+   "lim",
+   "glue",
+   "limstift",
+   "klistra",
+   "limpa"
+  ]
+ },
+ {
+  "id": "fargpennor",
+  "namn": "Färgpennor",
+  "kategori": "foremal",
+  "sokord": [
+   "färgpennor",
+   "kritor",
+   "färg",
+   "måla",
+   "rita",
+   "crayons"
+  ]
+ },
+ {
+  "id": "hjalm",
+  "namn": "Hjälm",
+  "kategori": "foremal",
+  "sokord": [
+   "hjälm",
+   "helmet",
+   "cykelhjälm",
+   "skydd",
+   "säkerhet"
+  ]
+ },
+ {
+  "id": "gitarr",
+  "namn": "Gitarr",
+  "kategori": "foremal",
+  "sokord": [
+   "gitarr",
+   "guitar",
+   "instrument",
+   "musik",
+   "spela"
+  ]
+ },
+ {
+  "id": "piano",
+  "namn": "Piano",
+  "kategori": "foremal",
+  "sokord": [
+   "piano",
+   "keyboard",
+   "instrument",
+   "musik",
+   "spela",
+   "tangenter"
+  ]
+ },
+ {
+  "id": "trummor",
+  "namn": "Trummor",
+  "kategori": "foremal",
+  "sokord": [
+   "trummor",
+   "drums",
+   "instrument",
+   "musik",
+   "trumma",
+   "slagverk"
+  ]
+ },
+ {
+  "id": "hammare",
+  "namn": "Hammare",
+  "kategori": "foremal",
+  "sokord": [
+   "hammare",
+   "hammer",
+   "verktyg",
+   "slöjd",
+   "spika"
+  ]
+ },
+ {
+  "id": "sag",
+  "namn": "Såg",
+  "kategori": "foremal",
+  "sokord": [
+   "såg",
+   "saw",
+   "verktyg",
+   "slöjd",
+   "såga",
+   "trä"
+  ]
+ },
+ {
+  "id": "symaskin",
+  "namn": "Symaskin",
+  "kategori": "foremal",
+  "sokord": [
+   "symaskin",
+   "sewing machine",
+   "sy",
+   "slöjd",
+   "textil"
+  ]
+ },
+ {
+  "id": "lera",
+  "namn": "Lera",
+  "kategori": "foremal",
+  "sokord": [
+   "lera",
+   "clay",
+   "forma",
+   "slöjd",
+   "modellera",
+   "keramik"
+  ]
+ },
+ {
+  "id": "pussel",
+  "namn": "Pussel",
+  "kategori": "foremal",
+  "sokord": [
+   "pussel",
+   "puzzle",
+   "bitar",
+   "lega",
+   "problem"
+  ]
+ },
+ {
+  "id": "lego",
+  "namn": "Lego",
+  "kategori": "foremal",
+  "sokord": [
+   "lego",
+   "klossar",
+   "bygga",
+   "bygklossar",
+   "blocks",
+   "konstruktion"
+  ]
+ },
+ {
+  "id": "klossar",
+  "namn": "Klossar",
+  "kategori": "foremal",
+  "sokord": [
+   "klossar",
+   "block",
+   "bygga",
+   "träklossar",
+   "stapla"
+  ]
+ },
+ {
+  "id": "kortspel",
+  "namn": "Kortspel",
+  "kategori": "foremal",
+  "sokord": [
+   "kortspel",
+   "kort",
+   "cards",
+   "spel",
+   "memory",
+   "kortlek"
+  ]
+ },
+ {
+  "id": "boll",
+  "namn": "Boll",
+  "kategori": "foremal",
+  "sokord": [
+   "boll",
+   "ball",
+   "lek",
+   "kasta",
+   "fånga",
+   "sport"
+  ]
+ },
+ {
+  "id": "present",
+  "namn": "Present",
+  "kategori": "foremal",
+  "sokord": [
+   "present",
+   "gift",
+   "paket",
+   "födelsedag",
+   "överraskning"
+  ]
+ },
+ {
+  "id": "ballong",
+  "namn": "Ballong",
+  "kategori": "foremal",
+  "sokord": [
+   "ballong",
+   "balloon",
+   "kalas",
+   "födelsedag",
+   "fest"
+  ]
+ },
+ {
+  "id": "parlor",
+  "namn": "Pärlor",
+  "kategori": "foremal",
+  "sokord": [
+   "pärlor",
+   "beads",
+   "pyssel",
+   "slöjd",
+   "träda",
+   "halsband"
+  ]
+ },
+ {
+  "id": "regn",
+  "namn": "Regn",
+  "kategori": "djur",
+  "sokord": [
+   "regn",
+   "rain",
+   "väder",
+   "regna",
+   "paraply",
+   "regnigt"
+  ]
+ },
+ {
+  "id": "sno",
+  "namn": "Snö",
+  "kategori": "djur",
+  "sokord": [
+   "snö",
+   "snow",
+   "väder",
+   "snöa",
+   "vinter",
+   "snöflinga",
+   "snöigt"
+  ]
+ },
+ {
+  "id": "moln",
+  "namn": "Moln",
+  "kategori": "djur",
+  "sokord": [
+   "moln",
+   "cloud",
+   "väder",
+   "molnigt",
+   "himmel"
+  ]
+ },
+ {
+  "id": "vind",
+  "namn": "Vind",
+  "kategori": "djur",
+  "sokord": [
+   "vind",
+   "wind",
+   "väder",
+   "blåst",
+   "blåsa",
+   "vindigt"
+  ]
+ },
+ {
+  "id": "aska",
+  "namn": "Åska",
+  "kategori": "djur",
+  "sokord": [
+   "åska",
+   "thunder",
+   "väder",
+   "blixt",
+   "storm",
+   "åskväder"
+  ]
+ },
+ {
+  "id": "regnbage",
+  "namn": "Regnbåge",
+  "kategori": "djur",
+  "sokord": [
+   "regnbåge",
+   "rainbow",
+   "väder",
+   "färger",
+   "regn",
+   "sol"
+  ]
+ },
+ {
+  "id": "mane",
+  "namn": "Måne",
+  "kategori": "djur",
+  "sokord": [
+   "måne",
+   "moon",
+   "natt",
+   "kväll",
+   "himlen",
+   "månsken"
+  ]
+ },
+ {
+  "id": "snigel",
+  "namn": "Snigel",
+  "kategori": "djur",
+  "sokord": [
+   "snigel",
+   "snail",
+   "djur",
+   "krypa",
+   "sniglar",
+   "skal"
+  ]
+ },
+ {
+  "id": "myra",
+  "namn": "Myra",
+  "kategori": "djur",
+  "sokord": [
+   "myra",
+   "ant",
+   "insekt",
+   "djur",
+   "myror",
+   "stack"
+  ]
+ },
+ {
+  "id": "orm",
+  "namn": "Orm",
+  "kategori": "djur",
+  "sokord": [
+   "orm",
+   "snake",
+   "djur",
+   "kräldjur",
+   "ormar",
+   "ringla"
+  ]
+ },
+ {
+  "id": "fisk_djur",
+  "namn": "Fisk",
+  "kategori": "djur",
+  "sokord": [
+   "fisk",
+   "fish",
+   "djur",
+   "fiskar",
+   "simma",
+   "akvarium",
+   "guldfisk"
+  ]
+ },
+ {
+  "id": "morgon",
+  "namn": "Morgon",
+  "kategori": "tid",
+  "sokord": [
+   "morgon",
+   "morning",
+   "frukost",
+   "dag börjar",
+   "morgonrutin"
+  ]
+ },
+ {
+  "id": "kvall",
+  "namn": "Kväll",
+  "kategori": "tid",
+  "sokord": [
+   "kväll",
+   "evening",
+   "natt",
+   "dag slut",
+   "kvällsrutin"
+  ]
+ },
+ {
+  "id": "natt",
+  "namn": "Natt",
+  "kategori": "tid",
+  "sokord": [
+   "natt",
+   "night",
+   "sova",
+   "mörkt",
+   "nattning"
+  ]
+ },
+ {
+  "id": "idag",
+  "namn": "Idag",
+  "kategori": "tid",
+  "sokord": [
+   "idag",
+   "today",
+   "nu",
+   "denna dag",
+   "aktuellt"
+  ]
+ },
+ {
+  "id": "imorgon",
+  "namn": "Imorgon",
+  "kategori": "tid",
+  "sokord": [
+   "imorgon",
+   "tomorrow",
+   "nästa dag",
+   "framtiden",
+   "imorrn"
+  ]
+ },
+ {
+  "id": "igar",
+  "namn": "Igår",
+  "kategori": "tid",
+  "sokord": [
+   "igår",
+   "yesterday",
+   "förra dagen",
+   "då",
+   "tidigare"
+  ]
+ },
+ {
+  "id": "helg",
+  "namn": "Helg",
+  "kategori": "tid",
+  "sokord": [
+   "helg",
+   "weekend",
+   "lördag",
+   "söndag",
+   "ledig",
+   "lov"
+  ]
+ },
+ {
+  "id": "sommar",
+  "namn": "Sommar",
+  "kategori": "tid",
+  "sokord": [
+   "sommar",
+   "summer",
+   "årstid",
+   "varmt",
+   "sol",
+   "sommarlov"
+  ]
+ },
+ {
+  "id": "vinter",
+  "namn": "Vinter",
+  "kategori": "tid",
+  "sokord": [
+   "vinter",
+   "winter",
+   "årstid",
+   "kallt",
+   "snö",
+   "vinterlov"
+  ]
+ },
+ {
+  "id": "host",
+  "namn": "Höst",
+  "kategori": "tid",
+  "sokord": [
+   "höst",
+   "autumn",
+   "fall",
+   "årstid",
+   "löv",
+   "hostlov"
+  ]
+ },
+ {
+  "id": "var",
+  "namn": "Vår",
+  "kategori": "tid",
+  "sokord": [
+   "vår",
+   "spring",
+   "årstid",
+   "blommor",
+   "grönt",
+   "varlov"
+  ]
+ },
+ {
+  "id": "religion",
+  "namn": "Religion",
+  "kategori": "skola",
+  "sokord": [
+   "religion",
+   "tro",
+   "gud",
+   "kyrka",
+   "andlighet"
+  ]
  }
 ]

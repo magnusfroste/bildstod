@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "stanna_stopp",
+    "namn": "Stanna",
+    "kategori": "instruktioner",
+    "sokord": [
+      "stanna",
+      "stopp",
+      "halt",
+      "stå still",
+      "vänta"
+    ],
+    "subject": "one open hand raised palm forward at chest height, feet planted, red sleeve, no text"
+  },
+  {
+    "id": "ga_framat",
+    "namn": "Gå",
+    "kategori": "instruktioner",
+    "sokord": [
+      "gå",
+      "promenera",
+      "gående",
+      "framåt",
+      "walk"
+    ],
+    "subject": "side view child figure mid stride, one arm forward, short ground line, no text"
+  },
+  {
+    "id": "springa_framat",
+    "namn": "Springa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "springa",
+      "spring",
+      "run",
+      "jogga",
+      "snabbt"
+    ],
+    "subject": "side view running child, both feet off the ground, two speed lines behind, no text"
+  },
+  {
+    "id": "hoppa_upp",
+    "namn": "Hoppa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "hoppa",
+      "hopp",
+      "skutta",
+      "jump",
+      "upp"
+    ],
+    "subject": "child jumping with both arms up and knees bent, small arc under feet, no text"
+  },
+  {
+    "id": "sitta_golv",
+    "namn": "Sitta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "sitta",
+      "sitt",
+      "sit",
+      "på golvet",
+      "skräddare"
+    ],
+    "subject": "child sitting cross legged on the floor, hands on knees, front view, no text"
+  },
+  {
+    "id": "sta_rak",
+    "namn": "Stå",
+    "kategori": "instruktioner",
+    "sokord": [
+      "stå",
+      "stå still",
+      "stand",
+      "upprätt",
+      "rak"
+    ],
+    "subject": "child standing straight with arms at sides, both feet together, front view, no text"
+  },
+  {
+    "id": "ligga_ner",
+    "namn": "Ligga",
+    "kategori": "instruktioner",
+    "sokord": [
+      "ligga",
+      "ligg",
+      "lie",
+      "vila",
+      "på mattan"
+    ],
+    "subject": "child lying on the back on a simple mat, arms at sides, side view, no text"
+  },
+  {
+    "id": "krypa_golv",
+    "namn": "Krypa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "krypa",
+      "kryp",
+      "crawl",
+      "på alla fyra",
+      "golvet"
+    ],
+    "subject": "child crawling on hands and knees with head forward, side view, no text"
+  },
+  {
+    "id": "klattra_stege",
+    "namn": "Klättra",
+    "kategori": "instruktioner",
+    "sokord": [
+      "klättra",
+      "klättring",
+      "climb",
+      "stege",
+      "klätterställning"
+    ],
+    "subject": "child climbing a short ladder, one hand and one foot on the rungs, no text"
+  },
+  {
+    "id": "kasta_boll",
+    "namn": "Kasta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "kasta",
+      "kast",
+      "throw",
+      "boll",
+      "slänga"
+    ],
+    "subject": "child throwing a round ball with one arm extended, motion arc at the ball, no text"
+  },
+  {
+    "id": "fanga_boll",
+    "namn": "Fånga",
+    "kategori": "instruktioner",
+    "sokord": [
+      "fånga",
+      "fång",
+      "catch",
+      "gripa",
+      "boll"
+    ],
+    "subject": "two open hands cupped around a ball, ball between the palms, front view, no text"
+  },
+  {
+    "id": "sparka_boll",
+    "namn": "Sparka",
+    "kategori": "instruktioner",
+    "sokord": [
+      "sparka",
+      "spark",
+      "kick",
+      "fotboll",
+      "boll"
+    ],
+    "subject": "child kicking a ball with one leg forward, arms out for balance, no text"
+  },
+  {
+    "id": "rulla_boll",
+    "namn": "Rulla",
+    "kategori": "instruktioner",
+    "sokord": [
+      "rulla",
+      "rull",
+      "roll",
+      "boll",
+      "snurra"
+    ],
+    "subject": "both hands pushing a ball along a ground line, one curved motion arrow, no text"
+  },
+  {
+    "id": "lyfta_lada",
+    "namn": "Lyfta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "lyfta",
+      "lyft",
+      "lift",
+      "låda",
+      "tungt"
+    ],
+    "subject": "child lifting a box with both hands, knees bent, box held at waist, no text"
+  },
+  {
+    "id": "bara_vaska",
+    "namn": "Bära",
+    "kategori": "instruktioner",
+    "sokord": [
+      "bära",
+      "bär",
+      "carry",
+      "väska",
+      "hålla"
+    ],
+    "subject": "child carrying a bag with both hands in front, leaning slightly back, no text"
+  },
+  {
+    "id": "dra_vagn",
+    "namn": "Dra",
+    "kategori": "instruktioner",
+    "sokord": [
+      "dra",
+      "dragen",
+      "pull",
+      "vagn",
+      "släpa"
+    ],
+    "subject": "child pulling a small cart by its handle, leaning forward, side view, no text"
+  },
+  {
+    "id": "skjuta_dorr",
+    "namn": "Skjuta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "skjuta",
+      "skjut",
+      "push",
+      "knuffa",
+      "framåt"
+    ],
+    "subject": "child pushing a box forward with both flat hands, straight arms, side view, no text"
+  },
+  {
+    "id": "oppna_dorr",
+    "namn": "Öppna",
+    "kategori": "instruktioner",
+    "sokord": [
+      "öppna",
+      "öppna dörren",
+      "open",
+      "dörr",
+      "handtag"
+    ],
+    "subject": "a hand turning a door handle with the door ajar, one curved arrow, no text"
+  },
+  {
+    "id": "stanga_dorr",
+    "namn": "Stänga",
+    "kategori": "instruktioner",
+    "sokord": [
+      "stänga",
+      "stäng",
+      "close",
+      "dörr",
+      "igen"
+    ],
+    "subject": "a flat palm pushing a door shut, straight arrow toward the frame, no text"
+  },
+  {
+    "id": "trycka_knapp",
+    "namn": "Trycka",
+    "kategori": "instruktioner",
+    "sokord": [
+      "trycka",
+      "tryck",
+      "press",
+      "knapp",
+      "knappa"
+    ],
+    "subject": "one finger pressing a round button on a small panel, two click arcs, no text"
+  },
+  {
+    "id": "peka_fram",
+    "namn": "Peka",
+    "kategori": "instruktioner",
+    "sokord": [
+      "peka",
+      "pek",
+      "point",
+      "finger",
+      "visa"
+    ],
+    "subject": "a hand with the index finger pointing forward, other fingers curled, no text"
+  },
+  {
+    "id": "vinka_hand",
+    "namn": "Vinka",
+    "kategori": "instruktioner",
+    "sokord": [
+      "vinka",
+      "vink",
+      "wave",
+      "hej",
+      "hejdå"
+    ],
+    "subject": "an open hand raised high and waving, three short motion arcs at the wrist, no text"
+  },
+  {
+    "id": "klappa_glatt",
+    "namn": "Klappa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "klappa",
+      "applåd",
+      "clap",
+      "händer",
+      "beröm"
+    ],
+    "subject": "two open palms meeting at an angle with three short clap lines, no text"
+  },
+  {
+    "id": "krama_om",
+    "namn": "Krama",
+    "kategori": "instruktioner",
+    "sokord": [
+      "krama",
+      "kram",
+      "hug",
+      "omfamning",
+      "nära"
+    ],
+    "subject": "two children with arms around each other, heads tilted together, no text"
+  },
+  {
+    "id": "tvatta_hander_tval",
+    "namn": "Tvätta händerna",
+    "kategori": "instruktioner",
+    "sokord": [
+      "tvätta händerna",
+      "handtvätt",
+      "tvål",
+      "hygien",
+      "händer"
+    ],
+    "subject": "two hands rubbing together under a tap with soap bubbles around them, no text"
+  },
+  {
+    "id": "torka_hand",
+    "namn": "Torka",
+    "kategori": "instruktioner",
+    "sokord": [
+      "torka",
+      "tork",
+      "dry",
+      "handduk",
+      "torr"
+    ],
+    "subject": "two hands drying on a hanging towel, three water drops falling below, no text"
+  },
+  {
+    "id": "borsta_av",
+    "namn": "Borsta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "borsta",
+      "borste",
+      "brush",
+      "kläder",
+      "damm"
+    ],
+    "subject": "a hand brushing a jacket sleeve with a small clothes brush, two dust specks, no text"
+  },
+  {
+    "id": "kamma_har",
+    "namn": "Kamma",
+    "kategori": "instruktioner",
+    "sokord": [
+      "kamma",
+      "kam",
+      "comb",
+      "hår",
+      "reda"
+    ],
+    "subject": "a comb moving through shoulder length hair, head seen in profile, no text"
+  },
+  {
+    "id": "knyta_skor",
+    "namn": "Knyta skor",
+    "kategori": "instruktioner",
+    "sokord": [
+      "knyta skor",
+      "skosnöre",
+      "knut",
+      "skor",
+      "knyta"
+    ],
+    "subject": "two hands tying a bow on a shoe, laces crossing above the bow, no text"
+  },
+  {
+    "id": "knappa_knapp",
+    "namn": "Knäppa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "knäppa",
+      "knapp",
+      "button",
+      "jacka",
+      "stänga"
+    ],
+    "subject": "two hands fastening a round button through a jacket buttonhole, no text"
+  },
+  {
+    "id": "dra_blixtlas",
+    "namn": "Dra blixtlås",
+    "kategori": "instruktioner",
+    "sokord": [
+      "dra blixtlås",
+      "blixtlås",
+      "dragkedja",
+      "zipper",
+      "jacka"
+    ],
+    "subject": "a hand pulling a zipper tab up a jacket front, closed teeth below, no text"
+  },
+  {
+    "id": "halla_vatten",
+    "namn": "Hälla",
+    "kategori": "instruktioner",
+    "sokord": [
+      "hälla",
+      "häll",
+      "pour",
+      "vatten",
+      "kanna"
+    ],
+    "subject": "a jug tilted pouring water into a cup, one curved water stream, no text"
+  },
+  {
+    "id": "rora_om",
+    "namn": "Röra",
+    "kategori": "instruktioner",
+    "sokord": [
+      "röra",
+      "röra om",
+      "stir",
+      "sked",
+      "blanda"
+    ],
+    "subject": "a spoon stirring a bowl, two circular motion arrows above the bowl, no text"
+  },
+  {
+    "id": "smaka_mat",
+    "namn": "Smaka",
+    "kategori": "instruktioner",
+    "sokord": [
+      "smaka",
+      "smak",
+      "taste",
+      "sked",
+      "mat"
+    ],
+    "subject": "child with a spoon at open lips, tongue slightly out and eyes closed, no text"
+  },
+  {
+    "id": "tugga_mat",
+    "namn": "Tugga",
+    "kategori": "instruktioner",
+    "sokord": [
+      "tugga",
+      "tugg",
+      "chew",
+      "äta",
+      "mat"
+    ],
+    "subject": "child face in profile chewing with one round cheek, small crumb at lips, no text"
+  },
+  {
+    "id": "svalja",
+    "namn": "Svälja",
+    "kategori": "instruktioner",
+    "sokord": [
+      "svälja",
+      "svälj",
+      "swallow",
+      "dricka",
+      "hals"
+    ],
+    "subject": "child head tilted back with a hand at the throat, one down arrow inside, no text"
+  },
+  {
+    "id": "andas",
+    "namn": "Andas",
+    "kategori": "instruktioner",
+    "sokord": [
+      "andas",
+      "andning",
+      "breathe",
+      "lugn",
+      "luft"
+    ],
+    "subject": "calm child face with one hand on the chest, two air arrows at the nose, no text"
+  },
+  {
+    "id": "blasa",
+    "namn": "Blåsa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "blåsa",
+      "blås",
+      "blow",
+      "luft",
+      "vind"
+    ],
+    "subject": "child with pursed lips blowing, three air lines toward a small pinwheel, no text"
+  },
+  {
+    "id": "viska",
+    "namn": "Viska",
+    "kategori": "instruktioner",
+    "sokord": [
+      "viska",
+      "viskning",
+      "whisper",
+      "tyst",
+      "hemlighet"
+    ],
+    "subject": "one child leaning to another child's ear with a hand cupped at the mouth, no text"
+  },
+  {
+    "id": "ropa",
+    "namn": "Ropa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "ropa",
+      "rop",
+      "shout",
+      "högt",
+      "kalla"
+    ],
+    "subject": "child with both hands cupped around an open mouth, three sound lines outward, no text"
+  },
+  {
+    "id": "sjunga_sang",
+    "namn": "Sjunga",
+    "kategori": "instruktioner",
+    "sokord": [
+      "sjunga",
+      "sång",
+      "sing",
+      "musik",
+      "röst"
+    ],
+    "subject": "child head with an open mouth and two music notes floating beside it, no text"
+  },
+  {
+    "id": "dansa",
+    "namn": "Dansa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "dansa",
+      "dans",
+      "dance",
+      "rörelse",
+      "musik"
+    ],
+    "subject": "child dancing with one arm up and one hip out, two curved motion lines, no text"
+  },
+  {
+    "id": "rita_papper",
+    "namn": "Rita",
+    "kategori": "instruktioner",
+    "sokord": [
+      "rita",
+      "teckna",
+      "draw",
+      "penna",
+      "papper"
+    ],
+    "subject": "a hand holding a pencil drawing a simple sun on a paper sheet, no text"
+  },
+  {
+    "id": "mala_farg",
+    "namn": "Måla",
+    "kategori": "instruktioner",
+    "sokord": [
+      "måla",
+      "paint",
+      "pensel",
+      "färg",
+      "papper"
+    ],
+    "subject": "a hand holding a brush painting a wide blue stroke on paper, no text"
+  },
+  {
+    "id": "klippa_papper",
+    "namn": "Klippa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "klippa",
+      "sax",
+      "cut",
+      "papper",
+      "klipp"
+    ],
+    "subject": "a hand with scissors cutting a straight line across a paper sheet, no text"
+  },
+  {
+    "id": "klistra_papper",
+    "namn": "Klistra",
+    "kategori": "instruktioner",
+    "sokord": [
+      "klistra",
+      "lim",
+      "glue",
+      "papper",
+      "fästa"
+    ],
+    "subject": "a hand pressing a paper square onto a sheet, a glue stick beside it, no text"
+  },
+  {
+    "id": "vika_papper",
+    "namn": "Vika",
+    "kategori": "instruktioner",
+    "sokord": [
+      "vika",
+      "vik",
+      "fold",
+      "papper",
+      "veck"
+    ],
+    "subject": "two hands folding a paper sheet along a dashed center line, no text"
+  },
+  {
+    "id": "bygga_klossar",
+    "namn": "Bygga",
+    "kategori": "instruktioner",
+    "sokord": [
+      "bygga",
+      "bygg",
+      "build",
+      "klossar",
+      "torn"
+    ],
+    "subject": "two hands stacking one block on a small tower of three blocks, no text"
+  },
+  {
+    "id": "riva_ner",
+    "namn": "Riva",
+    "kategori": "instruktioner",
+    "sokord": [
+      "riva",
+      "rasa",
+      "knock",
+      "torn",
+      "klossar"
+    ],
+    "subject": "a hand knocking over a block tower, blocks tumbling with motion lines, no text"
+  },
+  {
+    "id": "stada_golv",
+    "namn": "Städa",
+    "kategori": "instruktioner",
+    "sokord": [
+      "städa",
+      "sopa",
+      "clean",
+      "golv",
+      "städning"
+    ],
+    "subject": "a hand sweeping with a broom toward a small dust pile, two specks, no text"
+  },
+  {
+    "id": "sortera_lador",
+    "namn": "Sortera",
+    "kategori": "instruktioner",
+    "sokord": [
+      "sortera",
+      "sortering",
+      "sort",
+      "lådor",
+      "ordning"
+    ],
+    "subject": "three small boxes in a row, a hand placing a red block into the middle one, no text"
+  },
+  {
+    "id": "vanta_klocka",
+    "namn": "Vänta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "vänta",
+      "väntan",
+      "wait",
+      "tid",
+      "tålamod"
+    ],
+    "subject": "child sitting on a chair with hands in the lap, a small clock beside, no text"
+  },
+  {
+    "id": "lyssna_noga",
+    "namn": "Lyssna",
+    "kategori": "instruktioner",
+    "sokord": [
+      "lyssna",
+      "hör",
+      "listen",
+      "öra",
+      "uppmärksam"
+    ],
+    "subject": "child head in profile with one large ear and three sound arcs, no text"
+  },
+  {
+    "id": "titta_noga",
+    "namn": "Titta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "titta",
+      "se",
+      "look",
+      "ögon",
+      "kolla"
+    ],
+    "subject": "child face with one hand shading the eyes, looking at a small star, no text"
+  },
+  {
+    "id": "lukta_blomma",
+    "namn": "Lukta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "lukta",
+      "doft",
+      "smell",
+      "blomma",
+      "näsa"
+    ],
+    "subject": "child nose close to a flower, two scent curls rising from the petals, no text"
+  },
+  {
+    "id": "kanna_tyg",
+    "namn": "Känna",
+    "kategori": "instruktioner",
+    "sokord": [
+      "känna",
+      "känn",
+      "touch",
+      "tyg",
+      "händer"
+    ],
+    "subject": "one hand touching a soft folded cloth, fingertips resting on the fabric, no text"
+  },
+  {
+    "id": "gomma_sig",
+    "namn": "Gömma",
+    "kategori": "instruktioner",
+    "sokord": [
+      "gömma",
+      "gömma sig",
+      "hide",
+      "kurragömma",
+      "bakom"
+    ],
+    "subject": "child hiding behind a curtain, only head and hands peeking out, no text"
+  },
+  {
+    "id": "leta_sak",
+    "namn": "Leta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "leta",
+      "söka",
+      "search",
+      "letande",
+      "hitta"
+    ],
+    "subject": "child kneeling and looking under a table, one hand shading the eyes, no text"
+  },
+  {
+    "id": "hitta_sak",
+    "namn": "Hitta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "hitta",
+      "hittat",
+      "find",
+      "hitta fram",
+      "glad"
+    ],
+    "subject": "child holding up a small toy with both hands, a small star above, no text"
+  },
+  {
+    "id": "lamna_in",
+    "namn": "Lämna",
+    "kategori": "instruktioner",
+    "sokord": [
+      "lämna",
+      "lämna in",
+      "leave",
+      "låda",
+      "in"
+    ],
+    "subject": "a hand placing a paper sheet into a tray, one downward arrow, no text"
+  },
+  {
+    "id": "hamta_sak",
+    "namn": "Hämta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "hämta",
+      "hämta hem",
+      "fetch",
+      "bok",
+      "ta"
+    ],
+    "subject": "a hand taking a book from a shelf, the book tilted outward, no text"
+  },
+  {
+    "id": "dela_ut",
+    "namn": "Dela ut",
+    "kategori": "instruktioner",
+    "sokord": [
+      "dela ut",
+      "dela",
+      "hand out",
+      "papper",
+      "ge"
+    ],
+    "subject": "a hand giving a paper sheet to another open hand at chest height, no text"
+  },
+  {
+    "id": "samla_ihop",
+    "namn": "Samla",
+    "kategori": "instruktioner",
+    "sokord": [
+      "samla",
+      "samla ihop",
+      "collect",
+      "hög",
+      "plocka"
+    ],
+    "subject": "two hands gathering small blocks into a pile, two curved arrows inward, no text"
+  },
+  {
+    "id": "racka_fram",
+    "namn": "Räcka",
+    "kategori": "instruktioner",
+    "sokord": [
+      "räcka",
+      "räck",
+      "hand",
+      "ge",
+      "överlämna"
+    ],
+    "subject": "a hand holding out a pencil toward another open hand, no text"
+  },
+  {
+    "id": "putta",
+    "namn": "Putta",
+    "kategori": "instruktioner",
+    "sokord": [
+      "putta",
+      "knuffa",
+      "push",
+      "händer",
+      "rygg"
+    ],
+    "subject": "two children, one with both palms on the other's back, other leaning forward, no text"
+  },
+  {
+    "id": "saga_hej",
+    "namn": "Säga hej",
+    "kategori": "socialt",
+    "sokord": [
+      "säga hej",
+      "hej",
+      "hälsa",
+      "välkomna",
+      "hello"
+    ],
+    "subject": "child waving with a speech bubble holding a small waving hand, no text"
+  },
+  {
+    "id": "saga_tack",
+    "namn": "Säga tack",
+    "kategori": "socialt",
+    "sokord": [
+      "säga tack",
+      "tack",
+      "thanks",
+      "tacksam",
+      "snäll"
+    ],
+    "subject": "child with a small bow and hands together, speech bubble with a heart, no text"
+  },
+  {
+    "id": "saga_forlat",
+    "namn": "Säga förlåt",
+    "kategori": "socialt",
+    "sokord": [
+      "säga förlåt",
+      "förlåt",
+      "sorry",
+      "förlåtelse",
+      "ledsen"
+    ],
+    "subject": "child with head down and hands clasped, speech bubble with a small flower, no text"
+  },
+  {
+    "id": "saga_snalla",
+    "namn": "Säga snälla",
+    "kategori": "socialt",
+    "sokord": [
+      "säga snälla",
+      "snälla",
+      "please",
+      "be",
+      "fråga snällt"
+    ],
+    "subject": "child with hands clasped in front of the chest, speech bubble with a star, no text"
+  },
+  {
+    "id": "turas_om",
+    "namn": "Turas om",
+    "kategori": "socialt",
+    "sokord": [
+      "turas om",
+      "tur",
+      "byta",
+      "take turns",
+      "dela"
+    ],
+    "subject": "two children passing a toy car between them, one circular arrow above, no text"
+  },
+  {
+    "id": "trosta",
+    "namn": "Trösta",
+    "kategori": "socialt",
+    "sokord": [
+      "trösta",
+      "tröst",
+      "comfort",
+      "kram",
+      "ledsen"
+    ],
+    "subject": "one child with an arm around a crying child, hand patting the shoulder, no text"
+  },
+  {
+    "id": "lyssna_pa_andra",
+    "namn": "Lyssna på andra",
+    "kategori": "socialt",
+    "sokord": [
+      "lyssna på andra",
+      "lyssna",
+      "kompis",
+      "prata",
+      "öra"
+    ],
+    "subject": "one child speaking while another leans in with a large ear forward, no text"
+  },
+  {
+    "id": "ta_i_hand",
+    "namn": "Ta i hand",
+    "kategori": "socialt",
+    "sokord": [
+      "ta i hand",
+      "handskakning",
+      "handshake",
+      "hälsa",
+      "möta"
+    ],
+    "subject": "two hands clasped in a handshake, front view, sleeves in different colors, no text"
+  },
+  {
+    "id": "ge_present",
+    "namn": "Ge present",
+    "kategori": "socialt",
+    "sokord": [
+      "ge present",
+      "present",
+      "gåva",
+      "paket",
+      "gift"
+    ],
+    "subject": "two hands passing a wrapped gift box with a ribbon bow, no text"
+  },
+  {
+    "id": "bjuda_in",
+    "namn": "Bjuda in",
+    "kategori": "socialt",
+    "sokord": [
+      "bjuda in",
+      "bjuda",
+      "invite",
+      "välkommen",
+      "dörr"
+    ],
+    "subject": "child holding a door open with one arm, other hand beckoning inward, no text"
+  },
+  {
+    "id": "leka_tillsammans",
+    "namn": "Leka tillsammans",
+    "kategori": "socialt",
+    "sokord": [
+      "leka tillsammans",
+      "leka",
+      "tillsammans",
+      "play",
+      "kompisar"
+    ],
+    "subject": "two children building one block tower together, four hands on the blocks, no text"
+  },
+  {
+    "id": "vanta_pa_sin_tur",
+    "namn": "Vänta på sin tur",
+    "kategori": "socialt",
+    "sokord": [
+      "vänta på sin tur",
+      "tur",
+      "kö",
+      "vänta",
+      "tålamod"
+    ],
+    "subject": "three children in a short line, the first holding a ball, others waiting, no text"
+  },
+  {
+    "id": "svara",
+    "namn": "Svara",
+    "kategori": "socialt",
+    "sokord": [
+      "svara",
+      "svar",
+      "answer",
+      "prata",
+      "fråga"
+    ],
+    "subject": "child with one hand raised and mouth open, speech bubble with three dots, no text"
+  },
+  {
+    "id": "beratta",
+    "namn": "Berätta",
+    "kategori": "socialt",
+    "sokord": [
+      "berätta",
+      "berättelse",
+      "tell",
+      "prata",
+      "story"
+    ],
+    "subject": "child gesturing with both open hands, a large speech bubble with a star, no text"
+  },
+  {
+    "id": "halla_hand",
+    "namn": "Hålla hand",
+    "kategori": "socialt",
+    "sokord": [
+      "hålla hand",
+      "hand i hand",
+      "hold hands",
+      "kompis",
+      "gå"
+    ],
+    "subject": "two children walking side by side holding hands, side view, no text"
+  },
+  {
+    "id": "sitta_bredvid",
+    "namn": "Sitta bredvid",
+    "kategori": "socialt",
+    "sokord": [
+      "sitta bredvid",
+      "bredvid",
+      "sitta",
+      "bänk",
+      "nära"
+    ],
+    "subject": "two children sitting side by side on a bench, front view, no text"
+  },
+  {
+    "id": "saga_stopp",
+    "namn": "Säga stopp",
+    "kategori": "socialt",
+    "sokord": [
+      "säga stopp",
+      "stopp",
+      "nej",
+      "gräns",
+      "stop"
+    ],
+    "subject": "child with a palm forward and a serious face, speech bubble with a stop hand, no text"
+  },
+  {
+    "id": "saga_nej",
+    "namn": "Säga nej",
+    "kategori": "socialt",
+    "sokord": [
+      "säga nej",
+      "nej",
+      "no",
+      "vägra",
+      "gräns"
+    ],
+    "subject": "child shaking the head with one palm out, speech bubble with a small cross, no text"
+  },
+  {
+    "id": "be_om_hjalp",
+    "namn": "Be om hjälp",
+    "kategori": "socialt",
+    "sokord": [
+      "be om hjälp",
+      "hjälp",
+      "help",
+      "fråga",
+      "stöd"
+    ],
+    "subject": "child with both hands raised toward a taller figure, speech bubble with a hand, no text"
+  },
+  {
+    "id": "kramas",
+    "namn": "Kramas",
+    "kategori": "socialt",
+    "sokord": [
+      "kramas",
+      "kram",
+      "hug",
+      "omfamning",
+      "vänner"
+    ],
+    "subject": "two children hugging tightly with arms around backs, eyes closed, no text"
+  },
+  {
+    "id": "high_five",
+    "namn": "High five",
+    "kategori": "socialt",
+    "sokord": [
+      "high five",
+      "highfive",
+      "handflata",
+      "beröm",
+      "kompis"
+    ],
+    "subject": "two open palms meeting high above with fingers spread, three spark lines, no text"
+  },
+  {
+    "id": "nicka",
+    "namn": "Nicka",
+    "kategori": "socialt",
+    "sokord": [
+      "nicka",
+      "nick",
+      "nod",
+      "ja",
+      "huvud"
+    ],
+    "subject": "head in profile nodding down, two curved arrows under the chin, no text"
+  },
+  {
+    "id": "skaka_pa_huvudet",
+    "namn": "Skaka på huvudet",
+    "kategori": "socialt",
+    "sokord": [
+      "skaka på huvudet",
+      "skaka",
+      "nej",
+      "huvud",
+      "shake"
+    ],
+    "subject": "head front view tilted to one side, two curved arrows on both sides, no text"
+  },
+  {
+    "id": "saga_hejda",
+    "namn": "Säga hejdå",
+    "kategori": "socialt",
+    "sokord": [
+      "säga hejdå",
+      "hejdå",
+      "bye",
+      "vinka",
+      "gå hem"
+    ],
+    "subject": "child walking away while looking back and waving, small bag on the back, no text"
+  },
+  {
+    "id": "saga_varsagod",
+    "namn": "Säga varsågod",
+    "kategori": "socialt",
+    "sokord": [
+      "säga varsågod",
+      "varsågod",
+      "bjuda",
+      "ge",
+      "artig"
+    ],
+    "subject": "child offering a plate with both hands to another child, small heart above, no text"
+  },
+  {
+    "id": "pigg",
+    "namn": "Pigg",
+    "kategori": "kanslor",
+    "sokord": [
+      "pigg",
+      "alert",
+      "vaken",
+      "energi",
+      "fräsch"
+    ],
+    "subject": "round face with bright open eyes and a wide smile, a small sun above, no text"
+  },
+  {
+    "id": "generad",
+    "namn": "Generad",
+    "kategori": "kanslor",
+    "sokord": [
+      "generad",
+      "blyg",
+      "shy",
+      "rodna",
+      "förlägen"
+    ],
+    "subject": "round face with blush circles on the cheeks, eyes looking down, no text"
+  },
+  {
+    "id": "orolig",
+    "namn": "Orolig",
+    "kategori": "kanslor",
+    "sokord": [
+      "orolig",
+      "oro",
+      "worry",
+      "nervös",
+      "ängslig"
+    ],
+    "subject": "round face with raised brows, wide eyes glancing sideways and two sweat drops, no text"
+  },
+  {
+    "id": "nyfiken",
+    "namn": "Nyfiken",
+    "kategori": "kanslor",
+    "sokord": [
+      "nyfiken",
+      "curious",
+      "vilja veta",
+      "undra",
+      "fråga"
+    ],
+    "subject": "round face leaning forward with big eyes and a small magnifying glass beside, no text"
+  },
+  {
+    "id": "besviken",
+    "namn": "Besviken",
+    "kategori": "kanslor",
+    "sokord": [
+      "besviken",
+      "disappointed",
+      "ledsen",
+      "missnöjd",
+      "tråkigt"
+    ],
+    "subject": "round face with a flat mouth and drooping eyes, a small deflated balloon beside, no text"
+  },
+  {
+    "id": "avundsjuk",
+    "namn": "Avundsjuk",
+    "kategori": "kanslor",
+    "sokord": [
+      "avundsjuk",
+      "avund",
+      "jealous",
+      "vilja ha",
+      "snegla"
+    ],
+    "subject": "one round face looking sideways at a small figure holding a toy, no text"
+  },
+  {
+    "id": "ensam",
+    "namn": "Ensam",
+    "kategori": "kanslor",
+    "sokord": [
+      "ensam",
+      "alone",
+      "själv",
+      "utan kompis",
+      "övergiven"
+    ],
+    "subject": "one child sitting alone on a bench, an empty space beside them, no text"
+  },
+  {
+    "id": "trygg",
+    "namn": "Trygg",
+    "kategori": "kanslor",
+    "sokord": [
+      "trygg",
+      "safe",
+      "skyddad",
+      "lugn",
+      "säker"
+    ],
+    "subject": "child standing calm under a large umbrella, rain lines falling outside, no text"
+  },
+  {
+    "id": "forvirrad",
+    "namn": "Förvirrad",
+    "kategori": "kanslor",
+    "sokord": [
+      "förvirrad",
+      "confused",
+      "förstår inte",
+      "virrig",
+      "osäker"
+    ],
+    "subject": "round face with one eye squinting and a spiral line above the head, no text"
+  },
+  {
+    "id": "uttrakad",
+    "namn": "Uttråkad",
+    "kategori": "kanslor",
+    "sokord": [
+      "uttråkad",
+      "tråkigt",
+      "bored",
+      "less",
+      "inget att göra"
+    ],
+    "subject": "round face resting on one hand with half closed eyes and three dots above, no text"
+  },
+  {
+    "id": "peppad",
+    "namn": "Peppad",
+    "kategori": "kanslor",
+    "sokord": [
+      "peppad",
+      "pepp",
+      "redo",
+      "motiverad",
+      "heja"
+    ],
+    "subject": "round face with a big grin and both fists raised, two spark lines, no text"
+  },
+  {
+    "id": "irriterad",
+    "namn": "Irriterad",
+    "kategori": "kanslor",
+    "sokord": [
+      "irriterad",
+      "störd",
+      "irritated",
+      "sur",
+      "gnällig"
+    ],
+    "subject": "round face with tight flat mouth, one raised brow and a small storm cloud, no text"
+  },
+  {
+    "id": "tacksam",
+    "namn": "Tacksam",
+    "kategori": "kanslor",
+    "sokord": [
+      "tacksam",
+      "tack",
+      "grateful",
+      "glad",
+      "nöjd"
+    ],
+    "subject": "round face with a soft smile and both hands held over the heart, no text"
+  },
+  {
+    "id": "hoppfull",
+    "namn": "Hoppfull",
+    "kategori": "kanslor",
+    "sokord": [
+      "hoppfull",
+      "hopp",
+      "hopeful",
+      "förväntan",
+      "framtid"
+    ],
+    "subject": "round face looking upward with a small smile, a tiny star above, no text"
+  },
+  {
+    "id": "rastlos",
+    "namn": "Rastlös",
+    "kategori": "kanslor",
+    "sokord": [
+      "rastlös",
+      "kan inte sitta still",
+      "restless",
+      "orolig",
+      "spring i benen"
+    ],
+    "subject": "child standing with bouncing legs and swinging arms, two motion arcs, no text"
+  }
+]
