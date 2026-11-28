@@ -24,7 +24,7 @@ export const DESIGN = {
 };
 
 // The exact prompt style our own generator uses. Agents should reuse it verbatim
-// and only replace the subject, so new pictures match the existing 160.
+// and only replace the subject, so new pictures match the existing set.
 export const STYLE_PROMPT =
   'A simple flat pictogram symbol, like a clear road-sign icon for children: thick dark navy outlines, ' +
   'rounded friendly shapes, at most three flat colors (blue, green, yellow, red, warm brown, soft grey), ' +

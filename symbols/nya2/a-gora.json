@@ -1,0 +1,1562 @@
+[
+ {
+  "id": "skolja",
+  "namn": "Skölj",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skölja",
+   "skölja ur",
+   "spola",
+   "vatten",
+   "diska"
+  ],
+  "subject": "a glass jar held under a running tap with water splashing inside, blue water, no text"
+ },
+ {
+  "id": "skrubba",
+  "namn": "Skrubba",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skrubba",
+   "skura",
+   "gnugga",
+   "rengöra",
+   "gryta"
+  ],
+  "subject": "a hand scrubbing a dirty pot with a stiff brush and soap bubbles, no text"
+ },
+ {
+  "id": "duka_av",
+  "namn": "Duka av",
+  "kategori": "instruktioner",
+  "sokord": [
+   "duka av",
+   "ta bort",
+   "disken",
+   "efter maten",
+   "bordet"
+  ],
+  "subject": "two hands carrying a stack of plates and a cup away from a table, no text"
+ },
+ {
+  "id": "packa_upp",
+  "namn": "Packa upp",
+  "kategori": "instruktioner",
+  "sokord": [
+   "packa upp",
+   "öppna väska",
+   "ta ur",
+   "plocka ur",
+   "väska"
+  ],
+  "subject": "two hands lifting a folded shirt out of an open cardboard box, no text"
+ },
+ {
+  "id": "lasa_dorr",
+  "namn": "Lås dörren",
+  "kategori": "instruktioner",
+  "sokord": [
+   "låsa",
+   "lås",
+   "nyckel",
+   "dörr",
+   "stänga"
+  ],
+  "subject": "a hand turning a key in a door lock, thick outline, no text"
+ },
+ {
+  "id": "lasa_upp",
+  "namn": "Lås upp",
+  "kategori": "instruktioner",
+  "sokord": [
+   "låsa upp",
+   "öppna lås",
+   "nyckel",
+   "hänglås",
+   "lås"
+  ],
+  "subject": "a key turning in an open padlock with the shackle lifted, no text"
+ },
+ {
+  "id": "ringa",
+  "namn": "Ring",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ringa",
+   "telefon",
+   "samtal",
+   "prata i telefon",
+   "mobil"
+  ],
+  "subject": "a hand holding a smartphone to an ear with two small sound arcs, no text"
+ },
+ {
+  "id": "svara_telefon",
+  "namn": "Svara i telefon",
+  "kategori": "instruktioner",
+  "sokord": [
+   "svara",
+   "telefon",
+   "svara i telefon",
+   "ringa",
+   "lur"
+  ],
+  "subject": "a hand lifting a ringing phone handset with two motion arcs, no text"
+ },
+ {
+  "id": "skicka",
+  "namn": "Skicka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skicka",
+   "sända",
+   "brev",
+   "iväg",
+   "posta"
+  ],
+  "subject": "a hand pushing a paper envelope into a blue mail slot, no text"
+ },
+ {
+  "id": "ta_emot",
+  "namn": "Ta emot",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ta emot",
+   "få",
+   "händer",
+   "ge",
+   "emot"
+  ],
+  "subject": "two open hands receiving a small red apple from above, no text"
+ },
+ {
+  "id": "byta",
+  "namn": "Byt",
+  "kategori": "instruktioner",
+  "sokord": [
+   "byta",
+   "byta plats",
+   "skifta",
+   "olika",
+   "turas om"
+  ],
+  "subject": "two hands exchanging a blue block for a red block, curved arrows, no text"
+ },
+ {
+  "id": "lagga_i",
+  "namn": "Lägg i",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lägga i",
+   "stoppa i",
+   "låda",
+   "ner",
+   "i"
+  ],
+  "subject": "a hand dropping a toy block into an open box, down arrow, no text"
+ },
+ {
+  "id": "lagga_pa",
+  "namn": "Lägg på",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lägga på",
+   "lägga",
+   "hylla",
+   "upp",
+   "placera"
+  ],
+  "subject": "a hand placing a folded towel onto a shelf, down arrow, no text"
+ },
+ {
+  "id": "tanda_ljus",
+  "namn": "Tänd ljus",
+  "kategori": "instruktioner",
+  "sokord": [
+   "tända",
+   "tända ljus",
+   "sticka",
+   "flamma",
+   "ljus"
+  ],
+  "subject": "a hand holding a lit match to a candle wick, small flame, no text"
+ },
+ {
+  "id": "plantera",
+  "namn": "Plantera",
+  "kategori": "instruktioner",
+  "sokord": [
+   "plantera",
+   "planta",
+   "jord",
+   "pot",
+   "odla"
+  ],
+  "subject": "two hands pressing a small green seedling into soil in a pot, no text"
+ },
+ {
+  "id": "grava",
+  "namn": "Gräv",
+  "kategori": "instruktioner",
+  "sokord": [
+   "gräva",
+   "spade",
+   "hål",
+   "jord",
+   "gräv"
+  ],
+  "subject": "a spade digging into brown soil with a small pile beside it, no text"
+ },
+ {
+  "id": "saga_tra",
+  "namn": "Såga",
+  "kategori": "instruktioner",
+  "sokord": [
+   "såga",
+   "såg",
+   "trä",
+   "planka",
+   "såga av"
+  ],
+  "subject": "a hand saw cutting a wooden plank with sawdust falling, no text"
+ },
+ {
+  "id": "spika",
+  "namn": "Spika",
+  "kategori": "instruktioner",
+  "sokord": [
+   "spika",
+   "hammare",
+   "spik",
+   "trä",
+   "slå i"
+  ],
+  "subject": "a hammer driving a nail into a wooden board, two motion arcs, no text"
+ },
+ {
+  "id": "skruva",
+  "namn": "Skruva",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skruva",
+   "skruvmejsel",
+   "skruv",
+   "fästa",
+   "dra åt"
+  ],
+  "subject": "a hand turning a screwdriver on a screw in a wooden board, no text"
+ },
+ {
+  "id": "mata_langd",
+  "namn": "Mäta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "mäta",
+   "linjal",
+   "mått",
+   "längd",
+   "mät"
+  ],
+  "subject": "a ruler laid along a pencil with a hand marking the end, no text"
+ },
+ {
+  "id": "vaga",
+  "namn": "Väg",
+  "kategori": "instruktioner",
+  "sokord": [
+   "väga",
+   "våg",
+   "köksvåg",
+   "gram",
+   "väg"
+  ],
+  "subject": "a kitchen scale with a bowl of apples on top, needle pointing, no text"
+ },
+ {
+  "id": "sudda",
+  "namn": "Sudda",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sudda",
+   "suddgummi",
+   "radera",
+   "sudd",
+   "ta bort"
+  ],
+  "subject": "a hand rubbing a rubber eraser over pencil lines on paper, no text"
+ },
+ {
+  "id": "vassa_pennan",
+  "namn": "Vässa pennan",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vässa",
+   "pennvassare",
+   "penna",
+   "spetsa",
+   "vässa pennan"
+  ],
+  "subject": "a pencil being sharpened in a small sharpener with shavings, no text"
+ },
+ {
+  "id": "skriva_under",
+  "namn": "Skriv under",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skriva under",
+   "namnteckning",
+   "signera",
+   "penna",
+   "underskrift"
+  ],
+  "subject": "a hand signing a paper sheet with a pen at the bottom line, no text"
+ },
+ {
+  "id": "valja",
+  "namn": "Välj",
+  "kategori": "instruktioner",
+  "sokord": [
+   "välja",
+   "välja en",
+   "peka",
+   "alternativ",
+   "bestämma"
+  ],
+  "subject": "a hand pointing at one of three coloured blocks on a table, no text"
+ },
+ {
+  "id": "farglagga",
+  "namn": "Färglägg",
+  "kategori": "instruktioner",
+  "sokord": [
+   "färglägga",
+   "måla",
+   "färgkrita",
+   "rita",
+   "färg"
+  ],
+  "subject": "a hand colouring inside a flower outline with a crayon, no text"
+ },
+ {
+  "id": "klippa_ut",
+  "namn": "Klipp ut",
+  "kategori": "instruktioner",
+  "sokord": [
+   "klippa ut",
+   "klippa",
+   "sax",
+   "papper",
+   "urklipp"
+  ],
+  "subject": "scissors cutting along the outline of a paper star, no text"
+ },
+ {
+  "id": "sticka",
+  "namn": "Sticka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sticka",
+   "garn",
+   "stickor",
+   "ull",
+   "handarbete"
+  ],
+  "subject": "two knitting needles with red yarn forming a small knitted square, no text"
+ },
+ {
+  "id": "virka",
+  "namn": "Virka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "virka",
+   "virknål",
+   "garn",
+   "tråd",
+   "handarbete"
+  ],
+  "subject": "a crochet hook pulling a loop of blue yarn, small ball beside, no text"
+ },
+ {
+  "id": "gradda",
+  "namn": "Grädda",
+  "kategori": "instruktioner",
+  "sokord": [
+   "grädda",
+   "ugn",
+   "baka",
+   "sätta in",
+   "värme"
+  ],
+  "subject": "a hand sliding a tray of buns into a warm oven, orange glow, no text"
+ },
+ {
+  "id": "vispa_gradde",
+  "namn": "Vispa grädde",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vispa",
+   "grädde",
+   "visp",
+   "röra",
+   "fluffig"
+  ],
+  "subject": "a whisk whipping white cream in a bowl with small peaks, no text"
+ },
+ {
+  "id": "hacka",
+  "namn": "Hacka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "hacka",
+   "skära",
+   "kniv",
+   "grönsak",
+   "bitar"
+  ],
+  "subject": "a knife chopping a carrot into round slices on a board, no text"
+ },
+ {
+  "id": "skala",
+  "namn": "Skala",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skala",
+   "potatis",
+   "skalare",
+   "skal",
+   "grönsak"
+  ],
+  "subject": "a hand peeling a potato with a peeler, curl of skin falling, no text"
+ },
+ {
+  "id": "bre",
+  "namn": "Bred",
+  "kategori": "instruktioner",
+  "sokord": [
+   "breda",
+   "smör",
+   "macka",
+   "kniv",
+   "pålägg"
+  ],
+  "subject": "a knife spreading yellow butter on a slice of bread, no text"
+ },
+ {
+  "id": "stalla_in",
+  "namn": "Ställ in",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ställa in",
+   "kylskåp",
+   "sätta in",
+   "mat",
+   "förvara"
+  ],
+  "subject": "a hand placing a milk carton onto a fridge shelf, no text"
+ },
+ {
+  "id": "ta_ut",
+  "namn": "Ta ut",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ta ut",
+   "ugn",
+   "plocka ut",
+   "ut",
+   "ta"
+  ],
+  "subject": "a hand pulling a plate out of an open oven, no text"
+ },
+ {
+  "id": "stanga_av",
+  "namn": "Stäng av",
+  "kategori": "instruktioner",
+  "sokord": [
+   "stänga av",
+   "släcka",
+   "knapp",
+   "stoppa",
+   "av"
+  ],
+  "subject": "a hand pressing the off side of a wall light switch, no text"
+ },
+ {
+  "id": "satta_pa",
+  "namn": "Sätt på",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sätta på",
+   "tända",
+   "knapp",
+   "starta",
+   "på"
+  ],
+  "subject": "a hand pressing the on side of a wall light switch, bulb glowing, no text"
+ },
+ {
+  "id": "ladda",
+  "namn": "Ladda",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ladda",
+   "laddare",
+   "batteri",
+   "ström",
+   "el"
+  ],
+  "subject": "a phone plugged into a charger with a lightning bolt on the screen, no text"
+ },
+ {
+  "id": "koppla",
+  "namn": "Koppla",
+  "kategori": "instruktioner",
+  "sokord": [
+   "koppla",
+   "sladd",
+   "plugg",
+   "uttag",
+   "sätta i"
+  ],
+  "subject": "two hands pushing a plug into a wall socket, no text"
+ },
+ {
+  "id": "lossa",
+  "namn": "Lös",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lösa upp",
+   "knut",
+   "rep",
+   "öppna",
+   "knyta upp"
+  ],
+  "subject": "a hand untying a knot in a thick rope, no text"
+ },
+ {
+  "id": "binda",
+  "namn": "Bind",
+  "kategori": "instruktioner",
+  "sokord": [
+   "binda",
+   "knut",
+   "rep",
+   "knyta",
+   "rosett"
+  ],
+  "subject": "two hands tying a bow with blue rope, no text"
+ },
+ {
+  "id": "skara_brod",
+  "namn": "Skär bröd",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skära",
+   "bröd",
+   "kniv",
+   "skiva",
+   "limpa"
+  ],
+  "subject": "a bread knife slicing a loaf on a wooden board, no text"
+ },
+ {
+  "id": "servera",
+  "namn": "Servera",
+  "kategori": "instruktioner",
+  "sokord": [
+   "servera",
+   "duka fram",
+   "mat",
+   "tallrik",
+   "bära"
+  ],
+  "subject": "a hand carrying a plate of food to a table, no text"
+ },
+ {
+  "id": "betala",
+  "namn": "Betala",
+  "kategori": "instruktioner",
+  "sokord": [
+   "betala",
+   "mynt",
+   "kassa",
+   "pengar",
+   "köpa"
+  ],
+  "subject": "a hand handing a coin to another hand over a counter, no text"
+ },
+ {
+  "id": "skicka_brev",
+  "namn": "Skicka brev",
+  "kategori": "instruktioner",
+  "sokord": [
+   "brev",
+   "post",
+   "lådan",
+   "kuvert",
+   "frimärke"
+  ],
+  "subject": "a hand posting a sealed envelope into a red mailbox, no text"
+ },
+ {
+  "id": "fota",
+  "namn": "Fotografera",
+  "kategori": "instruktioner",
+  "sokord": [
+   "fota",
+   "fotografera",
+   "kamera",
+   "bild",
+   "ta kort"
+  ],
+  "subject": "a hand holding a camera up with one eye behind it, no text"
+ },
+ {
+  "id": "skotta_sno",
+  "namn": "Skotta snö",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skotta",
+   "snö",
+   "spade",
+   "vinter",
+   "snöskottning"
+  ],
+  "subject": "a snow shovel pushing a heap of white snow, no text"
+ },
+ {
+  "id": "krafsa_lov",
+  "namn": "Kratta löv",
+  "kategori": "instruktioner",
+  "sokord": [
+   "kratta",
+   "löv",
+   "höst",
+   "trädgård",
+   "räfsa"
+  ],
+  "subject": "a rake pulling a pile of orange autumn leaves, no text"
+ },
+ {
+  "id": "stracka_pa_sig",
+  "namn": "Sträck på dig",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sträcka",
+   "stretcha",
+   "armar",
+   "röra sig",
+   "töja"
+  ],
+  "subject": "a figure standing tall with both arms stretched above the head, no text"
+ },
+ {
+  "id": "nysa",
+  "namn": "Nys",
+  "kategori": "instruktioner",
+  "sokord": [
+   "nysa",
+   "snuva",
+   "hosta",
+   "nys",
+   "förkylning"
+  ],
+  "subject": "a face sneezing into a bent elbow with two small spray lines, no text"
+ },
+ {
+  "id": "skratta",
+  "namn": "Skratta",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skratta",
+   "glad",
+   "skoj",
+   "fnissa",
+   "le"
+  ],
+  "subject": "a round face laughing with open mouth and closed happy eyes, no text"
+ },
+ {
+  "id": "vissla",
+  "namn": "Vissla",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vissla",
+   "ljud",
+   "mun",
+   "ton",
+   "pip"
+  ],
+  "subject": "a face with rounded lips whistling, one small music note, no text"
+ },
+ {
+  "id": "snurra",
+  "namn": "Snurra",
+  "kategori": "instruktioner",
+  "sokord": [
+   "snurra",
+   "snurra runt",
+   "rotera",
+   "vrida",
+   "varv"
+  ],
+  "subject": "a child figure spinning with curved motion lines around the body, no text"
+ },
+ {
+  "id": "hoppa_rep",
+  "namn": "Hoppa rep",
+  "kategori": "instruktioner",
+  "sokord": [
+   "hoppa rep",
+   "hopprep",
+   "hoppa",
+   "rep",
+   "studsa"
+  ],
+  "subject": "a child jumping over a swinging rope held in both hands, no text"
+ },
+ {
+  "id": "stalla_klockan",
+  "namn": "Ställ klockan",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ställa klockan",
+   "alarm",
+   "klocka",
+   "väckarklocka",
+   "tid"
+  ],
+  "subject": "a hand turning the dial of a small alarm clock, no text"
+ },
+ {
+  "id": "koka",
+  "namn": "Koka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "koka",
+   "kastrull",
+   "spis",
+   "vatten",
+   "bubbla"
+  ],
+  "subject": "a pot on a stove with bubbling water and steam curls, no text"
+ },
+ {
+  "id": "mosa",
+  "namn": "Mosa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "mosa",
+   "potatismos",
+   "gaffel",
+   "pressa",
+   "mos"
+  ],
+  "subject": "a fork mashing boiled potatoes in a bowl, no text"
+ },
+ {
+  "id": "sila",
+  "namn": "Sila",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sila",
+   "durkslag",
+   "pasta",
+   "vatten",
+   "hälla av"
+  ],
+  "subject": "a hand pouring pasta into a colander over a sink, no text"
+ },
+ {
+  "id": "skopa",
+  "namn": "Skopa",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skopa",
+   "mjöl",
+   "mått",
+   "hälla",
+   "slev"
+  ],
+  "subject": "a scoop lifting flour from a bag into a bowl, no text"
+ },
+ {
+  "id": "pensla",
+  "namn": "Pensla",
+  "kategori": "instruktioner",
+  "sokord": [
+   "pensla",
+   "pensel",
+   "smör",
+   "form",
+   "stryka"
+  ],
+  "subject": "a pastry brush spreading butter inside a baking tin, no text"
+ },
+ {
+  "id": "krydda",
+  "namn": "Krydda",
+  "kategori": "instruktioner",
+  "sokord": [
+   "krydda",
+   "salt",
+   "peppar",
+   "strö",
+   "smaksätta"
+  ],
+  "subject": "a hand shaking salt from a small shaker over a pot, no text"
+ },
+ {
+  "id": "knada",
+  "namn": "Knåda",
+  "kategori": "instruktioner",
+  "sokord": [
+   "knåda",
+   "deg",
+   "baka",
+   "händer",
+   "knådning"
+  ],
+  "subject": "two hands kneading a lump of dough on a floured board, no text"
+ },
+ {
+  "id": "sla_in_present",
+  "namn": "Slå in present",
+  "kategori": "instruktioner",
+  "sokord": [
+   "slå in",
+   "present",
+   "paket",
+   "papper",
+   "tejp"
+  ],
+  "subject": "two hands wrapping a gift box with red paper and tape, no text"
+ },
+ {
+  "id": "oppna_burk",
+  "namn": "Öppna burk",
+  "kategori": "instruktioner",
+  "sokord": [
+   "öppna burk",
+   "konserv",
+   "burk",
+   "ring",
+   "konservöppnare"
+  ],
+  "subject": "a hand pulling the ring of a tin can lid upward, no text"
+ },
+ {
+  "id": "vrida",
+  "namn": "Vrid",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vrida",
+   "kran",
+   "handtag",
+   "öppna",
+   "vrida om"
+  ],
+  "subject": "a hand turning a round tap handle with a curved arrow, no text"
+ },
+ {
+  "id": "riva_ost",
+  "namn": "Riv ost",
+  "kategori": "instruktioner",
+  "sokord": [
+   "riva",
+   "ost",
+   "rivjärn",
+   "riven ost",
+   "matlagning"
+  ],
+  "subject": "a hand grating a block of cheese over a plate, no text"
+ },
+ {
+  "id": "vanda_pannkaka",
+  "namn": "Vänd pannkaka",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vända",
+   "pannkaka",
+   "stekpanna",
+   "spatel",
+   "steka"
+  ],
+  "subject": "a hand flipping a pancake in a pan with a spatula, no text"
+ },
+ {
+  "id": "satta_plaster",
+  "namn": "Sätt plåster",
+  "kategori": "instruktioner",
+  "sokord": [
+   "plåster",
+   "sår",
+   "knä",
+   "bandage",
+   "sätta på"
+  ],
+  "subject": "a hand pressing a plaster onto a child's knee, no text"
+ },
+ {
+  "id": "ta_pa_vantar",
+  "namn": "Ta på vantar",
+  "kategori": "instruktioner",
+  "sokord": [
+   "vantar",
+   "ta på",
+   "händer",
+   "mössa",
+   "vinter"
+  ],
+  "subject": "two hands pulling a pair of red mittens onto fingers, no text"
+ },
+ {
+  "id": "spola_toaletten",
+  "namn": "Spola toaletten",
+  "kategori": "instruktioner",
+  "sokord": [
+   "spola",
+   "toalett",
+   "knapp",
+   "toa",
+   "spolning"
+  ],
+  "subject": "a hand pressing the flush button on a toilet tank, no text"
+ },
+ {
+  "id": "borsta_skor",
+  "namn": "Borsta skor",
+  "kategori": "instruktioner",
+  "sokord": [
+   "borsta",
+   "skor",
+   "skoborste",
+   "putsa",
+   "sko"
+  ],
+  "subject": "a hand brushing mud off a brown shoe with a brush, no text"
+ },
+ {
+  "id": "ja",
+  "namn": "Ja",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ja",
+   "nicka",
+   "okej",
+   "instämmer",
+   "positiv"
+  ],
+  "subject": "a round face nodding with a big green check mark beside it, no text"
+ },
+ {
+  "id": "mer",
+  "namn": "Mer",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mer",
+   "måste ha",
+   "igen",
+   "påfyllning",
+   "mera"
+  ],
+  "subject": "two open hands asking for more with a plus sign above, no text"
+ },
+ {
+  "id": "jag",
+  "namn": "Jag",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag",
+   "mig",
+   "personlig",
+   "själv",
+   "jag själv"
+  ],
+  "subject": "a simple child figure pointing at its own chest, no text"
+ },
+ {
+  "id": "du",
+  "namn": "Du",
+  "kategori": "kommunikation",
+  "sokord": [
+   "du",
+   "dig",
+   "kompis",
+   "den andra",
+   "ni"
+  ],
+  "subject": "a simple child figure pointing forward at another figure, no text"
+ },
+ {
+  "id": "vi",
+  "namn": "Vi",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vi",
+   "oss",
+   "tillsammans",
+   "grupp",
+   "alla"
+  ],
+  "subject": "three simple figures standing together inside a rounded circle, no text"
+ },
+ {
+  "id": "vill",
+  "namn": "Vill",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vilja",
+   "vill",
+   "önskar",
+   "ha",
+   "önskan"
+  ],
+  "subject": "a child figure reaching toward a toy with both hands open, no text"
+ },
+ {
+  "id": "bra",
+  "namn": "Bra",
+  "kategori": "kommunikation",
+  "sokord": [
+   "bra",
+   "nöjd",
+   "duktig",
+   "härligt",
+   "positiv"
+  ],
+  "subject": "a round smiling face giving a thumbs up hand, no text"
+ },
+ {
+  "id": "daligt",
+  "namn": "Dåligt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "dåligt",
+   "inte bra",
+   "tråkigt",
+   "ledsen",
+   "negativ"
+  ],
+  "subject": "a round frowning face with a thumb pointing down, no text"
+ },
+ {
+  "id": "igen",
+  "namn": "Igen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "igen",
+   "om igen",
+   "upprepa",
+   "en gång till",
+   "på nytt"
+  ],
+  "subject": "a thick circular arrow looping back to a small star, no text"
+ },
+ {
+  "id": "samma",
+  "namn": "Samma",
+  "kategori": "kommunikation",
+  "sokord": [
+   "samma",
+   "lika",
+   "identisk",
+   "likadan",
+   "lika dan"
+  ],
+  "subject": "two identical blue blocks side by side with an equals sign, no text"
+ },
+ {
+  "id": "annat",
+  "namn": "Annat",
+  "kategori": "kommunikation",
+  "sokord": [
+   "annat",
+   "något annat",
+   "olika",
+   "byta",
+   "annan"
+  ],
+  "subject": "a hand pointing to a different red block among blue blocks, no text"
+ },
+ {
+  "id": "var_ar",
+  "namn": "Var",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var",
+   "var är",
+   "letar",
+   "hitta",
+   "plats"
+  ],
+  "subject": "a figure looking around with one hand shading the eyes, question mark above, no text"
+ },
+ {
+  "id": "nar",
+  "namn": "När",
+  "kategori": "kommunikation",
+  "sokord": [
+   "när",
+   "tid",
+   "vilken tid",
+   "klocka",
+   "stund"
+  ],
+  "subject": "a clock face with a pointing hand and a small question mark, no text"
+ },
+ {
+  "id": "vem",
+  "namn": "Vem",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vem",
+   "person",
+   "vilken",
+   "vilka",
+   "fråga"
+  ],
+  "subject": "a group of three figures with a question mark above one, no text"
+ },
+ {
+  "id": "vad",
+  "namn": "Vad",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vad",
+   "sak",
+   "vilket",
+   "fråga",
+   "undrar"
+  ],
+  "subject": "an open hand holding up a small box with a question mark, no text"
+ },
+ {
+  "id": "hur",
+  "namn": "Hur",
+  "kategori": "kommunikation",
+  "sokord": [
+   "hur",
+   "på vilket sätt",
+   "fråga",
+   "förklara",
+   "undrar"
+  ],
+  "subject": "a figure scratching its head beside a question mark, no text"
+ },
+ {
+  "id": "har_plats",
+  "namn": "Här",
+  "kategori": "kommunikation",
+  "sokord": [
+   "här",
+   "den här platsen",
+   "hos mig",
+   "nu",
+   "hit"
+  ],
+  "subject": "a hand pointing down at a spot on the ground, no text"
+ },
+ {
+  "id": "dar",
+  "namn": "Där",
+  "kategori": "kommunikation",
+  "sokord": [
+   "där",
+   "borta",
+   "den platsen",
+   "långt",
+   "dit"
+  ],
+  "subject": "a hand pointing to a small house in the distance, no text"
+ },
+ {
+  "id": "sen",
+  "namn": "Sen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "sen",
+   "sedan",
+   "efter",
+   "om en stund",
+   "snart"
+  ],
+  "subject": "a clock with an arrow pointing to the right, no text"
+ },
+ {
+  "id": "sluta",
+  "namn": "Sluta",
+  "kategori": "kommunikation",
+  "sokord": [
+   "sluta",
+   "stopp",
+   "inte mer",
+   "avbryt",
+   "nej"
+  ],
+  "subject": "a flat hand held up with a red circle around it, no text"
+ },
+ {
+  "id": "forstar_inte",
+  "namn": "Förstår inte",
+  "kategori": "kommunikation",
+  "sokord": [
+   "förstår inte",
+   "obegripligt",
+   "fattar inte",
+   "va",
+   "förvirrad"
+  ],
+  "subject": "a round face with a puzzled frown and a big question mark, no text"
+ },
+ {
+  "id": "jag_vet",
+  "namn": "Jag vet",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vet",
+   "veta",
+   "kunna",
+   "svar",
+   "säker"
+  ],
+  "subject": "a child figure with one finger raised and a small light bulb above, no text"
+ },
+ {
+  "id": "kan_inte",
+  "namn": "Kan inte",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan inte",
+   "klarar inte",
+   "svårt",
+   "behöver hjälp",
+   "omöjligt"
+  ],
+  "subject": "a hand trying to lift a heavy box with a red cross beside it, no text"
+ },
+ {
+  "id": "mycket",
+  "namn": "Mycket",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mycket",
+   "massor",
+   "stor mängd",
+   "mycket av",
+   "hög"
+  ],
+  "subject": "two open hands holding a tall pile of blocks, no text"
+ },
+ {
+  "id": "lite",
+  "namn": "Lite",
+  "kategori": "kommunikation",
+  "sokord": [
+   "lite",
+   "litet",
+   "pyttelite",
+   "liten mängd",
+   "liten"
+  ],
+  "subject": "a thumb and finger pinching a tiny crumb, no text"
+ },
+ {
+  "id": "kanske",
+  "namn": "Kanske",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kanske",
+   "kanske inte",
+   "osäker",
+   "vet ej",
+   "möjligen"
+  ],
+  "subject": "a hand tilting side to side with a question mark, no text"
+ },
+ {
+  "id": "okej",
+  "namn": "Okej",
+  "kategori": "kommunikation",
+  "sokord": [
+   "okej",
+   "bra",
+   "godkänd",
+   "ja",
+   "fint"
+  ],
+  "subject": "a hand making an okay circle with fingers, no text"
+ },
+ {
+  "id": "ursakta",
+  "namn": "Ursäkta",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ursäkta",
+   "förlåt",
+   "avbryta",
+   "hej",
+   "snälla"
+  ],
+  "subject": "a figure bowing slightly with one hand on the chest, no text"
+ },
+ {
+  "id": "varfor",
+  "namn": "Varför",
+  "kategori": "kommunikation",
+  "sokord": [
+   "varför",
+   "fråga",
+   "orsak",
+   "undrar",
+   "hur kommer det sig"
+  ],
+  "subject": "a face with raised eyebrows and a question mark in a speech bubble, no text"
+ },
+ {
+  "id": "aldrig",
+  "namn": "Aldrig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "aldrig",
+   "inte alls",
+   "nej",
+   "omöjligt",
+   "ingen gång"
+  ],
+  "subject": "a hand waving a finger side to side with a red cross, no text"
+ },
+ {
+  "id": "kissnodig",
+  "namn": "Kissnödig",
+  "kategori": "behov",
+  "sokord": [
+   "kissnödig",
+   "kissa",
+   "toa",
+   "behov",
+   "toalett"
+  ],
+  "subject": "a child figure crossing its legs and holding its lower belly, no text"
+ },
+ {
+  "id": "bajsnodig",
+  "namn": "Bajsnödig",
+  "kategori": "behov",
+  "sokord": [
+   "bajsnödig",
+   "bajsa",
+   "toa",
+   "mage",
+   "behov"
+  ],
+  "subject": "a child figure holding its bottom with a worried face, no text"
+ },
+ {
+  "id": "somnig",
+  "namn": "Sömnig",
+  "kategori": "behov",
+  "sokord": [
+   "sömnig",
+   "trött",
+   "sova",
+   "gäspa",
+   "vila"
+  ],
+  "subject": "a round face yawning with droopy eyes and a small moon, no text"
+ },
+ {
+  "id": "varm_om",
+  "namn": "Varm",
+  "kategori": "behov",
+  "sokord": [
+   "varm",
+   "svettas",
+   "hett",
+   "varm om kroppen",
+   "värme"
+  ],
+  "subject": "a sweating face with wavy heat lines rising around it, no text"
+ },
+ {
+  "id": "kall_om",
+  "namn": "Kall",
+  "kategori": "behov",
+  "sokord": [
+   "kall",
+   "frysa",
+   "kall om kroppen",
+   "burr",
+   "kyla"
+  ],
+  "subject": "a shivering figure hugging itself with small snowflakes, no text"
+ },
+ {
+  "id": "svettig",
+  "namn": "Svettig",
+  "kategori": "behov",
+  "sokord": [
+   "svettig",
+   "svettas",
+   "varm",
+   "blöt",
+   "svett"
+  ],
+  "subject": "a face with three sweat drops running down the forehead, no text"
+ },
+ {
+  "id": "frusen",
+  "namn": "Frusen",
+  "kategori": "behov",
+  "sokord": [
+   "frusen",
+   "frysa",
+   "kall",
+   "skaka",
+   "huttra"
+  ],
+  "subject": "a child figure shivering with chattering teeth and blue lips, no text"
+ },
+ {
+  "id": "yr",
+  "namn": "Yr",
+  "kategori": "behov",
+  "sokord": [
+   "yr",
+   "svindel",
+   "yrsel",
+   "svimfärdig",
+   "ostadig"
+  ],
+  "subject": "a face with spiral eyes and small stars circling the head, no text"
+ },
+ {
+  "id": "illamaende",
+  "namn": "Illamående",
+  "kategori": "behov",
+  "sokord": [
+   "illamående",
+   "mår illa",
+   "kräks",
+   "mage",
+   "äcklig"
+  ],
+  "subject": "a pale green face holding a hand over the mouth, no text"
+ },
+ {
+  "id": "ont_i_magen",
+  "namn": "Ont i magen",
+  "kategori": "behov",
+  "sokord": [
+   "ont i magen",
+   "magknip",
+   "mage",
+   "ont",
+   "värk"
+  ],
+  "subject": "a child figure bending over and holding its stomach, no text"
+ },
+ {
+  "id": "ont_i_huvudet",
+  "namn": "Ont i huvudet",
+  "kategori": "behov",
+  "sokord": [
+   "huvudvärk",
+   "ont i huvudet",
+   "huvud",
+   "ont",
+   "migrän"
+  ],
+  "subject": "a face holding both temples with a throbbing star above, no text"
+ },
+ {
+  "id": "ont_i_halsen",
+  "namn": "Ont i halsen",
+  "kategori": "behov",
+  "sokord": [
+   "ont i halsen",
+   "hals",
+   "svalg",
+   "ont",
+   "värk"
+  ],
+  "subject": "a face holding its throat with a small red ache mark, no text"
+ },
+ {
+  "id": "ont_i_orat",
+  "namn": "Ont i örat",
+  "kategori": "behov",
+  "sokord": [
+   "ont i örat",
+   "öra",
+   "öronvärk",
+   "ont",
+   "värk"
+  ],
+  "subject": "a face holding one ear with small red ache lines beside it, no text"
+ },
+ {
+  "id": "ont_i_tanden",
+  "namn": "Ont i tanden",
+  "kategori": "behov",
+  "sokord": [
+   "tandvärk",
+   "tand",
+   "ont",
+   "värk",
+   "kind"
+  ],
+  "subject": "a face holding its cheek with a small white tooth and ache lines, no text"
+ },
+ {
+  "id": "ont_i_ryggen",
+  "namn": "Ont i ryggen",
+  "kategori": "behov",
+  "sokord": [
+   "ont i ryggen",
+   "rygg",
+   "ont",
+   "värk",
+   "böjd"
+  ],
+  "subject": "a figure bending backward with one hand on the lower back, no text"
+ },
+ {
+  "id": "kliar",
+  "namn": "Kliar",
+  "kategori": "behov",
+  "sokord": [
+   "kliar",
+   "klåda",
+   "klia",
+   "irriterar",
+   "hud"
+  ],
+  "subject": "a hand scratching a forearm with small itch lines around, no text"
+ },
+ {
+  "id": "matt_mage",
+  "namn": "Mätt",
+  "kategori": "behov",
+  "sokord": [
+   "mätt",
+   "full",
+   "nöjd efter mat",
+   "proppmätt",
+   "mage"
+  ],
+  "subject": "a round face with a hand on a full round belly and a small smile, no text"
+ },
+ {
+  "id": "torka_munnen",
+  "namn": "Torka munnen",
+  "kategori": "behov",
+  "sokord": [
+   "torka munnen",
+   "servett",
+   "mun",
+   "torka",
+   "näsduk"
+  ],
+  "subject": "a hand wiping a mouth with a white napkin, no text"
+ }
+]

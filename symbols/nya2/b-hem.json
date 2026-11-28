@@ -1,0 +1,1172 @@
+[
+ {
+  "id": "frustrerad",
+  "namn": "Frustrerad",
+  "kategori": "kanslor",
+  "sokord": [
+   "frustrerad",
+   "irriterad",
+   "arg",
+   "uppgiven",
+   "otålig"
+  ],
+  "subject": "a child's face with clenched teeth, red cheeks and both fists raised, no text"
+ },
+ {
+  "id": "skamsen",
+  "namn": "Skamsen",
+  "kategori": "kanslor",
+  "sokord": [
+   "skamsen",
+   "generad",
+   "skämmas",
+   "rodna",
+   "blyg"
+  ],
+  "subject": "a child looking down with red cheeks and both hands over the mouth, no text"
+ },
+ {
+  "id": "skyldig",
+  "namn": "Skyldig",
+  "kategori": "kanslor",
+  "sokord": [
+   "skyldig",
+   "skuld",
+   "ånger",
+   "illa",
+   "betänksam"
+  ],
+  "subject": "a child glancing sideways with one sweat drop and hunched shoulders, no text"
+ },
+ {
+  "id": "modig",
+  "namn": "Modig",
+  "kategori": "kanslor",
+  "sokord": [
+   "modig",
+   "tapper",
+   "djärv",
+   "stark",
+   "våga"
+  ],
+  "subject": "a child standing tall with fists on hips and a wide open smile, no text"
+ },
+ {
+  "id": "blyg",
+  "namn": "Blyg",
+  "kategori": "kanslor",
+  "sokord": [
+   "blyg",
+   "försiktig",
+   "tillbakadragen",
+   "skygg",
+   "osäker"
+  ],
+  "subject": "a child half hidden behind a raised hand with one eye peeking, no text"
+ },
+ {
+  "id": "lattad",
+  "namn": "Lättad",
+  "kategori": "kanslor",
+  "sokord": [
+   "lättad",
+   "befriad",
+   "lugn",
+   "pust",
+   "avslappnad"
+  ],
+  "subject": "a child with closed eyes and a long outward breath, shoulders dropped, no text"
+ },
+ {
+  "id": "nojd",
+  "namn": "Nöjd",
+  "kategori": "kanslor",
+  "sokord": [
+   "nöjd",
+   "belåten",
+   "glad",
+   "tillfreds",
+   "lycklig"
+  ],
+  "subject": "a child with closed eyes and a calm small smile, hands folded, no text"
+ },
+ {
+  "id": "missnojd",
+  "namn": "Missnöjd",
+  "kategori": "kanslor",
+  "sokord": [
+   "missnöjd",
+   "besviken",
+   "sur",
+   "klaga",
+   "nej"
+  ],
+  "subject": "a child with a flat mouth, lowered brows and one thumb pointing down, no text"
+ },
+ {
+  "id": "sur",
+  "namn": "Sur",
+  "kategori": "kanslor",
+  "sokord": [
+   "sur",
+   "vresig",
+   "tjurig",
+   "arg",
+   "irriterad"
+  ],
+  "subject": "a child with a pouting mouth, crossed arms and narrowed eyes, no text"
+ },
+ {
+  "id": "grinig",
+  "namn": "Grinig",
+  "kategori": "kanslor",
+  "sokord": [
+   "grinig",
+   "gnällig",
+   "tjurig",
+   "retlig",
+   "kinkig"
+  ],
+  "subject": "a child with a wrinkled nose, one squinting eye and mouth pulled aside, no text"
+ },
+ {
+  "id": "fnissig",
+  "namn": "Fnissig",
+  "kategori": "kanslor",
+  "sokord": [
+   "fnissig",
+   "flina",
+   "skratta",
+   "fnitter",
+   "glad"
+  ],
+  "subject": "a child with both hands over the mouth and squeezed happy eyes, no text"
+ },
+ {
+  "id": "allvarlig",
+  "namn": "Allvarlig",
+  "kategori": "kanslor",
+  "sokord": [
+   "allvarlig",
+   "bestämd",
+   "koncentrerad",
+   "allvar",
+   "fokuserad"
+  ],
+  "subject": "a child with straight brows, a flat mouth and steady forward gaze, no text"
+ },
+ {
+  "id": "foralskad",
+  "namn": "Förälskad",
+  "kategori": "kanslor",
+  "sokord": [
+   "förälskad",
+   "kärlek",
+   "kär",
+   "förtrollad",
+   "romantisk"
+  ],
+  "subject": "a child with heart-shaped eyes, rosy cheeks and a soft smile, no text"
+ },
+ {
+  "id": "forvantansfull",
+  "namn": "Förväntansfull",
+  "kategori": "kanslor",
+  "sokord": [
+   "förväntansfull",
+   "längta",
+   "nyfiken",
+   "spänd",
+   "hoppas"
+  ],
+  "subject": "a child leaning forward on tiptoe with wide bright eyes and clasped hands, no text"
+ },
+ {
+  "id": "otalig",
+  "namn": "Otålig",
+  "kategori": "kanslor",
+  "sokord": [
+   "otålig",
+   "vänta",
+   "stressad",
+   "rastlös",
+   "irriterad"
+  ],
+  "subject": "a child tapping one foot with crossed arms and a tight mouth, no text"
+ },
+ {
+  "id": "overvaldigad",
+  "namn": "Överväldigad",
+  "kategori": "kanslor",
+  "sokord": [
+   "överväldigad",
+   "mycket",
+   "orkar",
+   "stressad",
+   "trött"
+  ],
+  "subject": "a child with both hands pressed to the head and wide overwhelmed eyes, no text"
+ },
+ {
+  "id": "likgiltig",
+  "namn": "Likgiltig",
+  "kategori": "kanslor",
+  "sokord": [
+   "likgiltig",
+   "ointresserad",
+   "bryr",
+   "slät",
+   "tom"
+  ],
+  "subject": "a child with a flat mouth, shrugged shoulders and open empty palms, no text"
+ },
+ {
+  "id": "chockad",
+  "namn": "Chockad",
+  "kategori": "kanslor",
+  "sokord": [
+   "chockad",
+   "häpen",
+   "ögna",
+   "paff",
+   "stum"
+  ],
+  "subject": "a child with huge round eyes, hands on both cheeks and open mouth, no text"
+ },
+ {
+  "id": "kaxig",
+  "namn": "Kaxig",
+  "kategori": "kanslor",
+  "sokord": [
+   "kaxig",
+   "mallig",
+   "självsäker",
+   "fräck",
+   "stolt"
+  ],
+  "subject": "a child with chin raised, hands on hips and one smug half smile, no text"
+ },
+ {
+  "id": "bestamd",
+  "namn": "Bestämd",
+  "kategori": "kanslor",
+  "sokord": [
+   "bestämd",
+   "beslut",
+   "vilja",
+   "fast",
+   "modig"
+  ],
+  "subject": "a child with firm brows, tight lips and one clenched fist forward, no text"
+ },
+ {
+  "id": "misstanksam",
+  "namn": "Misstänksam",
+  "kategori": "kanslor",
+  "sokord": [
+   "misstänksam",
+   "misstro",
+   "skeptisk",
+   "tveka",
+   "granska"
+  ],
+  "subject": "a child with narrowed eyes looking sideways and one raised eyebrow, no text"
+ },
+ {
+  "id": "hopplos",
+  "namn": "Hopplös",
+  "kategori": "kanslor",
+  "sokord": [
+   "hopplös",
+   "uppgiven",
+   "missmod",
+   "orkar",
+   "ledsen"
+  ],
+  "subject": "a child slumped forward with drooping shoulders and both hands hanging down, no text"
+ },
+ {
+  "id": "axel",
+  "namn": "Axel",
+  "kategori": "kroppen",
+  "sokord": [
+   "axel",
+   "skuldra",
+   "arm",
+   "överarm",
+   "kropp"
+  ],
+  "subject": "a single shoulder and upper arm seen from the front, flat skin tone, no text"
+ },
+ {
+  "id": "handled",
+  "namn": "Handled",
+  "kategori": "kroppen",
+  "sokord": [
+   "handled",
+   "hand",
+   "arm",
+   "led",
+   "kropp"
+  ],
+  "subject": "a wrist joining a flat open hand and a forearm, front view, no text"
+ },
+ {
+  "id": "fotled",
+  "namn": "Fotled",
+  "kategori": "kroppen",
+  "sokord": [
+   "fotled",
+   "fot",
+   "ankel",
+   "ben",
+   "kropp"
+  ],
+  "subject": "a foot and ankle seen from the side with toes forward, no text"
+ },
+ {
+  "id": "tunga",
+  "namn": "Tunga",
+  "kategori": "kroppen",
+  "sokord": [
+   "tunga",
+   "mun",
+   "smaka",
+   "slurpa",
+   "kropp"
+  ],
+  "subject": "a single pink tongue sticking out of a closed mouth, front view, no text"
+ },
+ {
+  "id": "lappar",
+  "namn": "Läppar",
+  "kategori": "kroppen",
+  "sokord": [
+   "läppar",
+   "mun",
+   "kyss",
+   "prata",
+   "kropp"
+  ],
+  "subject": "a pair of closed lips seen from the front in soft pink, no text"
+ },
+ {
+  "id": "kind",
+  "namn": "Kind",
+  "kategori": "kroppen",
+  "sokord": [
+   "kind",
+   "ansikte",
+   "rodna",
+   "haka",
+   "kropp"
+  ],
+  "subject": "a child's cheek with a round rosy blush, close up front view, no text"
+ },
+ {
+  "id": "panna",
+  "namn": "Panna",
+  "kategori": "kroppen",
+  "sokord": [
+   "panna",
+   "ansikte",
+   "huvud",
+   "tänka",
+   "kropp"
+  ],
+  "subject": "a wide forehead above two eyebrows, close up front view, no text"
+ },
+ {
+  "id": "ogonbryn",
+  "namn": "Ögonbryn",
+  "kategori": "kroppen",
+  "sokord": [
+   "ögonbryn",
+   "bryn",
+   "öga",
+   "min",
+   "kropp"
+  ],
+  "subject": "one thick dark eyebrow above a closed eyelid, close up, no text"
+ },
+ {
+  "id": "nagel",
+  "namn": "Nagel",
+  "kategori": "kroppen",
+  "sokord": [
+   "nagel",
+   "finger",
+   "fingernagel",
+   "klippa",
+   "kropp"
+  ],
+  "subject": "a single fingernail on a fingertip seen from above, close up, no text"
+ },
+ {
+  "id": "hud",
+  "namn": "Hud",
+  "kategori": "kroppen",
+  "sokord": [
+   "hud",
+   "kropp",
+   "mole",
+   "hår",
+   "känna"
+  ],
+  "subject": "a forearm with a small round mole and fine hairs, close up, no text"
+ },
+ {
+  "id": "rygg",
+  "namn": "Rygg",
+  "kategori": "kroppen",
+  "sokord": [
+   "rygg",
+   "ryggrad",
+   "bak",
+   "kropp",
+   "hållning"
+  ],
+  "subject": "a child's bare back seen from behind with shoulders and a spine line, no text"
+ },
+ {
+  "id": "muskel",
+  "namn": "Muskel",
+  "kategori": "kroppen",
+  "sokord": [
+   "muskel",
+   "biceps",
+   "stark",
+   "arm",
+   "kropp"
+  ],
+  "subject": "a single bent arm showing a rounded bicep muscle, side view, no text"
+ },
+ {
+  "id": "lunga",
+  "namn": "Lunga",
+  "kategori": "kroppen",
+  "sokord": [
+   "lunga",
+   "andas",
+   "andning",
+   "bröst",
+   "kropp"
+  ],
+  "subject": "a pair of pink lungs with a short windpipe between them, no text"
+ },
+ {
+  "id": "njure",
+  "namn": "Njure",
+  "kategori": "kroppen",
+  "sokord": [
+   "njure",
+   "organ",
+   "kropp",
+   "blod",
+   "inre"
+  ],
+  "subject": "a single bean-shaped kidney with one short tube, flat red brown, no text"
+ },
+ {
+  "id": "lever",
+  "namn": "Lever",
+  "kategori": "kroppen",
+  "sokord": [
+   "lever",
+   "organ",
+   "mage",
+   "kropp",
+   "inre"
+  ],
+  "subject": "a single liver organ with a rounded lobe, flat red brown, no text"
+ },
+ {
+  "id": "haka",
+  "namn": "Haka",
+  "kategori": "kroppen",
+  "sokord": [
+   "haka",
+   "käke",
+   "ansikte",
+   "mun",
+   "kropp"
+  ],
+  "subject": "a chin and lower jaw seen from the front, close up, no text"
+ },
+ {
+  "id": "ta",
+  "namn": "Tå",
+  "kategori": "kroppen",
+  "sokord": [
+   "tå",
+   "fot",
+   "tår",
+   "kropp",
+   "nagel"
+  ],
+  "subject": "a single big toe on a foot seen from above, close up, no text"
+ },
+ {
+  "id": "hal",
+  "namn": "Häl",
+  "kategori": "kroppen",
+  "sokord": [
+   "häl",
+   "fot",
+   "bak",
+   "kropp",
+   "gå"
+  ],
+  "subject": "a heel and ankle seen from behind, flat skin tone, no text"
+ },
+ {
+  "id": "nacke",
+  "namn": "Nacke",
+  "kategori": "kroppen",
+  "sokord": [
+   "nacke",
+   "hals",
+   "bak",
+   "huvud",
+   "kropp"
+  ],
+  "subject": "the back of a neck with short hair above a collar, no text"
+ },
+ {
+  "id": "medicin",
+  "namn": "Medicin",
+  "kategori": "kroppen",
+  "sokord": [
+   "medicin",
+   "piller",
+   "tablett",
+   "apotek",
+   "sjuk"
+  ],
+  "subject": "a small medicine bottle with two round pills beside it, yellow, no text"
+ },
+ {
+  "id": "forband",
+  "namn": "Förband",
+  "kategori": "kroppen",
+  "sokord": [
+   "förband",
+   "bandage",
+   "plåster",
+   "sår",
+   "linda"
+  ],
+  "subject": "a rolled bandage with a short strip wrapped around a wrist, no text"
+ },
+ {
+  "id": "spruta",
+  "namn": "Spruta",
+  "kategori": "kroppen",
+  "sokord": [
+   "spruta",
+   "vaccin",
+   "nål",
+   "sticka",
+   "sjukvård"
+  ],
+  "subject": "a plastic syringe with a needle and a plain barrel, no text"
+ },
+ {
+  "id": "tvattmaskin",
+  "namn": "Tvättmaskin",
+  "kategori": "vardag",
+  "sokord": [
+   "tvättmaskin",
+   "tvätta",
+   "kläder",
+   "maskin",
+   "tvätt"
+  ],
+  "subject": "a front-loading washing machine with a round glass door, white, no text"
+ },
+ {
+  "id": "diskmaskin",
+  "namn": "Diskmaskin",
+  "kategori": "vardag",
+  "sokord": [
+   "diskmaskin",
+   "diska",
+   "disk",
+   "maskin",
+   "kök"
+  ],
+  "subject": "a dishwasher with an open door showing two plate racks, white, no text"
+ },
+ {
+  "id": "hink",
+  "namn": "Hink",
+  "kategori": "vardag",
+  "sokord": [
+   "hink",
+   "spann",
+   "vatten",
+   "städa",
+   "skura"
+  ],
+  "subject": "a single plastic bucket with a curved metal handle, blue, no text"
+ },
+ {
+  "id": "sophink",
+  "namn": "Sophink",
+  "kategori": "vardag",
+  "sokord": [
+   "sophink",
+   "sopor",
+   "papperskorg",
+   "kök",
+   "slänga"
+  ],
+  "subject": "a small lidded kitchen bin with a foot pedal, grey, no text"
+ },
+ {
+  "id": "kompost",
+  "namn": "Kompost",
+  "kategori": "vardag",
+  "sokord": [
+   "kompost",
+   "matavfall",
+   "jord",
+   "återvinna",
+   "trädgård"
+  ],
+  "subject": "a round compost bin with a lid and two small handles, green, no text"
+ },
+ {
+  "id": "stada_badrum",
+  "namn": "Städa badrum",
+  "kategori": "vardag",
+  "sokord": [
+   "städa",
+   "badrum",
+   "handfat",
+   "rengöra",
+   "putsa"
+  ],
+  "subject": "a gloved hand scrubbing a white bathroom sink with a cloth, no text"
+ },
+ {
+  "id": "stada_kok",
+  "namn": "Städa kök",
+  "kategori": "vardag",
+  "sokord": [
+   "städa",
+   "kök",
+   "bänk",
+   "torka",
+   "rengöra"
+  ],
+  "subject": "a hand wiping a kitchen counter beside a stove with a cloth, no text"
+ },
+ {
+  "id": "sopa",
+  "namn": "Sopa",
+  "kategori": "vardag",
+  "sokord": [
+   "sopa",
+   "kvast",
+   "sopborste",
+   "golv",
+   "skräp"
+  ],
+  "subject": "a broom sweeping a small pile of dust into a dustpan, no text"
+ },
+ {
+  "id": "skura",
+  "namn": "Skura",
+  "kategori": "vardag",
+  "sokord": [
+   "skura",
+   "golv",
+   "borste",
+   "tvål",
+   "städa"
+  ],
+  "subject": "a hand scrubbing floor tiles with a stiff brush and soap suds, no text"
+ },
+ {
+  "id": "byta_sangklader",
+  "namn": "Byta sängkläder",
+  "kategori": "vardag",
+  "sokord": [
+   "sängkläder",
+   "byta",
+   "lakan",
+   "säng",
+   "bädda"
+  ],
+  "subject": "two hands pulling a fresh white sheet over a mattress corner, no text"
+ },
+ {
+  "id": "skriva_lista",
+  "namn": "Skriva lista",
+  "kategori": "vardag",
+  "sokord": [
+   "lista",
+   "skriva",
+   "anteckna",
+   "handla",
+   "penna"
+  ],
+  "subject": "a hand writing simple lines on a small notepad with a pencil, no text"
+ },
+ {
+  "id": "veckopeng",
+  "namn": "Veckopeng",
+  "kategori": "vardag",
+  "sokord": [
+   "veckopeng",
+   "pengar",
+   "mynt",
+   "spara",
+   "belöning"
+  ],
+  "subject": "a small stack of gold coins beside a closed child's hand, no text"
+ },
+ {
+  "id": "spara_pengar",
+  "namn": "Spara pengar",
+  "kategori": "vardag",
+  "sokord": [
+   "spara",
+   "pengar",
+   "spargris",
+   "mynt",
+   "mål"
+  ],
+  "subject": "a pink piggy bank with a coin dropping into its slot, no text"
+ },
+ {
+  "id": "planbok",
+  "namn": "Plånbok",
+  "kategori": "vardag",
+  "sokord": [
+   "plånbok",
+   "pengar",
+   "sedlar",
+   "förvara",
+   "köpa"
+  ],
+  "subject": "an open brown wallet with a few folded banknotes, no text"
+ },
+ {
+  "id": "nyckel",
+  "namn": "Nyckel",
+  "kategori": "vardag",
+  "sokord": [
+   "nyckel",
+   "låsa",
+   "dörr",
+   "hem",
+   "lås"
+  ],
+  "subject": "a single brass door key with a round bow and two teeth, no text"
+ },
+ {
+  "id": "dorr",
+  "namn": "Dörr",
+  "kategori": "vardag",
+  "sokord": [
+   "dörr",
+   "öppna",
+   "stänga",
+   "handtag",
+   "hem"
+  ],
+  "subject": "a closed white door with a round handle and two hinges, no text"
+ },
+ {
+  "id": "fonster",
+  "namn": "Fönster",
+  "kategori": "vardag",
+  "sokord": [
+   "fönster",
+   "glas",
+   "öppna",
+   "ljus",
+   "hem"
+  ],
+  "subject": "a closed window with four panes and a simple latch, no text"
+ },
+ {
+  "id": "lampa",
+  "namn": "Lampa",
+  "kategori": "vardag",
+  "sokord": [
+   "lampa",
+   "ljus",
+   "tända",
+   "släcka",
+   "bord"
+  ],
+  "subject": "a table lamp with a round shade and a curved stem, warm yellow, no text"
+ },
+ {
+  "id": "element",
+  "namn": "Element",
+  "kategori": "vardag",
+  "sokord": [
+   "element",
+   "värme",
+   "radiator",
+   "varmt",
+   "inomhus"
+  ],
+  "subject": "a white wall radiator with vertical ribs and a small valve, no text"
+ },
+ {
+  "id": "kran",
+  "namn": "Kran",
+  "kategori": "vardag",
+  "sokord": [
+   "kran",
+   "vatten",
+   "vattenkran",
+   "handfat",
+   "droppa"
+  ],
+  "subject": "a single chrome tap with a curved spout and one lever, no text"
+ },
+ {
+  "id": "badkar",
+  "namn": "Badkar",
+  "kategori": "vardag",
+  "sokord": [
+   "badkar",
+   "bada",
+   "vatten",
+   "badrum",
+   "bubbel"
+  ],
+  "subject": "a white bathtub with a curved rim and two small feet, no text"
+ },
+ {
+  "id": "toalettpapper",
+  "namn": "Toalettpapper",
+  "kategori": "vardag",
+  "sokord": [
+   "toalettpapper",
+   "papper",
+   "toa",
+   "rulle",
+   "badrum"
+  ],
+  "subject": "a roll of toilet paper with a loose hanging sheet, white, no text"
+ },
+ {
+  "id": "tvattmedel",
+  "namn": "Tvättmedel",
+  "kategori": "vardag",
+  "sokord": [
+   "tvättmedel",
+   "tvätt",
+   "flaska",
+   "medel",
+   "kläder"
+  ],
+  "subject": "a laundry detergent bottle with a measuring cap, blue, no text"
+ },
+ {
+  "id": "skoljmedel",
+  "namn": "Sköljmedel",
+  "kategori": "vardag",
+  "sokord": [
+   "sköljmedel",
+   "tvätt",
+   "flaska",
+   "mjuk",
+   "kläder"
+  ],
+  "subject": "a fabric softener bottle with a flower mark and a small cap, no text"
+ },
+ {
+  "id": "kladnypa",
+  "namn": "Klädnypa",
+  "kategori": "vardag",
+  "sokord": [
+   "klädnypa",
+   "nypa",
+   "tvätt",
+   "lina",
+   "hålla"
+  ],
+  "subject": "a single wooden clothes peg with a metal spring, no text"
+ },
+ {
+  "id": "strykbrada",
+  "namn": "Strykbräda",
+  "kategori": "vardag",
+  "sokord": [
+   "strykbräda",
+   "stryka",
+   "bräda",
+   "tvätt",
+   "kläder"
+  ],
+  "subject": "a folding ironing board with a padded top and crossed legs, no text"
+ },
+ {
+  "id": "soptunna",
+  "namn": "Soptunna",
+  "kategori": "vardag",
+  "sokord": [
+   "soptunna",
+   "sopor",
+   "container",
+   "utomhus",
+   "slänga"
+  ],
+  "subject": "a large wheelie bin with a lid and two wheels, green, no text"
+ },
+ {
+  "id": "brevlada",
+  "namn": "Brevlåda",
+  "kategori": "vardag",
+  "sokord": [
+   "brevlåda",
+   "post",
+   "brev",
+   "låda",
+   "utomhus"
+  ],
+  "subject": "a small metal mailbox on a post with a flap, red, no text"
+ },
+ {
+  "id": "hiss",
+  "namn": "Hiss",
+  "kategori": "vardag",
+  "sokord": [
+   "hiss",
+   "åka",
+   "knapp",
+   "våning",
+   "hissdörr"
+  ],
+  "subject": "elevator doors with a call button panel beside them, steel, no text"
+ },
+ {
+  "id": "portkod",
+  "namn": "Portkod",
+  "kategori": "vardag",
+  "sokord": [
+   "portkod",
+   "kod",
+   "knapp",
+   "dörr",
+   "låsa"
+  ],
+  "subject": "a wall keypad with nine blank buttons beside a door handle, no text"
+ },
+ {
+  "id": "tvattlina",
+  "namn": "Tvättlina",
+  "kategori": "vardag",
+  "sokord": [
+   "tvättlina",
+   "lina",
+   "torka",
+   "kläder",
+   "klädnypa"
+  ],
+  "subject": "a clothesline with three pegs and two hanging shirts, no text"
+ },
+ {
+  "id": "strykjarn",
+  "namn": "Strykjärn",
+  "kategori": "vardag",
+  "sokord": [
+   "strykjärn",
+   "stryka",
+   "varmt",
+   "kläder",
+   "slät"
+  ],
+  "subject": "a steam iron with a pointed soleplate and a curved handle, no text"
+ },
+ {
+  "id": "mopp",
+  "namn": "Mopp",
+  "kategori": "vardag",
+  "sokord": [
+   "mopp",
+   "moppa",
+   "golv",
+   "städa",
+   "skaft"
+  ],
+  "subject": "a floor mop with a wide flat head and a long handle, no text"
+ },
+ {
+  "id": "tvattkorg",
+  "namn": "Tvättkorg",
+  "kategori": "vardag",
+  "sokord": [
+   "tvättkorg",
+   "korg",
+   "tvätt",
+   "kläder",
+   "sortera"
+  ],
+  "subject": "a woven laundry basket with folded clothes on top, no text"
+ },
+ {
+  "id": "galge",
+  "namn": "Galge",
+  "kategori": "vardag",
+  "sokord": [
+   "galge",
+   "klädgalge",
+   "hänge",
+   "kläder",
+   "torka"
+  ],
+  "subject": "a single clothes hanger with a hook and two shoulders, no text"
+ },
+ {
+  "id": "diskstall",
+  "namn": "Diskställ",
+  "kategori": "vardag",
+  "sokord": [
+   "diskställ",
+   "disk",
+   "torka",
+   "tallrik",
+   "kök"
+  ],
+  "subject": "a dish rack holding three upright plates and a cup, no text"
+ },
+ {
+  "id": "handfat",
+  "namn": "Handfat",
+  "kategori": "vardag",
+  "sokord": [
+   "handfat",
+   "tvättställ",
+   "badrum",
+   "kran",
+   "tvätta"
+  ],
+  "subject": "a white washbasin with a tap and a small drain, no text"
+ },
+ {
+  "id": "spegel",
+  "namn": "Spegel",
+  "kategori": "vardag",
+  "sokord": [
+   "spegel",
+   "titta",
+   "spegla",
+   "badrum",
+   "glas"
+  ],
+  "subject": "an oval wall mirror with a simple frame and a reflection line, no text"
+ },
+ {
+  "id": "dormatta",
+  "namn": "Dörrmatta",
+  "kategori": "vardag",
+  "sokord": [
+   "dörrmatta",
+   "matta",
+   "dörr",
+   "skor",
+   "entré"
+  ],
+  "subject": "a rectangular doormat with short stripes at a doorstep, no text"
+ },
+ {
+  "id": "garderob",
+  "namn": "Garderob",
+  "kategori": "vardag",
+  "sokord": [
+   "garderob",
+   "kläder",
+   "förvara",
+   "dörr",
+   "sovrum"
+  ],
+  "subject": "a tall wardrobe with two doors and round knobs, no text"
+ },
+ {
+  "id": "armbage",
+  "namn": "Armbåge",
+  "kategori": "kroppen",
+  "sokord": [
+   "armbåge",
+   "arm",
+   "led",
+   "böja",
+   "kropp"
+  ],
+  "subject": "a bent arm seen from the side with a pointed elbow, flat skin tone, no text"
+ },
+ {
+  "id": "revben",
+  "namn": "Revben",
+  "kategori": "kroppen",
+  "sokord": [
+   "revben",
+   "bröst",
+   "ben",
+   "skelett",
+   "kropp"
+  ],
+  "subject": "a single curved rib bone shown from the side, pale white, no text"
+ },
+ {
+  "id": "torktumlare",
+  "namn": "Torktumlare",
+  "kategori": "vardag",
+  "sokord": [
+   "torktumlare",
+   "torka",
+   "kläder",
+   "maskin",
+   "tvätt"
+  ],
+  "subject": "a tumble dryer with a round door and a control knob, white, no text"
+ },
+ {
+  "id": "stadvagn",
+  "namn": "Städvagn",
+  "kategori": "vardag",
+  "sokord": [
+   "städvagn",
+   "städa",
+   "kund",
+   "spray",
+   "redskap"
+  ],
+  "subject": "a cleaning trolley holding a spray bottle, brush and cloth, no text"
+ },
+ {
+  "id": "grasklippare",
+  "namn": "Gräsklippare",
+  "kategori": "vardag",
+  "sokord": [
+   "gräsklippare",
+   "gräs",
+   "klippa",
+   "maskin",
+   "trädgård"
+  ],
+  "subject": "a lawn mower with a rounded body, four wheels and a long handle, no text"
+ },
+ {
+  "id": "diskbank",
+  "namn": "Diskbänk",
+  "kategori": "vardag",
+  "sokord": [
+   "diskbänk",
+   "disk",
+   "vatten",
+   "kök",
+   "handfat"
+  ],
+  "subject": "a kitchen sink set into a counter with a tall tap and a drainer, no text"
+ }
+]
