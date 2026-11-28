@@ -11,7 +11,7 @@
    "rytm",
    "instrument"
   ],
-  "subject": "a single musical note with a rounded head and a flag, blue"
+  "subject": "a person standing and singing into a microphone, with two music notes beside them"
  },
  {
   "id": "bild",
@@ -25,7 +25,7 @@
    "konst",
    "teckna"
   ],
-  "subject": "an artist palette with three paint dots and one paintbrush"
+  "subject": "a child standing at an easel painting with a brush"
  },
  {
   "id": "svenska",
@@ -39,7 +39,7 @@
    "språk",
    "läsning"
   ],
-  "subject": "an open book with a few simple line marks on the pages"
+  "subject": "a person sitting and reading an open book"
  },
  {
   "id": "matematik",
@@ -53,7 +53,7 @@
    "siffror",
    "tal"
   ],
-  "subject": "a plus sign and an equals sign made of thick rounded bars, blue and green"
+  "subject": "a person at a desk holding a pencil over a sheet with a plus sign and an equals sign"
  },
  {
   "id": "engelska",
@@ -65,7 +65,7 @@
    "språk",
    "england"
   ],
-  "subject": "a speech bubble with a small star inside, blue"
+  "subject": "two people facing each other talking, with a speech bubble between them"
  },
  {
   "id": "no",
@@ -79,7 +79,7 @@
    "experiment",
    "science"
   ],
-  "subject": "a simple laboratory flask with green liquid and two bubbles"
+  "subject": "a person in safety goggles holding a laboratory flask with green liquid"
  },
  {
   "id": "so",
@@ -93,7 +93,7 @@
    "samhälle",
    "jordglob"
   ],
-  "subject": "a simple globe on a small stand, blue and green"
+  "subject": "a globe on a stand with a small flag beside it"
  },
  {
   "id": "idrott",
@@ -107,7 +107,7 @@
    "rörelse",
    "träna"
   ],
-  "subject": "a simple running stick figure with round head, green"
+  "subject": "a person running in sport clothes with a ball beside them"
  },
  {
   "id": "traslojd",
@@ -121,7 +121,7 @@
    "snickra",
    "hammare"
   ],
-  "subject": "a hammer and a small wooden plank, brown and grey"
+  "subject": "a person at a workbench hammering a nail into a wooden plank"
  },
  {
   "id": "syslojd",
@@ -136,7 +136,7 @@
    "nål",
    "tråd"
   ],
-  "subject": "a needle with a looping thread and a small button"
+  "subject": "a person sitting and sewing with a needle and thread into a piece of fabric"
  },
  {
   "id": "teknik",
@@ -149,7 +149,7 @@
    "teknologi",
    "kugghjul"
   ],
-  "subject": "two interlocking simple gears, grey and blue"
+  "subject": "two interlocking gears with a screwdriver beside them"
  },
  {
   "id": "hemkunskap",
@@ -162,7 +162,7 @@
    "kök",
    "baka"
   ],
-  "subject": "a cooking pot with a lid and two steam curls"
+  "subject": "a person wearing an apron stirring a pot on a stove"
  },
  {
   "id": "samling",
@@ -176,7 +176,7 @@
    "tillsammans",
    "grupp"
   ],
-  "subject": "three simple round-headed figures standing together in a small group"
+  "subject": "children sitting in a circle on the floor facing each other"
  },
  {
   "id": "rast",
@@ -190,7 +190,7 @@
    "ute",
    "friminut"
   ],
-  "subject": "a simple bouncing ball with two motion arcs, red"
+  "subject": "children playing on a school yard, one jumping with a ball"
  },
  {
   "id": "langrast",
@@ -203,7 +203,7 @@
    "lunchrast",
    "ute"
   ],
-  "subject": "a ball and a jump rope together, red and blue"
+  "subject": "children playing football on a school yard, with a clock above them"
  },
  {
   "id": "friluftsdag",
@@ -216,7 +216,7 @@
    "ute dag",
    "excursion"
   ],
-  "subject": "a simple pine tree and a small sun, green and yellow"
+  "subject": "a person walking in the forest with a backpack, a pine tree beside them"
  },
  {
   "id": "bibliotek",
@@ -229,7 +229,7 @@
    "library",
    "bokhylla"
   ],
-  "subject": "three upright books on a simple shelf"
+  "subject": "a person standing at a bookshelf taking down a book"
  },
  {
   "id": "dator",
@@ -242,7 +242,7 @@
    "digitalt",
    "it"
   ],
-  "subject": "a simple laptop computer, grey and blue screen"
+  "subject": "a person sitting at a desk typing on a laptop"
  },
  {
   "id": "lasa",
@@ -255,7 +255,7 @@
    "read",
    "läxa"
   ],
-  "subject": "an open book with a simple eye above it"
+  "subject": "a person sitting in a chair reading an open book"
  },
  {
   "id": "skriva",
@@ -268,7 +268,7 @@
    "write",
    "skriv"
   ],
-  "subject": "a pencil writing a simple wavy line on paper"
+  "subject": "a person sitting at a desk writing with a pencil on a sheet of paper"
  },
  {
   "id": "rita",
@@ -281,7 +281,7 @@
    "penna",
    "krita"
   ],
-  "subject": "a crayon drawing a simple house outline"
+  "subject": "a child standing at a table drawing a house on paper with a crayon"
  },
  {
   "id": "mala",
@@ -293,7 +293,7 @@
    "pensel",
    "färg"
   ],
-  "subject": "a paintbrush with a blue paint stroke"
+  "subject": "a person standing at an easel painting with a brush and a palette"
  },
  {
   "id": "klippa",
@@ -305,7 +305,7 @@
    "cut",
    "klipp"
   ],
-  "subject": "open scissors cutting a dashed line"
+  "subject": "a person cutting a sheet of paper with scissors along a dashed line"
  },
  {
   "id": "klistra",
@@ -317,7 +317,7 @@
    "glue",
    "paste"
   ],
-  "subject": "a glue stick with a small paper piece"
+  "subject": "a person gluing a piece of paper onto a sheet with a glue stick"
  },
  {
   "id": "sjunga",
@@ -331,7 +331,7 @@
    "musik",
    "röst"
   ],
-  "subject": "a simple microphone with two small music notes"
+  "subject": "a person standing with an open mouth singing, two music notes above"
  },
  {
   "id": "laxa",
@@ -344,7 +344,7 @@
    "läsa hemma",
    "uppgift"
   ],
-  "subject": "a small house and an open book together"
+  "subject": "a child sitting at a desk with an open book and a pencil, doing homework"
  },
  {
   "id": "prov",
@@ -357,7 +357,7 @@
    "quiz",
    "skrivning"
   ],
-  "subject": "a paper sheet with a big check mark and a pencil"
+  "subject": "a person sitting at a desk writing on a test paper with a pencil"
  },
  {
   "id": "vakna",
@@ -370,7 +370,7 @@
    "upp",
    "vaknar"
   ],
-  "subject": "a simple alarm clock ringing with two small arcs, yellow"
+  "subject": "a person sitting up in bed stretching, an alarm clock ringing on the bedside table"
  },
  {
   "id": "frukost",
@@ -383,7 +383,7 @@
    "äta morgon",
    "flingor"
   ],
-  "subject": "a bowl with a spoon and a small sun above"
+  "subject": "a person sitting at a table eating cereal from a bowl, a glass of milk beside"
  },
  {
   "id": "lunch",
@@ -396,7 +396,7 @@
    "mat",
    "lunchlåda"
   ],
-  "subject": "a plate with a fork and knife on each side"
+  "subject": "a person sitting at a table with a plate of food, a fork and a knife"
  },
  {
   "id": "middag",
@@ -408,7 +408,7 @@
    "kvällsmat",
    "äta kväll"
   ],
-  "subject": "a plate with food and a small moon above"
+  "subject": "a person sitting at a table eating from a plate, a dark window behind"
  },
  {
   "id": "mellanmal",
@@ -420,7 +420,7 @@
    "fruktstund",
    "äta mellan"
   ],
-  "subject": "an apple and a small cup together"
+  "subject": "a child holding an apple in one hand and a small cup in the other"
  },
  {
   "id": "ata",
@@ -433,7 +433,7 @@
    "måltid",
    "tugga"
   ],
-  "subject": "a simple open mouth with a fork approaching, or a fork and spoon crossed"
+  "subject": "a person sitting at a table lifting a spoon to their mouth over a plate"
  },
  {
   "id": "dricka",
@@ -446,7 +446,7 @@
    "saft",
    "dryck"
   ],
-  "subject": "a simple cup with a straw and a small water drop"
+  "subject": "a person holding a glass of water to their mouth"
  },
  {
   "id": "borsta_tander",
@@ -459,7 +459,7 @@
    "tandhygien",
    "brush teeth"
   ],
-  "subject": "a toothbrush with a small tooth and sparkle"
+  "subject": "a person brushing their teeth with a toothbrush, foam around the mouth"
  },
  {
   "id": "tvatta_hander",
@@ -473,7 +473,7 @@
    "tvål",
    "händer"
   ],
-  "subject": "two simple hands under a water drop with soap bubbles"
+  "subject": "a person washing their hands under a running tap, soap bubbles around"
  },
  {
   "id": "tvatta_ansiktet",
@@ -485,7 +485,7 @@
    "hygien",
    "tvätt"
   ],
-  "subject": "a simple round face with water drops and a small cloth"
+  "subject": "a person washing their face at a sink, water drops around"
  },
  {
   "id": "dusch",
@@ -498,7 +498,7 @@
    "bada",
    "duscha"
   ],
-  "subject": "a shower head with three water drops"
+  "subject": "a person standing under a shower with water streams falling from above"
  },
  {
   "id": "bada",
@@ -511,7 +511,7 @@
    "bath",
    "tvätta"
   ],
-  "subject": "a simple bathtub with bubbles"
+  "subject": "a person sitting in a bathtub full of bubbles"
  },
  {
   "id": "toalett",
@@ -525,7 +525,7 @@
    "bajsa",
    "toalettbesök"
   ],
-  "subject": "a simple toilet bowl, white and grey"
+  "subject": "a toilet seen from the side, white, with a raised lid"
  },
  {
   "id": "kla_pa",
@@ -538,7 +538,7 @@
    "på med kläder",
    "dress"
   ],
-  "subject": "a simple t-shirt with an upward arrow"
+  "subject": "a person pulling a t-shirt over their head"
  },
  {
   "id": "kla_av",
@@ -550,7 +550,7 @@
    "av med kläder",
    "undress"
   ],
-  "subject": "a simple t-shirt with a downward arrow"
+  "subject": "a person taking off a jacket, one arm out of the sleeve"
  },
  {
   "id": "jacka",
@@ -563,7 +563,7 @@
    "jacka på",
    "rock"
   ],
-  "subject": "a simple winter jacket with a zipper, blue"
+  "subject": "a winter jacket seen from the front with a zipper and a hood"
  },
  {
   "id": "skor",
@@ -576,7 +576,7 @@
    "skor på",
    "fötter"
   ],
-  "subject": "a pair of simple shoes, red"
+  "subject": "a pair of shoes seen from the side, one behind the other"
  },
  {
   "id": "ryggsack",
@@ -589,7 +589,7 @@
    "skolväska",
    "bag"
   ],
-  "subject": "a simple backpack with two straps, green"
+  "subject": "a backpack seen from the front with two shoulder straps and a front pocket"
  },
  {
   "id": "packa",
@@ -601,7 +601,7 @@
    "ryggsäck",
    "förbereda"
   ],
-  "subject": "an open backpack with a book going into it"
+  "subject": "a person putting a book into an open backpack"
  },
  {
   "id": "sova",
@@ -615,7 +615,7 @@
    "säng",
    "lägga sig"
   ],
-  "subject": "a simple bed with a pillow and a small moon"
+  "subject": "a person lying in bed under a blanket with closed eyes, a small moon above"
  },
  {
   "id": "vila",
@@ -628,7 +628,7 @@
    "lugn stund",
    "återhämtning"
   ],
-  "subject": "a simple reclining figure with closed eyes and a small leaf"
+  "subject": "a person lying on a sofa with their eyes closed"
  },
  {
   "id": "paus",
@@ -642,7 +642,7 @@
    "vila",
    "timeout"
   ],
-  "subject": "a pause sign: two thick rounded vertical bars, blue"
+  "subject": "two thick rounded vertical bars side by side, blue"
  },
  {
   "id": "laga_mat",
@@ -655,7 +655,7 @@
    "laga",
    "kök"
   ],
-  "subject": "a frying pan with a simple egg and steam"
+  "subject": "a person standing at a stove stirring a frying pan with a spatula"
  },
  {
   "id": "baka",
@@ -668,7 +668,7 @@
    "deg",
    "kaka"
   ],
-  "subject": "a simple loaf of bread and a rolling pin"
+  "subject": "a person kneading dough on a table, a rolling pin beside"
  },
  {
   "id": "diska",
@@ -680,7 +680,7 @@
    "dishes",
    "tvätta tallrikar"
   ],
-  "subject": "a plate with a sponge and bubbles"
+  "subject": "a person washing a plate in a sink with a sponge and bubbles"
  },
  {
   "id": "stada",
@@ -693,7 +693,7 @@
    "sopa",
    "städ"
   ],
-  "subject": "a simple broom with two dust specks"
+  "subject": "a person sweeping the floor with a broom"
  },
  {
   "id": "plocka_undan",
@@ -706,7 +706,7 @@
    "ordning",
    "städa undan"
   ],
-  "subject": "a simple box with a toy block going into it and a down arrow"
+  "subject": "a person putting a toy block into a box"
  },
  {
   "id": "borsta_haret",
@@ -719,7 +719,7 @@
    "borste",
    "hair"
   ],
-  "subject": "a simple hairbrush with a few hair strands"
+  "subject": "a person brushing their hair with a hairbrush"
  },
  {
   "id": "vanta",
@@ -732,7 +732,7 @@
    "dröj",
    "stanna kvar"
   ],
-  "subject": "a simple hourglass with sand, yellow and blue"
+  "subject": "a person standing with a clock beside them, arms at their sides"
  },
  {
   "id": "tyst",
@@ -746,7 +746,7 @@
    "hysch",
    "finger på läpparna"
   ],
-  "subject": "a simple face with one finger over the lips, shushing"
+  "subject": "a person holding one finger to their lips, shushing"
  },
  {
   "id": "lyssna",
@@ -759,7 +759,7 @@
    "öron",
    "uppmärksam"
   ],
-  "subject": "a simple ear with two small sound arcs"
+  "subject": "a person leaning forward with a hand behind their ear"
  },
  {
   "id": "titta",
@@ -772,7 +772,7 @@
    "ögon",
    "kolla"
   ],
-  "subject": "a simple open eye with a small sparkle"
+  "subject": "a person looking through binoculars"
  },
  {
   "id": "racka_upp",
@@ -785,7 +785,7 @@
    "raise hand",
    "fråga"
   ],
-  "subject": "a simple figure with one arm raised high"
+  "subject": "a person standing with one arm raised high, hand open"
  },
  {
   "id": "klappa_hander",
@@ -798,7 +798,7 @@
    "clap",
    "händer"
   ],
-  "subject": "two simple open hands facing each other with palms together in a clap, front view, very simple"
+  "subject": "a person clapping their hands, small motion lines beside"
  },
  {
   "id": "sitt_ner",
@@ -811,7 +811,7 @@
    "sitt",
    "stol"
   ],
-  "subject": "a simple figure sitting on a chair, with a down arrow"
+  "subject": "a person sitting down on a chair"
  },
  {
   "id": "sta_upp",
@@ -824,7 +824,7 @@
    "res dig",
    "upp"
   ],
-  "subject": "a simple standing figure with an up arrow"
+  "subject": "a person standing upright beside a chair"
  },
  {
   "id": "koa",
@@ -838,7 +838,7 @@
    "stå i kö",
    "rad"
   ],
-  "subject": "three simple figures standing in a line one after another"
+  "subject": "three people standing in a line behind each other, seen from the side"
  },
  {
   "id": "dela_med_sig",
@@ -851,7 +851,7 @@
    "ge",
    " dela"
   ],
-  "subject": "two simple hands, one passing a round red apple to the other, front view, very simple"
+  "subject": "a person handing an apple to another person"
  },
  {
   "id": "hjalpa",
@@ -864,7 +864,7 @@
    "stötta",
    "assist"
   ],
-  "subject": "two simple hands, one lifting the other up"
+  "subject": "a person helping another person up from the ground by the hand"
  },
  {
   "id": "fraga",
@@ -877,7 +877,7 @@
    "fundera",
    "?"
   ],
-  "subject": "a speech bubble with a big question mark inside"
+  "subject": "a person raising one hand, a speech bubble with a question mark beside"
  },
  {
   "id": "hamta",
@@ -890,7 +890,7 @@
    "ta",
    "hämta något"
   ],
-  "subject": "a simple hand reaching toward a small box with an arrow"
+  "subject": "a person walking and carrying a box"
  },
  {
   "id": "lamna",
@@ -903,7 +903,7 @@
    "lämna in",
    "drop off"
   ],
-  "subject": "a simple hand placing a paper into a tray with a down arrow"
+  "subject": "a person handing a sheet of paper to another person"
  },
  {
   "id": "oppna",
@@ -915,7 +915,7 @@
    "öppna dörren",
    "öppna boken"
   ],
-  "subject": "a simple door opening with a curved arrow"
+  "subject": "a person opening a door with their hand on the handle"
  },
  {
   "id": "stang",
@@ -927,7 +927,7 @@
    "stänga",
    "stäng dörren"
   ],
-  "subject": "a simple closed door with a small latch"
+  "subject": "a person closing a door, hand on the handle, the door shut"
  },
  {
   "id": "borja",
@@ -940,7 +940,7 @@
    "begin",
    "kör igång"
   ],
-  "subject": "a simple green play button: one rounded triangle pointing right, centered, no text"
+  "subject": "a person starting to run, a green arrow in front of them"
  },
  {
   "id": "klar",
@@ -954,7 +954,7 @@
    "finished",
    "klart"
   ],
-  "subject": "a big green check mark inside a rounded square"
+  "subject": "a person standing with both arms raised, a green check mark above"
  },
  {
   "id": "forst_sedan",
@@ -968,7 +968,7 @@
    "ordning",
    "sekvens"
   ],
-  "subject": "two rounded squares left and right connected by a thick arrow, left blue right green"
+  "subject": "two people walking one behind the other, an arrow between them"
  },
  {
   "id": "ga",
@@ -980,7 +980,7 @@
    "gående",
    "promenad"
   ],
-  "subject": "a simple walking stick figure with round head"
+  "subject": "a person walking with one foot in front of the other, seen from the side"
  },
  {
   "id": "spring",
@@ -992,7 +992,7 @@
    "spring",
    "jogga"
   ],
-  "subject": "a simple running stick figure with motion lines"
+  "subject": "a person running with bent arms and motion lines behind"
  },
  {
   "id": "stanna",
@@ -1005,7 +1005,7 @@
    "halt",
    "stå still"
   ],
-  "subject": "a simple stop hand, palm forward, red"
+  "subject": "a person standing still with one hand raised, palm forward"
  },
  {
   "id": "vinka",
@@ -1018,7 +1018,7 @@
    "hejdå",
    "hälsa"
   ],
-  "subject": "a simple open hand waving with two small arcs"
+  "subject": "a person waving with one hand raised, small motion arcs beside"
  },
  {
   "id": "kram",
@@ -1031,7 +1031,7 @@
    "hugga",
    "närhet"
   ],
-  "subject": "two simple figures hugging"
+  "subject": "two people hugging each other"
  },
  {
   "id": "glad",
@@ -1045,7 +1045,7 @@
    "nöjd",
    "lycklig"
   ],
-  "subject": "a simple round smiling face with dot eyes and a big upward smile, yellow"
+  "subject": "a round face with dot eyes and a big upward smile, yellow"
  },
  {
   "id": "ledsen",
@@ -1059,7 +1059,7 @@
    "olycklig",
    "nedstämd"
   ],
-  "subject": "a simple round face with a downward mouth and one tear, blue"
+  "subject": "a round face with a downward mouth and one tear, blue"
  },
  {
   "id": "arg",
@@ -1072,7 +1072,7 @@
    "mad",
    "förbannad"
   ],
-  "subject": "a simple round face with angled eyebrows and a frown, red"
+  "subject": "a round face with angled eyebrows and a frown, red"
  },
  {
   "id": "radd",
@@ -1086,7 +1086,7 @@
    "ångest",
    "nervös"
   ],
-  "subject": "a simple round face with wide eyes and a small open mouth, pale blue"
+  "subject": "a round face with wide eyes and a small open mouth, pale blue"
  },
  {
   "id": "trott",
@@ -1099,7 +1099,7 @@
    "orkeslös",
    "sova"
   ],
-  "subject": "a simple round face with closed droopy eyes and a small yawn, grey"
+  "subject": "a round face with closed droopy eyes and a small yawn, grey"
  },
  {
   "id": "hungrig",
@@ -1112,7 +1112,7 @@
    "mage",
    "hunger"
   ],
-  "subject": "a simple round face with a small fork and spoon beside it"
+  "subject": "a round face with a fork and a spoon beside it"
  },
  {
   "id": "torstig",
@@ -1125,7 +1125,7 @@
    "vatten",
    "törst"
   ],
-  "subject": "a simple round face with a water drop beside it"
+  "subject": "a round face with a water drop beside it"
  },
  {
   "id": "lugn",
@@ -1138,7 +1138,7 @@
    "avslappad",
    "frid"
   ],
-  "subject": "a simple round face with closed peaceful eyes and a soft smile, green"
+  "subject": "a round face with closed peaceful eyes and a soft smile, green"
  },
  {
   "id": "stressad",
@@ -1152,7 +1152,7 @@
    "mycket",
    "jäktig"
   ],
-  "subject": "a simple round face with swirl eyes and small sweat drops"
+  "subject": "a round face with swirl eyes and small sweat drops"
  },
  {
   "id": "stolt",
@@ -1165,7 +1165,7 @@
    "bra jobbat",
    "prestation"
   ],
-  "subject": "a simple round face with a big smile and a small star above"
+  "subject": "a round face with a big smile and a small star above"
  },
  {
   "id": "ont",
@@ -1179,7 +1179,7 @@
    "värk",
    "illa"
   ],
-  "subject": "a simple round face with a grimace and a small lightning bolt near the cheek"
+  "subject": "a round face with a grimace and a small lightning bolt near the cheek"
  },
  {
   "id": "sjuk",
@@ -1193,7 +1193,7 @@
    "förkyld",
    "krasslig"
   ],
-  "subject": "a simple round face with a thermometer and a small red cross"
+  "subject": "a round face with a thermometer and a small red cross"
  },
  {
   "id": "karlek",
@@ -1207,7 +1207,7 @@
    "kär",
    "fin"
   ],
-  "subject": "a simple red heart with a soft highlight"
+  "subject": "a red heart with a soft highlight"
  },
  {
   "id": "forvanad",
@@ -1220,7 +1220,7 @@
    "overraskad",
    "häpen"
   ],
-  "subject": "a simple round face with wide round eyes and a small o mouth"
+  "subject": "a round face with wide round eyes and a small round mouth"
  },
  {
   "id": "larare",
@@ -1234,7 +1234,7 @@
    "teacher",
    "magister"
   ],
-  "subject": "a friendly adult figure standing and holding a book in front, front view, very simple"
+  "subject": "an adult person standing and holding an open book in one hand, pointing at a board with the other"
  },
  {
   "id": "elev",
@@ -1248,7 +1248,7 @@
    "flicka",
    "pupil"
   ],
-  "subject": "a simple child figure with a small backpack"
+  "subject": "a child standing with a backpack on their back"
  },
  {
   "id": "kompis",
@@ -1261,7 +1261,7 @@
    "kamrat",
    "polare"
   ],
-  "subject": "two simple child figures standing side by side holding hands"
+  "subject": "two children standing side by side with an arm around each other"
  },
  {
   "id": "mamma",
@@ -1274,7 +1274,7 @@
    "morsa",
    "förälder"
   ],
-  "subject": "a simple adult figure with a small heart, warm color"
+  "subject": "an adult person standing with a child beside them, holding the child's hand"
  },
  {
   "id": "pappa",
@@ -1287,7 +1287,7 @@
    "farsa",
    "förälder"
   ],
-  "subject": "a simple adult figure with a small star, blue"
+  "subject": "a tall adult person carrying a child on their shoulders"
  },
  {
   "id": "syskon",
@@ -1301,7 +1301,7 @@
    "storebror",
    "lillasyster"
   ],
-  "subject": "two simple child figures, one taller one shorter"
+  "subject": "two children of different heights standing side by side"
  },
  {
   "id": "mormor",
@@ -1314,7 +1314,7 @@
    "gammal",
    "morförälder"
   ],
-  "subject": "a simple elderly figure with round glasses and a bun"
+  "subject": "an elderly person standing with grey hair in a bun and round glasses"
  },
  {
   "id": "morfar",
@@ -1327,7 +1327,7 @@
    "gammal",
    "farförälder"
   ],
-  "subject": "a simple elderly figure with round glasses and a cap"
+  "subject": "an elderly person standing with grey hair, a cap and a walking stick"
  },
  {
   "id": "assistent",
@@ -1341,7 +1341,7 @@
    "resurs",
    "helper"
   ],
-  "subject": "a simple adult figure with a helping hand extended"
+  "subject": "a person standing and holding out a helping hand to another person"
  },
  {
   "id": "lakare",
@@ -1354,7 +1354,7 @@
    "vård",
    "läkarmottagning"
   ],
-  "subject": "a simple figure in a white coat with a small red cross"
+  "subject": "a person in a white coat with a stethoscope around the neck"
  },
  {
   "id": "tandlakare",
@@ -1366,7 +1366,7 @@
    "tand",
    "tandvård"
   ],
-  "subject": "a simple figure with a big tooth and a small mirror tool"
+  "subject": "a person in a white coat holding a small mirror tool beside a large tooth"
  },
  {
   "id": "busschafor",
@@ -1379,7 +1379,7 @@
    "buss",
    "förare"
   ],
-  "subject": "a simple figure holding a steering wheel"
+  "subject": "a person sitting at a steering wheel in a bus"
  },
  {
   "id": "kock",
@@ -1392,7 +1392,7 @@
    "matpersonal",
    "lunchpersonal"
   ],
-  "subject": "a simple figure with a chef hat and a spoon"
+  "subject": "a person wearing a chef's hat and an apron, holding a ladle over a pot"
  },
  {
   "id": "familj",
@@ -1405,7 +1405,7 @@
    "barn",
    "hemma"
   ],
-  "subject": "two adult figures and one child figure together"
+  "subject": "two adults and two children standing together holding hands"
  },
  {
   "id": "bebis",
@@ -1418,7 +1418,7 @@
    "liten",
    "bebisar"
   ],
-  "subject": "a simple swaddled baby with a round head"
+  "subject": "a baby lying on its back with arms and legs up, in a nappy"
  },
  {
   "id": "klassrum",
@@ -1431,7 +1431,7 @@
    "lektionssal",
    "rum"
   ],
-  "subject": "a simple desk and chair with a small board behind"
+  "subject": "a classroom with a board at the front, desks and chairs in rows"
  },
  {
   "id": "matsal",
@@ -1444,7 +1444,7 @@
    "lunchrum",
    "äta"
   ],
-  "subject": "a simple table with two chairs and a plate"
+  "subject": "a dining hall with long tables, benches and trays of food"
  },
  {
   "id": "gymnastiksal",
@@ -1457,7 +1457,7 @@
    "sporthall",
    "gym"
   ],
-  "subject": "a simple basketball hoop and a ball"
+  "subject": "a gym hall with a basketball hoop, a ball and wall bars"
  },
  {
   "id": "skolgard",
@@ -1471,7 +1471,7 @@
    "playground",
    "skola ute"
   ],
-  "subject": "a simple swing set and a small tree"
+  "subject": "a school yard with a swing set, a slide and a tree"
  },
  {
   "id": "hem",
@@ -1484,7 +1484,7 @@
    "bostad",
    "hemma"
   ],
-  "subject": "a simple house with a heart on the door, warm color"
+  "subject": "a house seen from the front with a door, two windows and a chimney"
  },
  {
   "id": "kok",
@@ -1496,7 +1496,7 @@
    "matrum",
    "laga mat"
   ],
-  "subject": "a simple kitchen stove seen from the front: a square body, four round knobs, one pot on top, very simple"
+  "subject": "a kitchen seen from the front with a stove, a pot and a sink"
  },
  {
   "id": "sovrum",
@@ -1509,7 +1509,7 @@
    "sova",
    "rum"
   ],
-  "subject": "a simple bed with a lamp beside it"
+  "subject": "a bedroom with a bed, a bedside lamp and a window"
  },
  {
   "id": "badrum",
@@ -1522,7 +1522,7 @@
    "dusch",
    "rum"
   ],
-  "subject": "a simple sink with a mirror and a towel"
+  "subject": "a bathroom with a sink, a mirror and a towel on a rail"
  },
  {
   "id": "affar",
@@ -1536,7 +1536,7 @@
    "handla",
    "store"
   ],
-  "subject": "a simple shopping bag and a small storefront awning"
+  "subject": "a shop seen from the front with an awning, a door and a shopping basket"
  },
  {
   "id": "lekplats",
@@ -1549,7 +1549,7 @@
    "rutschkana",
    "lek"
   ],
-  "subject": "a simple slide and a swing"
+  "subject": "a playground with a slide, a swing and a sandbox"
  },
  {
   "id": "skog",
@@ -1563,7 +1563,7 @@
    "ute",
    "skogspromenad"
   ],
-  "subject": "two simple pine trees and a small mushroom"
+  "subject": "a forest with three pine trees and a small mushroom"
  },
  {
   "id": "simhall",
@@ -1576,7 +1576,7 @@
    "badhus",
    "swimming"
   ],
-  "subject": "a simple swimming figure with two wave lines"
+  "subject": "an indoor pool with a ladder and a person swimming"
  },
  {
   "id": "sjukhus",
@@ -1589,7 +1589,7 @@
    "akut",
    "klinik"
   ],
-  "subject": "a simple building with a red cross"
+  "subject": "a white hospital with a red cross and an ambulance in front"
  },
  {
   "id": "buss",
@@ -1602,7 +1602,7 @@
    "åka buss",
    "transport"
   ],
-  "subject": "a simple bus with two windows and wheels, yellow"
+  "subject": "a yellow bus seen from the side with windows, a door and two wheels"
  },
  {
   "id": "bil",
@@ -1615,7 +1615,7 @@
    "skjuts",
    "transport"
   ],
-  "subject": "a simple car with two wheels, blue"
+  "subject": "a blue car seen from the side with two wheels and a window"
  },
  {
   "id": "tag",
@@ -1628,7 +1628,7 @@
    "åka tåg",
    "järnväg"
   ],
-  "subject": "a simple train engine with a wheel and a smoke curl"
+  "subject": "a train seen from the side with an engine and two carriages on rails"
  },
  {
   "id": "smorgas",
@@ -1642,7 +1642,7 @@
    "ost",
    "smör"
   ],
-  "subject": "a simple triangular sandwich with a filling line"
+  "subject": "a rectangular slice of bread with cheese and cucumber, seen at an angle from above"
  },
  {
   "id": "mjolk",
@@ -1655,7 +1655,7 @@
    "dricka",
    "mjölkglas"
   ],
-  "subject": "a simple milk carton and a glass"
+  "subject": "a milk carton beside a glass of milk"
  },
  {
   "id": "vatten",
@@ -1668,7 +1668,7 @@
    "dricka",
    "vattenglas"
   ],
-  "subject": "a simple glass of water with a drop"
+  "subject": "a glass of water with a water drop beside it"
  },
  {
   "id": "juice",
@@ -1681,7 +1681,7 @@
    "apelsinjuice",
    "dricka"
   ],
-  "subject": "a simple juice box with a straw, orange"
+  "subject": "a juice carton with a straw beside a glass of orange juice"
  },
  {
   "id": "apple",
@@ -1695,7 +1695,7 @@
    "grönt äpple",
    "rött äpple"
   ],
-  "subject": "a simple apple with a leaf and stem, red"
+  "subject": "a red apple with a stem and one leaf, seen from the side"
  },
  {
   "id": "banan",
@@ -1707,7 +1707,7 @@
    "frukt",
    "fruit"
   ],
-  "subject": "a simple curved banana, yellow"
+  "subject": "a curved yellow banana, seen from the side"
  },
  {
   "id": "apelsin",
@@ -1720,7 +1720,7 @@
    "citrus",
    "fruit"
   ],
-  "subject": "a simple orange with a leaf and a segment line"
+  "subject": "a whole orange with a leaf, seen from the side"
  },
  {
   "id": "morot",
@@ -1733,7 +1733,7 @@
    "vegetable",
    "rotfrukt"
   ],
-  "subject": "a simple carrot with green top, orange"
+  "subject": "a carrot with a green top, seen from the side"
  },
  {
   "id": "gurka",
@@ -1745,7 +1745,7 @@
    "grönsak",
    "vegetable"
   ],
-  "subject": "a simple cucumber with a sliced round, green"
+  "subject": "a whole cucumber with one round slice beside it"
  },
  {
   "id": "tomat",
@@ -1757,7 +1757,7 @@
    "grönsak",
    "vegetable"
   ],
-  "subject": "a simple tomato with a green top, red"
+  "subject": "a round tomato with a green stalk on top"
  },
  {
   "id": "potatis",
@@ -1770,7 +1770,7 @@
    "rotfrukt",
    "potatismos"
   ],
-  "subject": "a simple potato with two dots, brown"
+  "subject": "an oval potato with a few small dents, seen from the side"
  },
  {
   "id": "ris",
@@ -1783,7 +1783,7 @@
    "gryn",
    "risgryn"
   ],
-  "subject": "a simple bowl of rice with a few grain marks"
+  "subject": "a bowl of rice with a few grain marks on top"
  },
  {
   "id": "pasta",
@@ -1796,7 +1796,7 @@
    "mat",
    "noodles"
   ],
-  "subject": "a simple plate of spaghetti with a fork twirl"
+  "subject": "a plate of spaghetti with a fork twirling the strands"
  },
  {
   "id": "pannkakor",
@@ -1809,7 +1809,7 @@
    "mat",
    "plättar"
   ],
-  "subject": "a stack of two simple pancakes with a berry on top"
+  "subject": "a stack of three pancakes with a berry on top"
  },
  {
   "id": "soppa",
@@ -1822,7 +1822,7 @@
    "varm mat",
    "skål"
   ],
-  "subject": "a simple bowl of soup with steam and a spoon"
+  "subject": "a bowl of soup with steam and a spoon"
  },
  {
   "id": "fisk",
@@ -1836,7 +1836,7 @@
    "lax",
    "torsk"
   ],
-  "subject": "a simple cooked fish fillet on a plate with a lemon slice"
+  "subject": "a cooked fish fillet on a plate with a lemon slice"
  },
  {
   "id": "kyckling",
@@ -1849,7 +1849,7 @@
    "fågel",
    "kycklingklubba"
   ],
-  "subject": "a simple chicken drumstick, brown"
+  "subject": "a chicken drumstick with the bone at one end"
  },
  {
   "id": "agg",
@@ -1863,7 +1863,7 @@
    "kokt ägg",
    "stekt ägg"
   ],
-  "subject": "a simple fried egg with a yellow yolk"
+  "subject": "a fried egg seen from above with a yellow yolk"
  },
  {
   "id": "korv",
@@ -1876,7 +1876,7 @@
    "varmkorv",
    "korv med bröd"
   ],
-  "subject": "a simple sausage in a bun with a mustard zigzag"
+  "subject": "a sausage in a bun with a mustard zigzag on top"
  },
  {
   "id": "pizza",
@@ -1888,7 +1888,7 @@
    "pizzaslice",
    "ost"
   ],
-  "subject": "a simple pizza slice with three round toppings"
+  "subject": "a triangular pizza slice with three round toppings"
  },
  {
   "id": "glass",
@@ -1901,7 +1901,7 @@
    "efterrätt",
    "glasspinne"
   ],
-  "subject": "a simple ice cream cone with one scoop, pink"
+  "subject": "an ice cream cone with one scoop and a flake"
  },
  {
   "id": "kaka",
@@ -1915,7 +1915,7 @@
    "bakelse",
    "chokladkaka"
   ],
-  "subject": "a simple round cookie with three chocolate dots"
+  "subject": "a round cookie with three chocolate dots"
  },
  {
   "id": "bulle",
@@ -1928,7 +1928,7 @@
    "fika",
    "bröd"
   ],
-  "subject": "a simple cinnamon bun spiral, brown"
+  "subject": "a cinnamon bun with a spiral, seen from above"
  },
  {
   "id": "flingor",
@@ -1941,7 +1941,7 @@
    "müsli",
    "cornflakes"
   ],
-  "subject": "a simple bowl of cereal with a spoon and a splash"
+  "subject": "a bowl of cereal with a spoon and a splash of milk"
  },
  {
   "id": "grot",
@@ -1954,7 +1954,7 @@
    "havregryn",
    "grötfrukost"
   ],
-  "subject": "a simple bowl of porridge with steam and a spoon"
+  "subject": "a bowl of porridge with steam and a spoon"
  },
  {
   "id": "yoghurt",
@@ -1967,7 +1967,7 @@
    "frukost",
    "mejeri"
   ],
-  "subject": "a simple yogurt cup with a spoon and a berry"
+  "subject": "a yogurt cup with a spoon and a berry beside it"
  },
  {
   "id": "kottbullar",
@@ -1980,7 +1980,7 @@
    "kött",
    "bullar"
   ],
-  "subject": "three simple meatballs on a plate with a small flag pick"
+  "subject": "three meatballs on a plate with a small flag pick"
  },
  {
   "id": "tacos",
@@ -1993,7 +1993,7 @@
    "fredagsmys",
    "mexikanskt"
   ],
-  "subject": "a simple taco with filling, yellow shell"
+  "subject": "a folded taco shell with filling, seen from the side"
  },
  {
   "id": "ost",
@@ -2006,7 +2006,7 @@
    "smörgås",
    "ostskiva"
   ],
-  "subject": "a simple cheese wedge with two holes, yellow"
+  "subject": "a wedge of cheese with two round holes"
  },
  {
   "id": "brod",
@@ -2019,7 +2019,7 @@
    "mat",
    "brödiskiva"
   ],
-  "subject": "a simple loaf of bread with two slice lines"
+  "subject": "a loaf of bread with two slice lines"
  },
  {
   "id": "saft",
@@ -2032,7 +2032,7 @@
    "dricka",
    "blåbärssaft"
   ],
-  "subject": "a simple pitcher of red saft and a small glass"
+  "subject": "a pitcher of red cordial beside a small glass"
  },
  {
   "id": "jordgubbar",
@@ -2045,7 +2045,7 @@
    "frukt",
    "bär"
   ],
-  "subject": "a simple strawberry with seeds and a green top, red"
+  "subject": "a strawberry with seeds and a green top"
  },
  {
   "id": "vindruvor",
@@ -2058,7 +2058,7 @@
    "frukt",
    "bär"
   ],
-  "subject": "a simple bunch of grapes with a leaf, purple"
+  "subject": "a bunch of grapes with a leaf and a stem"
  },
  {
   "id": "paron",
@@ -2070,7 +2070,7 @@
    "frukt",
    "fruit"
   ],
-  "subject": "a simple pear with a stem and leaf, green"
+  "subject": "a pear with a stem and a leaf, seen from the side"
  },
  {
   "id": "sallad",
@@ -2083,7 +2083,7 @@
    "mat",
    "nyttig"
   ],
-  "subject": "a simple bowl of salad leaves with a tomato slice"
+  "subject": "a bowl of salad leaves with a tomato slice"
  },
  {
   "id": "bok",
@@ -2096,7 +2096,7 @@
    "bokpärm",
    "lärobok"
   ],
-  "subject": "a simple closed book with a bookmark, blue"
+  "subject": "a closed book with a bookmark, seen at an angle"
  },
  {
   "id": "penna",
@@ -2109,7 +2109,7 @@
    "skriva",
    "pen"
   ],
-  "subject": "a simple pencil with an eraser tip, yellow"
+  "subject": "a pencil with an eraser tip, seen from the side"
  },
  {
   "id": "suddgummi",
@@ -2122,7 +2122,7 @@
    "gummi",
    "radera"
   ],
-  "subject": "a simple eraser with a small crumb, pink"
+  "subject": "a rectangular eraser with a small crumb beside it"
  },
  {
   "id": "sax",
@@ -2134,7 +2134,7 @@
    "klippa",
    "klippverktyg"
   ],
-  "subject": "a simple pair of scissors, red handles"
+  "subject": "a pair of scissors with red handles, seen from above"
  },
  {
   "id": "lim",
@@ -2147,7 +2147,7 @@
    "klistra",
    "limpa"
   ],
-  "subject": "a simple glue stick with cap, purple"
+  "subject": "a glue stick with the cap on, seen from the side"
  },
  {
   "id": "fargpennor",
@@ -2161,7 +2161,7 @@
    "rita",
    "crayons"
   ],
-  "subject": "three simple crayons in red, blue and green"
+  "subject": "three crayons in red, blue and green standing side by side"
  },
  {
   "id": "pensel",
@@ -2364,7 +2364,7 @@
    "skydd",
    "säkerhet"
   ],
-  "subject": "a simple bike helmet with a strap, green"
+  "subject": "a bicycle helmet seen from the side, with straps"
  },
  {
   "id": "gitarr",
@@ -2377,7 +2377,7 @@
    "musik",
    "spela"
   ],
-  "subject": "a simple acoustic guitar, brown"
+  "subject": "an acoustic guitar seen from the front, with strings and a sound hole"
  },
  {
   "id": "piano",
@@ -2391,7 +2391,7 @@
    "spela",
    "tangenter"
   ],
-  "subject": "a simple piano keyboard with a few black keys"
+  "subject": "a piano seen from the front with black and white keys"
  },
  {
   "id": "trummor",
@@ -2405,7 +2405,7 @@
    "trumma",
    "slagverk"
   ],
-  "subject": "a simple drum with two drumsticks"
+  "subject": "a drum with two drumsticks crossed above it"
  },
  {
   "id": "hammare",
@@ -2418,7 +2418,7 @@
    "slöjd",
    "spika"
   ],
-  "subject": "a simple hammer with a wooden handle"
+  "subject": "a hammer with a wooden handle, seen from the side"
  },
  {
   "id": "sag",
@@ -2432,7 +2432,7 @@
    "såga",
    "trä"
   ],
-  "subject": "a simple hand saw with teeth"
+  "subject": "a hand saw with a wooden handle and saw teeth"
  },
  {
   "id": "symaskin",
@@ -2445,7 +2445,7 @@
    "slöjd",
    "textil"
   ],
-  "subject": "a simple sewing machine silhouette"
+  "subject": "a sewing machine seen from the side with a needle and thread"
  },
  {
   "id": "lera",
@@ -2459,7 +2459,7 @@
    "modellera",
    "keramik"
   ],
-  "subject": "a simple lump of clay being shaped by two hands"
+  "subject": "a child sitting at a table shaping a lump of clay"
  },
  {
   "id": "pussel",
@@ -2472,7 +2472,7 @@
    "lega",
    "problem"
   ],
-  "subject": "two simple interlocking puzzle pieces, blue and green"
+  "subject": "four puzzle pieces fitting together, with clear knobs"
  },
  {
   "id": "lego",
@@ -2486,7 +2486,7 @@
    "blocks",
    "konstruktion"
   ],
-  "subject": "three simple stacked building blocks with studs, red blue yellow"
+  "subject": "three stacked building bricks with studs, red blue yellow"
  },
  {
   "id": "klossar",
@@ -2499,7 +2499,7 @@
    "träklossar",
    "stapla"
   ],
-  "subject": "a simple tower of three wooden blocks"
+  "subject": "a tower of three wooden blocks"
  },
  {
   "id": "kortspel",
@@ -2513,7 +2513,7 @@
    "memory",
    "kortlek"
   ],
-  "subject": "two simple playing cards fanned, one with a star"
+  "subject": "two playing cards fanned out, one with a star"
  },
  {
   "id": "boll",
@@ -2527,7 +2527,7 @@
    "fånga",
    "sport"
   ],
-  "subject": "a simple round ball with a curved stripe, red"
+  "subject": "a round ball with a curved seam line, red"
  },
  {
   "id": "present",
@@ -2540,7 +2540,7 @@
    "födelsedag",
    "överraskning"
   ],
-  "subject": "a simple wrapped gift box with a ribbon bow"
+  "subject": "a wrapped gift box with a ribbon and a bow"
  },
  {
   "id": "ballong",
@@ -2553,7 +2553,7 @@
    "födelsedag",
    "fest"
   ],
-  "subject": "a simple balloon on a string, red"
+  "subject": "a balloon on a string, red"
  },
  {
   "id": "parlor",
@@ -2567,7 +2567,7 @@
    "träda",
    "halsband"
   ],
-  "subject": "a simple string of beads in a curve, colorful"
+  "subject": "a string of round beads in a curve, colourful"
  },
  {
   "id": "garn",
@@ -2622,7 +2622,7 @@
    "pet",
    "vovve"
   ],
-  "subject": "a simple sitting dog with a wagging tail, brown"
+  "subject": "a dog standing seen from the side, with a collar and its tail up"
  },
  {
   "id": "katt",
@@ -2636,7 +2636,7 @@
    "pet",
    "kattunge"
   ],
-  "subject": "a simple sitting cat with a curved tail, grey"
+  "subject": "a cat sitting seen from the side, with a long curled tail"
  },
  {
   "id": "hast",
@@ -2650,7 +2650,7 @@
    "rida",
    "hästar"
   ],
-  "subject": "a simple horse head and neck with a mane, brown"
+  "subject": "a horse standing seen from the side, with a mane and a tail"
  },
  {
   "id": "kanin",
@@ -2664,7 +2664,7 @@
    "pet",
    "kaniner"
   ],
-  "subject": "a simple rabbit with long ears, white and grey"
+  "subject": "a rabbit sitting with long ears and a round tail"
  },
  {
   "id": "fagel",
@@ -2677,7 +2677,7 @@
    "fåglar",
    "vingar"
   ],
-  "subject": "a simple round bird with a wing and beak, blue"
+  "subject": "a small bird standing seen from the side, with a beak and a tail"
  },
  {
   "id": "ko",
@@ -2691,7 +2691,7 @@
    "kor",
    "mjölk"
   ],
-  "subject": "a simple cow head with horns and spots"
+  "subject": "a cow standing seen from the side, with spots and an udder"
  },
  {
   "id": "gris",
@@ -2705,7 +2705,7 @@
    "grisar",
    "knorr"
   ],
-  "subject": "a simple round pig with a snout and curly tail, pink"
+  "subject": "a pig standing seen from the side, with a snout and a curly tail"
  },
  {
   "id": "far_djur",
@@ -2885,7 +2885,7 @@
    "paraply",
    "regnigt"
   ],
-  "subject": "a simple cloud with three rain drops, blue"
+  "subject": "a cloud with three rain drops falling, blue"
  },
  {
   "id": "sno",
@@ -2900,7 +2900,7 @@
    "snöflinga",
    "snöigt"
   ],
-  "subject": "a simple snowflake with six arms, pale blue"
+  "subject": "a snowflake with six arms, pale blue"
  },
  {
   "id": "moln",
@@ -2913,7 +2913,7 @@
    "molnigt",
    "himmel"
   ],
-  "subject": "a simple rounded cloud, grey and white"
+  "subject": "a rounded cloud, grey and white"
  },
  {
   "id": "vind",
@@ -2927,7 +2927,7 @@
    "blåsa",
    "vindigt"
   ],
-  "subject": "two simple curved wind swirl lines with a small leaf"
+  "subject": "two curved wind swirls with a small leaf"
  },
  {
   "id": "aska",
@@ -2941,7 +2941,7 @@
    "storm",
    "åskväder"
   ],
-  "subject": "a simple cloud with a lightning bolt, grey and yellow"
+  "subject": "a cloud with a lightning bolt, grey and yellow"
  },
  {
   "id": "regnbage",
@@ -2955,7 +2955,7 @@
    "regn",
    "sol"
   ],
-  "subject": "a simple rainbow arc with three color bands and a small cloud"
+  "subject": "a rainbow arc with three colour bands and a small cloud"
  },
  {
   "id": "mane",
@@ -2969,7 +2969,7 @@
    "himlen",
    "månsken"
   ],
-  "subject": "a simple crescent moon with a small star, yellow"
+  "subject": "a crescent moon with two small stars"
  },
  {
   "id": "stjarna",
@@ -2997,7 +2997,7 @@
    "sniglar",
    "skal"
   ],
-  "subject": "a simple snail with a spiral shell, brown"
+  "subject": "a snail with a spiral shell, seen from the side"
  },
  {
   "id": "myra",
@@ -3011,7 +3011,7 @@
    "myror",
    "stack"
   ],
-  "subject": "a simple ant with six legs and antennae, dark"
+  "subject": "an ant with six legs and antennae, seen from above"
  },
  {
   "id": "orm",
@@ -3025,7 +3025,7 @@
    "ormar",
    "ringla"
   ],
-  "subject": "a simple coiled snake with a small tongue, green"
+  "subject": "a coiled snake with a small tongue, seen from above"
  },
  {
   "id": "fisk_djur",
@@ -3040,7 +3040,7 @@
    "akvarium",
    "guldfisk"
   ],
-  "subject": "a simple fish with a tail and a bubble, orange"
+  "subject": "a fish seen from the side, with a tail fin and an eye, in water blue and orange"
  },
  {
   "id": "morgon",
@@ -3053,7 +3053,7 @@
    "dag börjar",
    "morgonrutin"
   ],
-  "subject": "a simple sun rising over a horizon line with an up arrow, yellow"
+  "subject": "the morning sky with a low yellow sun above the horizon"
  },
  {
   "id": "kvall",
@@ -3066,7 +3066,7 @@
    "dag slut",
    "kvällsrutin"
   ],
-  "subject": "a simple sun setting over a horizon line with a down arrow, orange"
+  "subject": "the evening sky with a low orange sun and the first stars"
  },
  {
   "id": "natt",
@@ -3079,7 +3079,7 @@
    "mörkt",
    "nattning"
   ],
-  "subject": "a simple crescent moon and two stars on a dark rounded square"
+  "subject": "a dark blue sky with a crescent moon and three stars"
  },
  {
   "id": "idag",
@@ -3092,7 +3092,7 @@
    "denna dag",
    "aktuellt"
   ],
-  "subject": "a simple calendar page with a big dot on today and a small sun"
+  "subject": "a calendar page with a big dot in the middle"
  },
  {
   "id": "imorgon",
@@ -3105,7 +3105,7 @@
    "framtiden",
    "imorrn"
   ],
-  "subject": "a simple calendar page with an arrow pointing to the next day"
+  "subject": "a calendar page with an arrow pointing to the next page"
  },
  {
   "id": "igar",
@@ -3118,7 +3118,7 @@
    "då",
    "tidigare"
   ],
-  "subject": "a simple calendar page with an arrow pointing back to the previous day"
+  "subject": "a calendar page with an arrow pointing back to the previous page"
  },
  {
   "id": "helg",
@@ -3132,7 +3132,7 @@
    "ledig",
    "lov"
   ],
-  "subject": "a simple calendar page with two marked days and a small star"
+  "subject": "a calendar page with two marked days and a small star"
  },
  {
   "id": "sommar",
@@ -3146,7 +3146,7 @@
    "sol",
    "sommarlov"
   ],
-  "subject": "a simple bright sun and a small beach ball"
+  "subject": "a sun over a green meadow with a flower"
  },
  {
   "id": "vinter",
@@ -3160,7 +3160,7 @@
    "snö",
    "vinterlov"
   ],
-  "subject": "a simple snowflake and a small mitten"
+  "subject": "a snowman with a scarf beside a snowflake"
  },
  {
   "id": "host",
@@ -3174,7 +3174,7 @@
    "löv",
    "hostlov"
   ],
-  "subject": "a simple falling leaf in orange and a small wind swirl"
+  "subject": "a tree with orange and yellow leaves falling"
  },
  {
   "id": "var",
@@ -3188,7 +3188,7 @@
    "grönt",
    "varlov"
   ],
-  "subject": "a simple flower sprouting with two green leaves"
+  "subject": "a tree with small green buds and a flower sprouting"
  },
  {
   "id": "religion",
@@ -3201,7 +3201,7 @@
    "kyrka",
    "andlighet"
   ],
-  "subject": "two open hands pressed together in prayer with a small star above, no text"
+  "subject": "a church, a mosque and a synagogue standing side by side, simple and neutral, without symbols"
  },
  {
   "id": "historia",
@@ -4046,7 +4046,7 @@
    "arbetsdag",
    "vecka"
   ],
-  "subject": "a row of seven blank calendar squares with the first filled red, no text"
+  "subject": "a single calendar leaf with rounded corners, filled green, with a small tab on top"
  },
  {
   "id": "tisdag",
@@ -4059,7 +4059,7 @@
    "arbetsdag",
    "vecka"
   ],
-  "subject": "a row of seven blank calendar squares with the second filled blue, no text"
+  "subject": "a single calendar leaf with rounded corners, filled blue, with a small tab on top"
  },
  {
   "id": "onsdag",
@@ -4072,7 +4072,7 @@
    "arbetsdag",
    "vecka"
   ],
-  "subject": "a row of seven blank calendar squares with the third filled green, no text"
+  "subject": "a single calendar leaf with rounded corners, filled white, with a small tab on top"
  },
  {
   "id": "torsdag",
@@ -4085,7 +4085,7 @@
    "arbetsdag",
    "vecka"
   ],
-  "subject": "a row of seven blank calendar squares with the fourth filled yellow, no text"
+  "subject": "a single calendar leaf with rounded corners, filled brown, with a small tab on top"
  },
  {
   "id": "fredag",
@@ -4098,7 +4098,7 @@
    "arbetsdag",
    "vecka"
   ],
-  "subject": "a row of seven blank calendar squares with the fifth filled orange, no text"
+  "subject": "a single calendar leaf with rounded corners, filled yellow, with a small tab on top"
  },
  {
   "id": "lordag",
@@ -4111,7 +4111,7 @@
    "helg",
    "vecka"
   ],
-  "subject": "a row of seven blank calendar squares with the sixth filled purple, no text"
+  "subject": "a single calendar leaf with rounded corners, filled pink, with a small tab on top"
  },
  {
   "id": "sondag",
@@ -4124,7 +4124,7 @@
    "helg",
    "vecka"
   ],
-  "subject": "a row of seven blank calendar squares with the seventh filled teal, no text"
+  "subject": "a single calendar leaf with rounded corners, filled red, with a small tab on top"
  },
  {
   "id": "nu",
@@ -7257,7 +7257,7 @@
    "leka",
    "barn"
   ],
-  "subject": "a playroom shelf with a toy block, a ball and a row of coat hooks, no text"
+  "subject": "a school building with a football and a paintbrush beside it"
  },
  {
   "id": "torg",
@@ -10637,7 +10637,7 @@
    "instämmer",
    "positiv"
   ],
-  "subject": "a round face nodding with a big green check mark beside it, no text"
+  "subject": "a person giving a thumbs up"
  },
  {
   "id": "mer",
@@ -10650,7 +10650,7 @@
    "påfyllning",
    "mera"
   ],
-  "subject": "two open hands asking for more with a plus sign above, no text"
+  "subject": "a bowl with a plus sign above and a hand reaching toward it"
  },
  {
   "id": "jag",
@@ -16472,5 +16472,56 @@
    "spets"
   ],
   "subject": "a thick dark outlined arrow pointing right, filled soft blue, no text"
+ },
+ {
+  "id": "nej",
+  "namn": "Nej",
+  "kategori": "kommunikation",
+  "sokord": [
+   "nej",
+   "inte",
+   "stopp",
+   "no"
+  ],
+  "subject": "a person shaking their head with a red cross beside them"
+ },
+ {
+  "id": "slut",
+  "namn": "Slut",
+  "kategori": "kommunikation",
+  "sokord": [
+   "slut",
+   "tom",
+   "färdig",
+   "inget kvar",
+   "no more"
+  ],
+  "subject": "an empty bowl with a red cross over it"
+ },
+ {
+  "id": "forskola",
+  "namn": "Förskola",
+  "kategori": "skola",
+  "sokord": [
+   "förskola",
+   "dagis",
+   "barn",
+   "leka",
+   "preschool"
+  ],
+  "subject": "a small house with a sun, a swing and two children outside"
+ },
+ {
+  "id": "kissa",
+  "namn": "Kissa",
+  "kategori": "behov",
+  "sokord": [
+   "kissa",
+   "toalett",
+   "behov",
+   "urin",
+   "pee"
+  ],
+  "subject": "a person standing in front of a toilet, seen from the side"
  }
 ]

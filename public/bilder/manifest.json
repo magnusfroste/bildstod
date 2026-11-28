@@ -2490,5 +2490,262 @@
    "kyrka",
    "andlighet"
   ]
+ },
+ {
+  "id": "nej",
+  "namn": "Nej",
+  "kategori": "kommunikation",
+  "sokord": [
+   "nej",
+   "inte",
+   "stopp",
+   "no"
+  ]
+ },
+ {
+  "id": "slut",
+  "namn": "Slut",
+  "kategori": "kommunikation",
+  "sokord": [
+   "slut",
+   "tom",
+   "färdig",
+   "inget kvar",
+   "no more"
+  ]
+ },
+ {
+  "id": "forskola",
+  "namn": "Förskola",
+  "kategori": "skola",
+  "sokord": [
+   "förskola",
+   "dagis",
+   "barn",
+   "leka",
+   "preschool"
+  ]
+ },
+ {
+  "id": "kissa",
+  "namn": "Kissa",
+  "kategori": "behov",
+  "sokord": [
+   "kissa",
+   "toalett",
+   "behov",
+   "urin",
+   "pee"
+  ]
+ },
+ {
+  "id": "hund",
+  "namn": "Hund",
+  "kategori": "djur",
+  "sokord": [
+   "hund",
+   "dog",
+   "valp",
+   "djur",
+   "pet",
+   "vovve"
+  ]
+ },
+ {
+  "id": "katt",
+  "namn": "Katt",
+  "kategori": "djur",
+  "sokord": [
+   "katt",
+   "cat",
+   "kisse",
+   "djur",
+   "pet",
+   "kattunge"
+  ]
+ },
+ {
+  "id": "hast",
+  "namn": "Häst",
+  "kategori": "djur",
+  "sokord": [
+   "häst",
+   "horse",
+   "ponny",
+   "djur",
+   "rida",
+   "hästar"
+  ]
+ },
+ {
+  "id": "fagel",
+  "namn": "Fågel",
+  "kategori": "djur",
+  "sokord": [
+   "fågel",
+   "bird",
+   "djur",
+   "fåglar",
+   "vingar"
+  ]
+ },
+ {
+  "id": "ko",
+  "namn": "Ko",
+  "kategori": "djur",
+  "sokord": [
+   "ko",
+   "cow",
+   "djur",
+   "bondgård",
+   "kor",
+   "mjölk"
+  ]
+ },
+ {
+  "id": "kanin",
+  "namn": "Kanin",
+  "kategori": "djur",
+  "sokord": [
+   "kanin",
+   "rabbit",
+   "bunny",
+   "djur",
+   "pet",
+   "kaniner"
+  ]
+ },
+ {
+  "id": "gris",
+  "namn": "Gris",
+  "kategori": "djur",
+  "sokord": [
+   "gris",
+   "pig",
+   "djur",
+   "bondgård",
+   "grisar",
+   "knorr"
+  ]
+ },
+ {
+  "id": "mandag",
+  "namn": "Måndag",
+  "kategori": "tid",
+  "sokord": [
+   "måndag",
+   "veckodag",
+   "må",
+   "arbetsdag",
+   "vecka"
+  ]
+ },
+ {
+  "id": "tisdag",
+  "namn": "Tisdag",
+  "kategori": "tid",
+  "sokord": [
+   "tisdag",
+   "veckodag",
+   "ti",
+   "arbetsdag",
+   "vecka"
+  ]
+ },
+ {
+  "id": "onsdag",
+  "namn": "Onsdag",
+  "kategori": "tid",
+  "sokord": [
+   "onsdag",
+   "veckodag",
+   "on",
+   "arbetsdag",
+   "vecka"
+  ]
+ },
+ {
+  "id": "torsdag",
+  "namn": "Torsdag",
+  "kategori": "tid",
+  "sokord": [
+   "torsdag",
+   "veckodag",
+   "to",
+   "arbetsdag",
+   "vecka"
+  ]
+ },
+ {
+  "id": "fredag",
+  "namn": "Fredag",
+  "kategori": "tid",
+  "sokord": [
+   "fredag",
+   "veckodag",
+   "fre",
+   "arbetsdag",
+   "vecka"
+  ]
+ },
+ {
+  "id": "lordag",
+  "namn": "Lördag",
+  "kategori": "tid",
+  "sokord": [
+   "lördag",
+   "veckodag",
+   "lö",
+   "helg",
+   "vecka"
+  ]
+ },
+ {
+  "id": "sondag",
+  "namn": "Söndag",
+  "kategori": "tid",
+  "sokord": [
+   "söndag",
+   "veckodag",
+   "sö",
+   "helg",
+   "vecka"
+  ]
+ },
+ {
+  "id": "ja",
+  "namn": "Ja",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ja",
+   "nicka",
+   "okej",
+   "instämmer",
+   "positiv"
+  ]
+ },
+ {
+  "id": "mer",
+  "namn": "Mer",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mer",
+   "måste ha",
+   "igen",
+   "påfyllning",
+   "mera"
+  ]
+ },
+ {
+  "id": "fritids",
+  "namn": "Fritids",
+  "kategori": "platser",
+  "sokord": [
+   "fritids",
+   "fritidshem",
+   "eftermiddag",
+   "leka",
+   "barn"
+  ]
  }
 ]

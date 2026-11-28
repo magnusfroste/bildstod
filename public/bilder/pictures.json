@@ -1,0 +1,1127 @@
+[
+ {
+  "id": "musik",
+  "subject": "a person standing and singing into a microphone, with two music notes beside them",
+  "kind": "symbol"
+ },
+ {
+  "id": "bild",
+  "subject": "a child standing at an easel painting with a brush",
+  "kind": "symbol"
+ },
+ {
+  "id": "svenska",
+  "subject": "a person sitting and reading an open book",
+  "kind": "symbol"
+ },
+ {
+  "id": "matematik",
+  "subject": "a person at a desk holding a pencil over a sheet with a plus sign and an equals sign",
+  "kind": "symbol"
+ },
+ {
+  "id": "engelska",
+  "subject": "two people facing each other talking, with a speech bubble between them",
+  "kind": "symbol"
+ },
+ {
+  "id": "no",
+  "subject": "a person in safety goggles holding a laboratory flask with green liquid",
+  "kind": "symbol"
+ },
+ {
+  "id": "so",
+  "subject": "a globe on a stand with a small flag beside it",
+  "kind": "symbol"
+ },
+ {
+  "id": "idrott",
+  "subject": "a person running in sport clothes with a ball beside them",
+  "kind": "symbol"
+ },
+ {
+  "id": "traslojd",
+  "subject": "a person at a workbench hammering a nail into a wooden plank",
+  "kind": "symbol"
+ },
+ {
+  "id": "syslojd",
+  "subject": "a person sitting and sewing with a needle and thread into a piece of fabric",
+  "kind": "symbol"
+ },
+ {
+  "id": "teknik",
+  "subject": "two interlocking gears with a screwdriver beside them",
+  "kind": "symbol"
+ },
+ {
+  "id": "hemkunskap",
+  "subject": "a person wearing an apron stirring a pot on a stove",
+  "kind": "symbol"
+ },
+ {
+  "id": "samling",
+  "subject": "children sitting in a circle on the floor facing each other",
+  "kind": "symbol"
+ },
+ {
+  "id": "rast",
+  "subject": "children playing on a school yard, one jumping with a ball",
+  "kind": "symbol"
+ },
+ {
+  "id": "langrast",
+  "subject": "children playing football on a school yard, with a clock above them",
+  "kind": "symbol"
+ },
+ {
+  "id": "friluftsdag",
+  "subject": "a person walking in the forest with a backpack, a pine tree beside them",
+  "kind": "symbol"
+ },
+ {
+  "id": "bibliotek",
+  "subject": "a person standing at a bookshelf taking down a book",
+  "kind": "symbol"
+ },
+ {
+  "id": "dator",
+  "subject": "a person sitting at a desk typing on a laptop",
+  "kind": "symbol"
+ },
+ {
+  "id": "lasa",
+  "subject": "a person sitting in a chair reading an open book",
+  "kind": "symbol"
+ },
+ {
+  "id": "skriva",
+  "subject": "a person sitting at a desk writing with a pencil on a sheet of paper",
+  "kind": "symbol"
+ },
+ {
+  "id": "rita",
+  "subject": "a child standing at a table drawing a house on paper with a crayon",
+  "kind": "symbol"
+ },
+ {
+  "id": "mala",
+  "subject": "a person standing at an easel painting with a brush and a palette",
+  "kind": "symbol"
+ },
+ {
+  "id": "klippa",
+  "subject": "a person cutting a sheet of paper with scissors along a dashed line",
+  "kind": "symbol"
+ },
+ {
+  "id": "klistra",
+  "subject": "a person gluing a piece of paper onto a sheet with a glue stick",
+  "kind": "symbol"
+ },
+ {
+  "id": "sjunga",
+  "subject": "a person standing with an open mouth singing, two music notes above",
+  "kind": "symbol"
+ },
+ {
+  "id": "laxa",
+  "subject": "a child sitting at a desk with an open book and a pencil, doing homework",
+  "kind": "symbol"
+ },
+ {
+  "id": "prov",
+  "subject": "a person sitting at a desk writing on a test paper with a pencil",
+  "kind": "symbol"
+ },
+ {
+  "id": "vakna",
+  "subject": "a person sitting up in bed stretching, an alarm clock ringing on the bedside table",
+  "kind": "symbol"
+ },
+ {
+  "id": "frukost",
+  "subject": "a person sitting at a table eating cereal from a bowl, a glass of milk beside",
+  "kind": "symbol"
+ },
+ {
+  "id": "lunch",
+  "subject": "a person sitting at a table with a plate of food, a fork and a knife",
+  "kind": "symbol"
+ },
+ {
+  "id": "middag",
+  "subject": "a person sitting at a table eating from a plate, a dark window behind",
+  "kind": "symbol"
+ },
+ {
+  "id": "mellanmal",
+  "subject": "a child holding an apple in one hand and a small cup in the other",
+  "kind": "symbol"
+ },
+ {
+  "id": "ata",
+  "subject": "a person sitting at a table lifting a spoon to their mouth over a plate",
+  "kind": "symbol"
+ },
+ {
+  "id": "dricka",
+  "subject": "a person holding a glass of water to their mouth",
+  "kind": "symbol"
+ },
+ {
+  "id": "borsta_tander",
+  "subject": "a person brushing their teeth with a toothbrush, foam around the mouth",
+  "kind": "symbol"
+ },
+ {
+  "id": "tvatta_hander",
+  "subject": "a person washing their hands under a running tap, soap bubbles around",
+  "kind": "symbol"
+ },
+ {
+  "id": "tvatta_ansiktet",
+  "subject": "a person washing their face at a sink, water drops around",
+  "kind": "symbol"
+ },
+ {
+  "id": "dusch",
+  "subject": "a person standing under a shower with water streams falling from above",
+  "kind": "symbol"
+ },
+ {
+  "id": "bada",
+  "subject": "a person sitting in a bathtub full of bubbles",
+  "kind": "symbol"
+ },
+ {
+  "id": "toalett",
+  "subject": "a toilet seen from the side, white, with a raised lid",
+  "kind": "symbol"
+ },
+ {
+  "id": "kla_pa",
+  "subject": "a person pulling a t-shirt over their head",
+  "kind": "symbol"
+ },
+ {
+  "id": "kla_av",
+  "subject": "a person taking off a jacket, one arm out of the sleeve",
+  "kind": "symbol"
+ },
+ {
+  "id": "jacka",
+  "subject": "a winter jacket seen from the front with a zipper and a hood",
+  "kind": "symbol"
+ },
+ {
+  "id": "skor",
+  "subject": "a pair of shoes seen from the side, one behind the other",
+  "kind": "symbol"
+ },
+ {
+  "id": "ryggsack",
+  "subject": "a backpack seen from the front with two shoulder straps and a front pocket",
+  "kind": "symbol"
+ },
+ {
+  "id": "packa",
+  "subject": "a person putting a book into an open backpack",
+  "kind": "symbol"
+ },
+ {
+  "id": "sova",
+  "subject": "a person lying in bed under a blanket with closed eyes, a small moon above",
+  "kind": "symbol"
+ },
+ {
+  "id": "vila",
+  "subject": "a person lying on a sofa with their eyes closed",
+  "kind": "symbol"
+ },
+ {
+  "id": "paus",
+  "subject": "two thick rounded vertical bars side by side, blue",
+  "kind": "symbol"
+ },
+ {
+  "id": "laga_mat",
+  "subject": "a person standing at a stove stirring a frying pan with a spatula",
+  "kind": "symbol"
+ },
+ {
+  "id": "baka",
+  "subject": "a person kneading dough on a table, a rolling pin beside",
+  "kind": "symbol"
+ },
+ {
+  "id": "diska",
+  "subject": "a person washing a plate in a sink with a sponge and bubbles",
+  "kind": "symbol"
+ },
+ {
+  "id": "stada",
+  "subject": "a person sweeping the floor with a broom",
+  "kind": "symbol"
+ },
+ {
+  "id": "plocka_undan",
+  "subject": "a person putting a toy block into a box",
+  "kind": "symbol"
+ },
+ {
+  "id": "borsta_haret",
+  "subject": "a person brushing their hair with a hairbrush",
+  "kind": "symbol"
+ },
+ {
+  "id": "vanta",
+  "subject": "a person standing with a clock beside them, arms at their sides",
+  "kind": "symbol"
+ },
+ {
+  "id": "tyst",
+  "subject": "a person holding one finger to their lips, shushing",
+  "kind": "symbol"
+ },
+ {
+  "id": "lyssna",
+  "subject": "a person leaning forward with a hand behind their ear",
+  "kind": "symbol"
+ },
+ {
+  "id": "titta",
+  "subject": "a person looking through binoculars",
+  "kind": "symbol"
+ },
+ {
+  "id": "racka_upp",
+  "subject": "a person standing with one arm raised high, hand open",
+  "kind": "symbol"
+ },
+ {
+  "id": "klappa_hander",
+  "subject": "a person clapping their hands, small motion lines beside",
+  "kind": "symbol"
+ },
+ {
+  "id": "sitt_ner",
+  "subject": "a person sitting down on a chair",
+  "kind": "symbol"
+ },
+ {
+  "id": "sta_upp",
+  "subject": "a person standing upright beside a chair",
+  "kind": "symbol"
+ },
+ {
+  "id": "koa",
+  "subject": "three people standing in a line behind each other, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "dela_med_sig",
+  "subject": "a person handing an apple to another person",
+  "kind": "symbol"
+ },
+ {
+  "id": "hjalpa",
+  "subject": "a person helping another person up from the ground by the hand",
+  "kind": "symbol"
+ },
+ {
+  "id": "fraga",
+  "subject": "a person raising one hand, a speech bubble with a question mark beside",
+  "kind": "symbol"
+ },
+ {
+  "id": "hamta",
+  "subject": "a person walking and carrying a box",
+  "kind": "symbol"
+ },
+ {
+  "id": "lamna",
+  "subject": "a person handing a sheet of paper to another person",
+  "kind": "symbol"
+ },
+ {
+  "id": "oppna",
+  "subject": "a person opening a door with their hand on the handle",
+  "kind": "symbol"
+ },
+ {
+  "id": "stang",
+  "subject": "a person closing a door, hand on the handle, the door shut",
+  "kind": "symbol"
+ },
+ {
+  "id": "borja",
+  "subject": "a person starting to run, a green arrow in front of them",
+  "kind": "symbol"
+ },
+ {
+  "id": "klar",
+  "subject": "a person standing with both arms raised, a green check mark above",
+  "kind": "symbol"
+ },
+ {
+  "id": "forst_sedan",
+  "subject": "two people walking one behind the other, an arrow between them",
+  "kind": "symbol"
+ },
+ {
+  "id": "ga",
+  "subject": "a person walking with one foot in front of the other, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "spring",
+  "subject": "a person running with bent arms and motion lines behind",
+  "kind": "symbol"
+ },
+ {
+  "id": "stanna",
+  "subject": "a person standing still with one hand raised, palm forward",
+  "kind": "symbol"
+ },
+ {
+  "id": "vinka",
+  "subject": "a person waving with one hand raised, small motion arcs beside",
+  "kind": "symbol"
+ },
+ {
+  "id": "kram",
+  "subject": "two people hugging each other",
+  "kind": "symbol"
+ },
+ {
+  "id": "glad",
+  "subject": "a round face with dot eyes and a big upward smile, yellow",
+  "kind": "symbol"
+ },
+ {
+  "id": "ledsen",
+  "subject": "a round face with a downward mouth and one tear, blue",
+  "kind": "symbol"
+ },
+ {
+  "id": "arg",
+  "subject": "a round face with angled eyebrows and a frown, red",
+  "kind": "symbol"
+ },
+ {
+  "id": "radd",
+  "subject": "a round face with wide eyes and a small open mouth, pale blue",
+  "kind": "symbol"
+ },
+ {
+  "id": "trott",
+  "subject": "a round face with closed droopy eyes and a small yawn, grey",
+  "kind": "symbol"
+ },
+ {
+  "id": "hungrig",
+  "subject": "a round face with a fork and a spoon beside it",
+  "kind": "symbol"
+ },
+ {
+  "id": "torstig",
+  "subject": "a round face with a water drop beside it",
+  "kind": "symbol"
+ },
+ {
+  "id": "lugn",
+  "subject": "a round face with closed peaceful eyes and a soft smile, green",
+  "kind": "symbol"
+ },
+ {
+  "id": "stressad",
+  "subject": "a round face with swirl eyes and small sweat drops",
+  "kind": "symbol"
+ },
+ {
+  "id": "stolt",
+  "subject": "a round face with a big smile and a small star above",
+  "kind": "symbol"
+ },
+ {
+  "id": "ont",
+  "subject": "a round face with a grimace and a small lightning bolt near the cheek",
+  "kind": "symbol"
+ },
+ {
+  "id": "sjuk",
+  "subject": "a round face with a thermometer and a small red cross",
+  "kind": "symbol"
+ },
+ {
+  "id": "karlek",
+  "subject": "a red heart with a soft highlight",
+  "kind": "symbol"
+ },
+ {
+  "id": "forvanad",
+  "subject": "a round face with wide round eyes and a small round mouth",
+  "kind": "symbol"
+ },
+ {
+  "id": "larare",
+  "subject": "an adult person standing and holding an open book in one hand, pointing at a board with the other",
+  "kind": "symbol"
+ },
+ {
+  "id": "elev",
+  "subject": "a child standing with a backpack on their back",
+  "kind": "symbol"
+ },
+ {
+  "id": "kompis",
+  "subject": "two children standing side by side with an arm around each other",
+  "kind": "symbol"
+ },
+ {
+  "id": "mamma",
+  "subject": "an adult person standing with a child beside them, holding the child's hand",
+  "kind": "symbol"
+ },
+ {
+  "id": "pappa",
+  "subject": "a tall adult person carrying a child on their shoulders",
+  "kind": "symbol"
+ },
+ {
+  "id": "syskon",
+  "subject": "two children of different heights standing side by side",
+  "kind": "symbol"
+ },
+ {
+  "id": "mormor",
+  "subject": "an elderly person standing with grey hair in a bun and round glasses",
+  "kind": "symbol"
+ },
+ {
+  "id": "morfar",
+  "subject": "an elderly person standing with grey hair, a cap and a walking stick",
+  "kind": "symbol"
+ },
+ {
+  "id": "assistent",
+  "subject": "a person standing and holding out a helping hand to another person",
+  "kind": "symbol"
+ },
+ {
+  "id": "lakare",
+  "subject": "a person in a white coat with a stethoscope around the neck",
+  "kind": "symbol"
+ },
+ {
+  "id": "tandlakare",
+  "subject": "a person in a white coat holding a small mirror tool beside a large tooth",
+  "kind": "symbol"
+ },
+ {
+  "id": "busschafor",
+  "subject": "a person sitting at a steering wheel in a bus",
+  "kind": "symbol"
+ },
+ {
+  "id": "kock",
+  "subject": "a person wearing a chef's hat and an apron, holding a ladle over a pot",
+  "kind": "symbol"
+ },
+ {
+  "id": "familj",
+  "subject": "two adults and two children standing together holding hands",
+  "kind": "symbol"
+ },
+ {
+  "id": "bebis",
+  "subject": "a baby lying on its back with arms and legs up, in a nappy",
+  "kind": "symbol"
+ },
+ {
+  "id": "klassrum",
+  "subject": "a classroom with a board at the front, desks and chairs in rows",
+  "kind": "symbol"
+ },
+ {
+  "id": "matsal",
+  "subject": "a dining hall with long tables, benches and trays of food",
+  "kind": "symbol"
+ },
+ {
+  "id": "gymnastiksal",
+  "subject": "a gym hall with a basketball hoop, a ball and wall bars",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolgard",
+  "subject": "a school yard with a swing set, a slide and a tree",
+  "kind": "symbol"
+ },
+ {
+  "id": "hem",
+  "subject": "a house seen from the front with a door, two windows and a chimney",
+  "kind": "symbol"
+ },
+ {
+  "id": "kok",
+  "subject": "a kitchen seen from the front with a stove, a pot and a sink",
+  "kind": "symbol"
+ },
+ {
+  "id": "sovrum",
+  "subject": "a bedroom with a bed, a bedside lamp and a window",
+  "kind": "symbol"
+ },
+ {
+  "id": "badrum",
+  "subject": "a bathroom with a sink, a mirror and a towel on a rail",
+  "kind": "symbol"
+ },
+ {
+  "id": "affar",
+  "subject": "a shop seen from the front with an awning, a door and a shopping basket",
+  "kind": "symbol"
+ },
+ {
+  "id": "lekplats",
+  "subject": "a playground with a slide, a swing and a sandbox",
+  "kind": "symbol"
+ },
+ {
+  "id": "skog",
+  "subject": "a forest with three pine trees and a small mushroom",
+  "kind": "symbol"
+ },
+ {
+  "id": "simhall",
+  "subject": "an indoor pool with a ladder and a person swimming",
+  "kind": "symbol"
+ },
+ {
+  "id": "sjukhus",
+  "subject": "a white hospital with a red cross and an ambulance in front",
+  "kind": "symbol"
+ },
+ {
+  "id": "buss",
+  "subject": "a yellow bus seen from the side with windows, a door and two wheels",
+  "kind": "symbol"
+ },
+ {
+  "id": "bil",
+  "subject": "a blue car seen from the side with two wheels and a window",
+  "kind": "symbol"
+ },
+ {
+  "id": "tag",
+  "subject": "a train seen from the side with an engine and two carriages on rails",
+  "kind": "symbol"
+ },
+ {
+  "id": "smorgas",
+  "subject": "a rectangular slice of bread with cheese and cucumber, seen at an angle from above",
+  "kind": "symbol"
+ },
+ {
+  "id": "mjolk",
+  "subject": "a milk carton beside a glass of milk",
+  "kind": "symbol"
+ },
+ {
+  "id": "vatten",
+  "subject": "a glass of water with a water drop beside it",
+  "kind": "symbol"
+ },
+ {
+  "id": "juice",
+  "subject": "a juice carton with a straw beside a glass of orange juice",
+  "kind": "symbol"
+ },
+ {
+  "id": "apple",
+  "subject": "a red apple with a stem and one leaf, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "banan",
+  "subject": "a curved yellow banana, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "apelsin",
+  "subject": "a whole orange with a leaf, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "morot",
+  "subject": "a carrot with a green top, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "gurka",
+  "subject": "a whole cucumber with one round slice beside it",
+  "kind": "symbol"
+ },
+ {
+  "id": "tomat",
+  "subject": "a round tomato with a green stalk on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "potatis",
+  "subject": "an oval potato with a few small dents, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "ris",
+  "subject": "a bowl of rice with a few grain marks on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "pasta",
+  "subject": "a plate of spaghetti with a fork twirling the strands",
+  "kind": "symbol"
+ },
+ {
+  "id": "pannkakor",
+  "subject": "a stack of three pancakes with a berry on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "soppa",
+  "subject": "a bowl of soup with steam and a spoon",
+  "kind": "symbol"
+ },
+ {
+  "id": "fisk",
+  "subject": "a cooked fish fillet on a plate with a lemon slice",
+  "kind": "symbol"
+ },
+ {
+  "id": "kyckling",
+  "subject": "a chicken drumstick with the bone at one end",
+  "kind": "symbol"
+ },
+ {
+  "id": "agg",
+  "subject": "a fried egg seen from above with a yellow yolk",
+  "kind": "symbol"
+ },
+ {
+  "id": "korv",
+  "subject": "a sausage in a bun with a mustard zigzag on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "pizza",
+  "subject": "a triangular pizza slice with three round toppings",
+  "kind": "symbol"
+ },
+ {
+  "id": "glass",
+  "subject": "an ice cream cone with one scoop and a flake",
+  "kind": "symbol"
+ },
+ {
+  "id": "kaka",
+  "subject": "a round cookie with three chocolate dots",
+  "kind": "symbol"
+ },
+ {
+  "id": "bulle",
+  "subject": "a cinnamon bun with a spiral, seen from above",
+  "kind": "symbol"
+ },
+ {
+  "id": "flingor",
+  "subject": "a bowl of cereal with a spoon and a splash of milk",
+  "kind": "symbol"
+ },
+ {
+  "id": "grot",
+  "subject": "a bowl of porridge with steam and a spoon",
+  "kind": "symbol"
+ },
+ {
+  "id": "yoghurt",
+  "subject": "a yogurt cup with a spoon and a berry beside it",
+  "kind": "symbol"
+ },
+ {
+  "id": "kottbullar",
+  "subject": "three meatballs on a plate with a small flag pick",
+  "kind": "symbol"
+ },
+ {
+  "id": "tacos",
+  "subject": "a folded taco shell with filling, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "ost",
+  "subject": "a wedge of cheese with two round holes",
+  "kind": "symbol"
+ },
+ {
+  "id": "brod",
+  "subject": "a loaf of bread with two slice lines",
+  "kind": "symbol"
+ },
+ {
+  "id": "saft",
+  "subject": "a pitcher of red cordial beside a small glass",
+  "kind": "symbol"
+ },
+ {
+  "id": "jordgubbar",
+  "subject": "a strawberry with seeds and a green top",
+  "kind": "symbol"
+ },
+ {
+  "id": "vindruvor",
+  "subject": "a bunch of grapes with a leaf and a stem",
+  "kind": "symbol"
+ },
+ {
+  "id": "paron",
+  "subject": "a pear with a stem and a leaf, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "sallad",
+  "subject": "a bowl of salad leaves with a tomato slice",
+  "kind": "symbol"
+ },
+ {
+  "id": "bok",
+  "subject": "a closed book with a bookmark, seen at an angle",
+  "kind": "symbol"
+ },
+ {
+  "id": "penna",
+  "subject": "a pencil with an eraser tip, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "suddgummi",
+  "subject": "a rectangular eraser with a small crumb beside it",
+  "kind": "symbol"
+ },
+ {
+  "id": "sax",
+  "subject": "a pair of scissors with red handles, seen from above",
+  "kind": "symbol"
+ },
+ {
+  "id": "lim",
+  "subject": "a glue stick with the cap on, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "fargpennor",
+  "subject": "three crayons in red, blue and green standing side by side",
+  "kind": "symbol"
+ },
+ {
+  "id": "hjalm",
+  "subject": "a bicycle helmet seen from the side, with straps",
+  "kind": "symbol"
+ },
+ {
+  "id": "gitarr",
+  "subject": "an acoustic guitar seen from the front, with strings and a sound hole",
+  "kind": "symbol"
+ },
+ {
+  "id": "piano",
+  "subject": "a piano seen from the front with black and white keys",
+  "kind": "symbol"
+ },
+ {
+  "id": "trummor",
+  "subject": "a drum with two drumsticks crossed above it",
+  "kind": "symbol"
+ },
+ {
+  "id": "hammare",
+  "subject": "a hammer with a wooden handle, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "sag",
+  "subject": "a hand saw with a wooden handle and saw teeth",
+  "kind": "symbol"
+ },
+ {
+  "id": "symaskin",
+  "subject": "a sewing machine seen from the side with a needle and thread",
+  "kind": "symbol"
+ },
+ {
+  "id": "lera",
+  "subject": "a child sitting at a table shaping a lump of clay",
+  "kind": "symbol"
+ },
+ {
+  "id": "pussel",
+  "subject": "four puzzle pieces fitting together, with clear knobs",
+  "kind": "symbol"
+ },
+ {
+  "id": "lego",
+  "subject": "three stacked building bricks with studs, red blue yellow",
+  "kind": "symbol"
+ },
+ {
+  "id": "klossar",
+  "subject": "a tower of three wooden blocks",
+  "kind": "symbol"
+ },
+ {
+  "id": "kortspel",
+  "subject": "two playing cards fanned out, one with a star",
+  "kind": "symbol"
+ },
+ {
+  "id": "boll",
+  "subject": "a round ball with a curved seam line, red",
+  "kind": "symbol"
+ },
+ {
+  "id": "present",
+  "subject": "a wrapped gift box with a ribbon and a bow",
+  "kind": "symbol"
+ },
+ {
+  "id": "ballong",
+  "subject": "a balloon on a string, red",
+  "kind": "symbol"
+ },
+ {
+  "id": "parlor",
+  "subject": "a string of round beads in a curve, colourful",
+  "kind": "symbol"
+ },
+ {
+  "id": "regn",
+  "subject": "a cloud with three rain drops falling, blue",
+  "kind": "symbol"
+ },
+ {
+  "id": "sno",
+  "subject": "a snowflake with six arms, pale blue",
+  "kind": "symbol"
+ },
+ {
+  "id": "moln",
+  "subject": "a rounded cloud, grey and white",
+  "kind": "symbol"
+ },
+ {
+  "id": "vind",
+  "subject": "two curved wind swirls with a small leaf",
+  "kind": "symbol"
+ },
+ {
+  "id": "aska",
+  "subject": "a cloud with a lightning bolt, grey and yellow",
+  "kind": "symbol"
+ },
+ {
+  "id": "regnbage",
+  "subject": "a rainbow arc with three colour bands and a small cloud",
+  "kind": "symbol"
+ },
+ {
+  "id": "mane",
+  "subject": "a crescent moon with two small stars",
+  "kind": "symbol"
+ },
+ {
+  "id": "snigel",
+  "subject": "a snail with a spiral shell, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "myra",
+  "subject": "an ant with six legs and antennae, seen from above",
+  "kind": "symbol"
+ },
+ {
+  "id": "orm",
+  "subject": "a coiled snake with a small tongue, seen from above",
+  "kind": "symbol"
+ },
+ {
+  "id": "fisk_djur",
+  "subject": "a fish seen from the side, with a tail fin and an eye, in water blue and orange",
+  "kind": "symbol"
+ },
+ {
+  "id": "morgon",
+  "subject": "the morning sky with a low yellow sun above the horizon",
+  "kind": "symbol"
+ },
+ {
+  "id": "kvall",
+  "subject": "the evening sky with a low orange sun and the first stars",
+  "kind": "symbol"
+ },
+ {
+  "id": "natt",
+  "subject": "a dark blue sky with a crescent moon and three stars",
+  "kind": "symbol"
+ },
+ {
+  "id": "idag",
+  "subject": "a calendar page with a big dot in the middle",
+  "kind": "symbol"
+ },
+ {
+  "id": "imorgon",
+  "subject": "a calendar page with an arrow pointing to the next page",
+  "kind": "symbol"
+ },
+ {
+  "id": "igar",
+  "subject": "a calendar page with an arrow pointing back to the previous page",
+  "kind": "symbol"
+ },
+ {
+  "id": "helg",
+  "subject": "a calendar page with two marked days and a small star",
+  "kind": "symbol"
+ },
+ {
+  "id": "sommar",
+  "subject": "a sun over a green meadow with a flower",
+  "kind": "symbol"
+ },
+ {
+  "id": "vinter",
+  "subject": "a snowman with a scarf beside a snowflake",
+  "kind": "symbol"
+ },
+ {
+  "id": "host",
+  "subject": "a tree with orange and yellow leaves falling",
+  "kind": "symbol"
+ },
+ {
+  "id": "var",
+  "subject": "a tree with small green buds and a flower sprouting",
+  "kind": "symbol"
+ },
+ {
+  "id": "religion",
+  "subject": "a church, a mosque and a synagogue standing side by side, simple and neutral, without symbols",
+  "kind": "symbol"
+ },
+ {
+  "id": "nej",
+  "subject": "a person shaking their head with a red cross beside them",
+  "kind": "symbol"
+ },
+ {
+  "id": "slut",
+  "subject": "an empty bowl with a red cross over it",
+  "kind": "symbol"
+ },
+ {
+  "id": "forskola",
+  "subject": "a small house with a sun, a swing and two children outside",
+  "kind": "symbol"
+ },
+ {
+  "id": "kissa",
+  "subject": "a person standing in front of a toilet, seen from the side",
+  "kind": "symbol"
+ },
+ {
+  "id": "hund",
+  "subject": "a dog standing seen from the side, with a collar and its tail up",
+  "kind": "symbol"
+ },
+ {
+  "id": "katt",
+  "subject": "a cat sitting seen from the side, with a long curled tail",
+  "kind": "symbol"
+ },
+ {
+  "id": "hast",
+  "subject": "a horse standing seen from the side, with a mane and a tail",
+  "kind": "symbol"
+ },
+ {
+  "id": "fagel",
+  "subject": "a small bird standing seen from the side, with a beak and a tail",
+  "kind": "symbol"
+ },
+ {
+  "id": "ko",
+  "subject": "a cow standing seen from the side, with spots and an udder",
+  "kind": "symbol"
+ },
+ {
+  "id": "kanin",
+  "subject": "a rabbit sitting with long ears and a round tail",
+  "kind": "symbol"
+ },
+ {
+  "id": "gris",
+  "subject": "a pig standing seen from the side, with a snout and a curly tail",
+  "kind": "symbol"
+ },
+ {
+  "id": "mandag",
+  "subject": "a single calendar leaf with rounded corners, filled green, with a small tab on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "tisdag",
+  "subject": "a single calendar leaf with rounded corners, filled blue, with a small tab on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "onsdag",
+  "subject": "a single calendar leaf with rounded corners, filled white, with a small tab on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "torsdag",
+  "subject": "a single calendar leaf with rounded corners, filled brown, with a small tab on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "fredag",
+  "subject": "a single calendar leaf with rounded corners, filled yellow, with a small tab on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "lordag",
+  "subject": "a single calendar leaf with rounded corners, filled pink, with a small tab on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "sondag",
+  "subject": "a single calendar leaf with rounded corners, filled red, with a small tab on top",
+  "kind": "symbol"
+ },
+ {
+  "id": "ja",
+  "subject": "a person giving a thumbs up",
+  "kind": "symbol"
+ },
+ {
+  "id": "mer",
+  "subject": "a bowl with a plus sign above and a hand reaching toward it",
+  "kind": "symbol"
+ },
+ {
+  "id": "fritids",
+  "subject": "a school building with a football and a paintbrush beside it",
+  "kind": "symbol"
+ }
+]
