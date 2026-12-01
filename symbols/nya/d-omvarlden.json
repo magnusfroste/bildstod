@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "vardcentral",
+  "namn": "Vårdcentral",
+  "kategori": "platser",
+  "sokord": [
+   "vårdcentral",
+   "hälsocentral",
+   "läkarmottagning",
+   "vård",
+   "klinik"
+  ],
+  "subject": "a small clinic building with a green medical cross on its front wall, no text"
+ },
+ {
+  "id": "frisor",
+  "namn": "Frisör",
+  "kategori": "platser",
+  "sokord": [
+   "frisör",
+   "frisersalong",
+   "klippa håret",
+   "salong",
+   "hårklippning"
+  ],
+  "subject": "a salon chair facing a round mirror with scissors and a comb beside it, no text"
+ },
+ {
+  "id": "park",
+  "namn": "Park",
+  "kategori": "platser",
+  "sokord": [
+   "park",
+   "grönområde",
+   "bänk",
+   "träd",
+   "utomhus"
+  ],
+  "subject": "a park bench under one leafy tree with a small flower bed, no text"
+ },
+ {
+  "id": "strand",
+  "namn": "Strand",
+  "kategori": "platser",
+  "sokord": [
+   "strand",
+   "badstrand",
+   "sand",
+   "beach",
+   "sommar"
+  ],
+  "subject": "a sandy beach with a striped parasol, a bucket and gentle wave lines, no text"
+ },
+ {
+  "id": "sjo",
+  "namn": "Sjö",
+  "kategori": "platser",
+  "sokord": [
+   "sjö",
+   "vatten",
+   "insjö",
+   "brygga",
+   "bada"
+  ],
+  "subject": "a round blue lake with two small wave lines and a wooden jetty, no text"
+ },
+ {
+  "id": "busshallplats",
+  "namn": "Busshållplats",
+  "kategori": "platser",
+  "sokord": [
+   "busshållplats",
+   "hållplats",
+   "buss",
+   "vänta",
+   "skylt"
+  ],
+  "subject": "a bus stop sign on a pole beside a small bench and shelter roof, no text"
+ },
+ {
+  "id": "station",
+  "namn": "Station",
+  "kategori": "platser",
+  "sokord": [
+   "station",
+   "järnvägsstation",
+   "tåg",
+   "perrong",
+   "resa"
+  ],
+  "subject": "a station building with a clock above the entrance and a small train beside it, no text"
+ },
+ {
+  "id": "flygplats",
+  "namn": "Flygplats",
+  "kategori": "platser",
+  "sokord": [
+   "flygplats",
+   "flyg",
+   "flygplan",
+   "resa",
+   "terminal"
+  ],
+  "subject": "a control tower beside a runway with a small airplane taking off, no text"
+ },
+ {
+  "id": "restaurang",
+  "namn": "Restaurang",
+  "kategori": "platser",
+  "sokord": [
+   "restaurang",
+   "äta ute",
+   "mat",
+   "bord",
+   "servitör"
+  ],
+  "subject": "a restaurant table with a plate, cutlery and a small candle, no text"
+ },
+ {
+  "id": "cafe",
+  "namn": "Café",
+  "kategori": "platser",
+  "sokord": [
+   "café",
+   "fika",
+   "kaffe",
+   "kafé",
+   "bulle"
+  ],
+  "subject": "a coffee cup on a saucer with a small steam curl and a pastry, no text"
+ },
+ {
+  "id": "biograf",
+  "namn": "Biograf",
+  "kategori": "platser",
+  "sokord": [
+   "biograf",
+   "bio",
+   "film",
+   "popcorn",
+   "duk"
+  ],
+  "subject": "a cinema screen with a striped curtain and a bucket of popcorn, no text"
+ },
+ {
+  "id": "museum",
+  "namn": "Museum",
+  "kategori": "platser",
+  "sokord": [
+   "museum",
+   "konst",
+   "utställning",
+   "tavla",
+   "kultur"
+  ],
+  "subject": "a building with four columns and a framed painting on its wall, no text"
+ },
+ {
+  "id": "kyrka",
+  "namn": "Kyrka",
+  "kategori": "platser",
+  "sokord": [
+   "kyrka",
+   "gudstjänst",
+   "torn",
+   "kors",
+   "församling"
+  ],
+  "subject": "a small church with a pointed steeple and a round window, no text"
+ },
+ {
+  "id": "moske",
+  "namn": "Moské",
+  "kategori": "platser",
+  "sokord": [
+   "moské",
+   "bön",
+   "kupol",
+   "minaret",
+   "islam"
+  ],
+  "subject": "a mosque with a large dome and one slender minaret, no text"
+ },
+ {
+  "id": "forskoa",
+  "namn": "Förskola",
+  "kategori": "platser",
+  "sokord": [
+   "förskola",
+   "dagis",
+   "barn",
+   "leka",
+   "fröken"
+  ],
+  "subject": "a low building with a sun on the wall and a small tricycle outside, no text"
+ },
+ {
+  "id": "fritids",
+  "namn": "Fritids",
+  "kategori": "platser",
+  "sokord": [
+   "fritids",
+   "fritidshem",
+   "eftermiddag",
+   "leka",
+   "barn"
+  ],
+  "subject": "a playroom shelf with a toy block, a ball and a row of coat hooks, no text"
+ },
+ {
+  "id": "torg",
+  "namn": "Torg",
+  "kategori": "platser",
+  "sokord": [
+   "torg",
+   "marknad",
+   "stånd",
+   "stad",
+   "handla"
+  ],
+  "subject": "an open square with a market stall, a crate of apples and cobblestone dots, no text"
+ },
+ {
+  "id": "bondgard",
+  "namn": "Bondgård",
+  "kategori": "platser",
+  "sokord": [
+   "bondgård",
+   "gård",
+   "lada",
+   "lantbruk",
+   "djur"
+  ],
+  "subject": "a red barn with a silo and a small fence beside it, no text"
+ },
+ {
+  "id": "zoo",
+  "namn": "Zoo",
+  "kategori": "platser",
+  "sokord": [
+   "zoo",
+   "djurpark",
+   "djur",
+   "giraff",
+   "besöka"
+  ],
+  "subject": "a zoo gate with a giraffe head peeking above the fence, no text"
+ },
+ {
+  "id": "brandstation",
+  "namn": "Brandstation",
+  "kategori": "platser",
+  "sokord": [
+   "brandstation",
+   "brandbil",
+   "brandman",
+   "utryckning",
+   "station"
+  ],
+  "subject": "a garage with a red fire engine parked in the open doorway, no text"
+ },
+ {
+  "id": "polisstation",
+  "namn": "Polisstation",
+  "kategori": "platser",
+  "sokord": [
+   "polisstation",
+   "polis",
+   "station",
+   "anmäla",
+   "trygghet"
+  ],
+  "subject": "a building with a blue lamp above the door and a star badge on the wall, no text"
+ },
+ {
+  "id": "apotek",
+  "namn": "Apotek",
+  "kategori": "platser",
+  "sokord": [
+   "apotek",
+   "medicin",
+   "grönt kors",
+   "hämta",
+   "recept"
+  ],
+  "subject": "a shop front with a green cross and a medicine bottle in the window, no text"
+ },
+ {
+  "id": "bank",
+  "namn": "Bank",
+  "kategori": "platser",
+  "sokord": [
+   "bank",
+   "pengar",
+   "spara",
+   "kort",
+   "kontor"
+  ],
+  "subject": "a building with a round coin sign above the door and coins by the step, no text"
+ },
+ {
+  "id": "hotell",
+  "namn": "Hotell",
+  "kategori": "platser",
+  "sokord": [
+   "hotell",
+   "sova",
+   "resa",
+   "rum",
+   "övernatta"
+  ],
+  "subject": "a tall building with a bed sign hanging above the entrance, no text"
+ },
+ {
+  "id": "postombud",
+  "namn": "Postombud",
+  "kategori": "platser",
+  "sokord": [
+   "postombud",
+   "post",
+   "paket",
+   "skicka",
+   "brev"
+  ],
+  "subject": "a counter with a parcel and a red postbox beside it, no text"
+ },
+ {
+  "id": "bensinstation",
+  "namn": "Bensinstation",
+  "kategori": "platser",
+  "sokord": [
+   "bensinstation",
+   "bensin",
+   "tanka",
+   "pump",
+   "bil"
+  ],
+  "subject": "a fuel pump with a hose nozzle under a flat canopy, no text"
+ },
+ {
+  "id": "fotbollsplan",
+  "namn": "Fotbollsplan",
+  "kategori": "platser",
+  "sokord": [
+   "fotbollsplan",
+   "fotboll",
+   "mål",
+   "plan",
+   "spela"
+  ],
+  "subject": "a soccer goal on green grass with a ball and a white line, no text"
+ },
+ {
+  "id": "byggarbetsplats",
+  "namn": "Byggarbetsplats",
+  "kategori": "platser",
+  "sokord": [
+   "byggarbetsplats",
+   "bygge",
+   "kran",
+   "arbete",
+   "hus"
+  ],
+  "subject": "a crane lifting a brick above a small stack of planks, no text"
+ },
+ {
+  "id": "hamn",
+  "namn": "Hamn",
+  "kategori": "platser",
+  "sokord": [
+   "hamn",
+   "båt",
+   "brygga",
+   "fiskare",
+   "sjö"
+  ],
+  "subject": "a wooden pier with a moored boat, a bollard and two seagulls, no text"
+ },
+ {
+  "id": "parkeringsplats",
+  "namn": "Parkeringsplats",
+  "kategori": "platser",
+  "sokord": [
+   "parkeringsplats",
+   "parkering",
+   "bil",
+   "p-plats",
+   "stanna"
+  ],
+  "subject": "a parking space marked by white lines with a small car and a pole sign, no text"
+ },
+ {
+  "id": "syster",
+  "namn": "Syster",
+  "kategori": "manniskor",
+  "sokord": [
+   "syster",
+   "syrra",
+   "flicka",
+   "familj",
+   "storasyster"
+  ],
+  "subject": "a girl figure with a ponytail and a small heart on her shirt, no text"
+ },
+ {
+  "id": "bror",
+  "namn": "Bror",
+  "kategori": "manniskor",
+  "sokord": [
+   "bror",
+   "brorsa",
+   "pojke",
+   "familj",
+   "storebror"
+  ],
+  "subject": "a boy figure with a baseball cap and a striped shirt, no text"
+ },
+ {
+  "id": "farmor",
+  "namn": "Farmor",
+  "kategori": "manniskor",
+  "sokord": [
+   "farmor",
+   "mormor",
+   "gammal",
+   "familj",
+   "barnbarn"
+  ],
+  "subject": "an elderly woman figure with a bun, glasses and a knitted cardigan, no text"
+ },
+ {
+  "id": "farfar",
+  "namn": "Farfar",
+  "kategori": "manniskor",
+  "sokord": [
+   "farfar",
+   "morfar",
+   "gammal",
+   "familj",
+   "barnbarn"
+  ],
+  "subject": "an elderly man figure with glasses, a flat cap and a walking stick, no text"
+ },
+ {
+  "id": "moster",
+  "namn": "Moster",
+  "kategori": "manniskor",
+  "sokord": [
+   "moster",
+   "tant",
+   "familj",
+   "släkt",
+   "kvinna"
+  ],
+  "subject": "a woman figure with a shoulder bag and a flower on her blouse, no text"
+ },
+ {
+  "id": "faster",
+  "namn": "Faster",
+  "kategori": "manniskor",
+  "sokord": [
+   "faster",
+   "tant",
+   "familj",
+   "släkt",
+   "kvinna"
+  ],
+  "subject": "a woman figure with a scarf around her neck and a small gift box, no text"
+ },
+ {
+  "id": "morbror",
+  "namn": "Morbror",
+  "kategori": "manniskor",
+  "sokord": [
+   "morbror",
+   "farbror",
+   "familj",
+   "släkt",
+   "man"
+  ],
+  "subject": "a man figure with a beard and a folded newspaper under his arm, no text"
+ },
+ {
+  "id": "farbror",
+  "namn": "Farbror",
+  "kategori": "manniskor",
+  "sokord": [
+   "farbror",
+   "morbror",
+   "familj",
+   "släkt",
+   "man"
+  ],
+  "subject": "a man figure with a moustache and a flat cap holding a mug, no text"
+ },
+ {
+  "id": "kusin",
+  "namn": "Kusin",
+  "kategori": "manniskor",
+  "sokord": [
+   "kusin",
+   "familj",
+   "släkt",
+   "barn",
+   "leka"
+  ],
+  "subject": "a child figure with a striped sweater waving one hand, no text"
+ },
+ {
+  "id": "bastis",
+  "namn": "Bästis",
+  "kategori": "manniskor",
+  "sokord": [
+   "bästis",
+   "kompis",
+   "vän",
+   "nära",
+   "tillsammans"
+  ],
+  "subject": "two child figures side by side with arms around shoulders and a heart above, no text"
+ },
+ {
+  "id": "granne",
+  "namn": "Granne",
+  "kategori": "manniskor",
+  "sokord": [
+   "granne",
+   "grannar",
+   "hus",
+   "bredvid",
+   "vinka"
+  ],
+  "subject": "a figure holding a key beside a small fence and two houses, no text"
+ },
+ {
+  "id": "rektor",
+  "namn": "Rektor",
+  "kategori": "manniskor",
+  "sokord": [
+   "rektor",
+   "chef",
+   "skola",
+   "kontor",
+   "vuxen"
+  ],
+  "subject": "an adult figure with a tie holding a folder in front of a door, no text"
+ },
+ {
+  "id": "skolskoterska",
+  "namn": "Skolsköterska",
+  "kategori": "manniskor",
+  "sokord": [
+   "skolsköterska",
+   "sjuksköterska",
+   "skola",
+   "plåster",
+   "hälsa"
+  ],
+  "subject": "a figure in a white coat with a stethoscope and a small bandage, no text"
+ },
+ {
+  "id": "polis",
+  "namn": "Polis",
+  "kategori": "manniskor",
+  "sokord": [
+   "polis",
+   "polisuniform",
+   "trygg",
+   "hjälpa",
+   "lag"
+  ],
+  "subject": "a figure in a police cap with a badge and a raised stop hand, no text"
+ },
+ {
+  "id": "brandman",
+  "namn": "Brandman",
+  "kategori": "manniskor",
+  "sokord": [
+   "brandman",
+   "brand",
+   "släcka",
+   "hjälm",
+   "utryckning"
+  ],
+  "subject": "a figure in a fire helmet and thick jacket holding a coiled hose, no text"
+ },
+ {
+  "id": "bibliotekarie",
+  "namn": "Bibliotekarie",
+  "kategori": "manniskor",
+  "sokord": [
+   "bibliotekarie",
+   "bibliotek",
+   "böcker",
+   "låna",
+   "personal"
+  ],
+  "subject": "a figure holding a book and pushing a small trolley of books, no text"
+ },
+ {
+  "id": "vaktmastare",
+  "namn": "Vaktmästare",
+  "kategori": "manniskor",
+  "sokord": [
+   "vaktmästare",
+   "städ",
+   "reparera",
+   "skola",
+   "personal"
+  ],
+  "subject": "a figure in overalls holding a toolbox and a long-handled broom, no text"
+ },
+ {
+  "id": "dagisfroken",
+  "namn": "Förskollärare",
+  "kategori": "manniskor",
+  "sokord": [
+   "förskollärare",
+   "fröken",
+   "dagis",
+   "barn",
+   "personal"
+  ],
+  "subject": "a figure kneeling with open arms beside two small children, no text"
+ },
+ {
+  "id": "brevbarare",
+  "namn": "Brevbärare",
+  "kategori": "manniskor",
+  "sokord": [
+   "brevbärare",
+   "post",
+   "brev",
+   "dela ut",
+   "låda"
+  ],
+  "subject": "a figure with a mail bag handing a letter into a mailbox, no text"
+ },
+ {
+  "id": "snickare",
+  "namn": "Snickare",
+  "kategori": "manniskor",
+  "sokord": [
+   "snickare",
+   "hantverkare",
+   "hammare",
+   "trä",
+   "bygga"
+  ],
+  "subject": "a figure in a tool belt holding a hammer and a wooden plank, no text"
+ },
+ {
+  "id": "bonde",
+  "namn": "Bonde",
+  "kategori": "manniskor",
+  "sokord": [
+   "bonde",
+   "lantbrukare",
+   "gård",
+   "hö",
+   "djur"
+  ],
+  "subject": "a figure in a straw hat holding a pitchfork beside a hay bale, no text"
+ },
+ {
+  "id": "fiskare",
+  "namn": "Fiskare",
+  "kategori": "manniskor",
+  "sokord": [
+   "fiskare",
+   "fiske",
+   "fisk",
+   "båt",
+   "spö"
+  ],
+  "subject": "a figure in a rain hat holding a fishing rod with a fish on the line, no text"
+ },
+ {
+  "id": "servitor",
+  "namn": "Servitör",
+  "kategori": "manniskor",
+  "sokord": [
+   "servitör",
+   "restaurang",
+   "bricka",
+   "mat",
+   "personal"
+  ],
+  "subject": "a figure in an apron carrying a tray with a plate and glass, no text"
+ },
+ {
+  "id": "vaktare",
+  "namn": "Väktare",
+  "kategori": "manniskor",
+  "sokord": [
+   "väktare",
+   "vakt",
+   "uniform",
+   "trygg",
+   "lampa"
+  ],
+  "subject": "a figure in a uniform with a peaked cap and a small torch, no text"
+ },
+ {
+  "id": "bagare",
+  "namn": "Bagare",
+  "kategori": "manniskor",
+  "sokord": [
+   "bagare",
+   "baka",
+   "bröd",
+   "kock",
+   "deg"
+  ],
+  "subject": "a figure in a white apron and cap holding a loaf of bread, no text"
+ },
+ {
+  "id": "elefant",
+  "namn": "Elefant",
+  "kategori": "djur",
+  "sokord": [
+   "elefant",
+   "djur",
+   "snabel",
+   "stor",
+   "afrika"
+  ],
+  "subject": "a grey elephant standing in profile with a long trunk and one tusk, no text"
+ },
+ {
+  "id": "lejon",
+  "namn": "Lejon",
+  "kategori": "djur",
+  "sokord": [
+   "lejon",
+   "djur",
+   "man",
+   "kung",
+   "afrika"
+  ],
+  "subject": "a lion head with a big round mane and a calm face, no text"
+ },
+ {
+  "id": "tiger",
+  "namn": "Tiger",
+  "kategori": "djur",
+  "sokord": [
+   "tiger",
+   "djur",
+   "randig",
+   "kattdjur",
+   "afrika"
+  ],
+  "subject": "a tiger standing in profile with black stripes and a long tail, no text"
+ },
+ {
+  "id": "apa",
+  "namn": "Apa",
+  "kategori": "djur",
+  "sokord": [
+   "apa",
+   "djur",
+   "klättra",
+   "svans",
+   "banan"
+  ],
+  "subject": "a brown monkey sitting with a long curled tail and round ears, no text"
+ },
+ {
+  "id": "bjorn",
+  "namn": "Björn",
+  "kategori": "djur",
+  "sokord": [
+   "björn",
+   "djur",
+   "skog",
+   "brun",
+   "stor"
+  ],
+  "subject": "a brown bear standing on four legs with a round snout, no text"
+ },
+ {
+  "id": "varg",
+  "namn": "Varg",
+  "kategori": "djur",
+  "sokord": [
+   "varg",
+   "djur",
+   "skog",
+   "ulv",
+   "grå"
+  ],
+  "subject": "a grey wolf standing in profile with pointed ears and a bushy tail, no text"
+ },
+ {
+  "id": "radjur",
+  "namn": "Rådjur",
+  "kategori": "djur",
+  "sokord": [
+   "rådjur",
+   "djur",
+   "skog",
+   "hjort",
+   "antilop"
+  ],
+  "subject": "a small deer standing with thin legs and short branched antlers, no text"
+ },
+ {
+  "id": "sal",
+  "namn": "Säl",
+  "kategori": "djur",
+  "sokord": [
+   "säl",
+   "djur",
+   "hav",
+   "simma",
+   "grå"
+  ],
+  "subject": "a grey seal lying on its belly with flippers and whiskers, no text"
+ },
+ {
+  "id": "delfin",
+  "namn": "Delfin",
+  "kategori": "djur",
+  "sokord": [
+   "delfin",
+   "djur",
+   "hav",
+   "simma",
+   "hoppa"
+  ],
+  "subject": "a blue dolphin leaping in an arc above two wave lines, no text"
+ },
+ {
+  "id": "haj",
+  "namn": "Haj",
+  "kategori": "djur",
+  "sokord": [
+   "haj",
+   "djur",
+   "hav",
+   "fena",
+   "tänder"
+  ],
+  "subject": "a grey shark in profile with a tall dorsal fin and open mouth, no text"
+ },
+ {
+  "id": "pingvin",
+  "namn": "Pingvin",
+  "kategori": "djur",
+  "sokord": [
+   "pingvin",
+   "djur",
+   "is",
+   "fågel",
+   "svartvit"
+  ],
+  "subject": "a black and white penguin standing upright with orange feet, no text"
+ },
+ {
+  "id": "uggla",
+  "namn": "Uggla",
+  "kategori": "djur",
+  "sokord": [
+   "uggla",
+   "djur",
+   "fågel",
+   "natt",
+   "ögon"
+  ],
+  "subject": "a brown owl perched with big round eyes and small ear tufts, no text"
+ },
+ {
+  "id": "orn",
+  "namn": "Örn",
+  "kategori": "djur",
+  "sokord": [
+   "örn",
+   "djur",
+   "fågel",
+   "vingar",
+   "flyga"
+  ],
+  "subject": "an eagle with spread wings and a hooked yellow beak, front view, no text"
+ },
+ {
+  "id": "svan",
+  "namn": "Svan",
+  "kategori": "djur",
+  "sokord": [
+   "svan",
+   "djur",
+   "fågel",
+   "vit",
+   "vatten"
+  ],
+  "subject": "a white swan floating with a long curved neck and orange beak, no text"
+ },
+ {
+  "id": "anka",
+  "namn": "Anka",
+  "kategori": "djur",
+  "sokord": [
+   "anka",
+   "djur",
+   "fågel",
+   "vatten",
+   "näbb"
+  ],
+  "subject": "a yellow duck floating with a flat orange bill and one wing, no text"
+ },
+ {
+  "id": "hona",
+  "namn": "Höna",
+  "kategori": "djur",
+  "sokord": [
+   "höna",
+   "djur",
+   "fågel",
+   "ägg",
+   "gård"
+  ],
+  "subject": "a brown hen standing with a red comb and a small wing, no text"
+ },
+ {
+  "id": "tupp",
+  "namn": "Tupp",
+  "kategori": "djur",
+  "sokord": [
+   "tupp",
+   "djur",
+   "fågel",
+   "gala",
+   "gård"
+  ],
+  "subject": "a rooster standing with a red comb, wattle and curled tail feathers, no text"
+ },
+ {
+  "id": "get",
+  "namn": "Get",
+  "kategori": "djur",
+  "sokord": [
+   "get",
+   "djur",
+   "gård",
+   "horn",
+   "skägg"
+  ],
+  "subject": "a white goat standing with a small beard and curved horns, no text"
+ },
+ {
+  "id": "kamel",
+  "namn": "Kamel",
+  "kategori": "djur",
+  "sokord": [
+   "kamel",
+   "djur",
+   "öken",
+   "puckel",
+   "sand"
+  ],
+  "subject": "a brown camel with one hump standing in profile, no text"
+ },
+ {
+  "id": "giraff",
+  "namn": "Giraff",
+  "kategori": "djur",
+  "sokord": [
+   "giraff",
+   "djur",
+   "hals",
+   "fläckig",
+   "zoo"
+  ],
+  "subject": "a tall giraffe with a long neck and brown spots, no text"
+ },
+ {
+  "id": "zebra",
+  "namn": "Zebra",
+  "kategori": "djur",
+  "sokord": [
+   "zebra",
+   "djur",
+   "randig",
+   "häst",
+   "afrika"
+  ],
+  "subject": "a zebra standing in profile with black and white stripes, no text"
+ },
+ {
+  "id": "flodhast",
+  "namn": "Flodhäst",
+  "kategori": "djur",
+  "sokord": [
+   "flodhäst",
+   "djur",
+   "flod",
+   "stor",
+   "grå"
+  ],
+  "subject": "a grey hippo with a wide open mouth and tiny ears, no text"
+ },
+ {
+  "id": "krokodil",
+  "namn": "Krokodil",
+  "kategori": "djur",
+  "sokord": [
+   "krokodil",
+   "djur",
+   "grön",
+   "tänder",
+   "flod"
+  ],
+  "subject": "a green crocodile in profile with a long snout and ridged back, no text"
+ },
+ {
+  "id": "skoldpadda",
+  "namn": "Sköldpadda",
+  "kategori": "djur",
+  "sokord": [
+   "sköldpadda",
+   "djur",
+   "skal",
+   "långsam",
+   "grön"
+  ],
+  "subject": "a green turtle with a patterned shell and four short legs, no text"
+ },
+ {
+  "id": "hare",
+  "namn": "Hare",
+  "kategori": "djur",
+  "sokord": [
+   "hare",
+   "djur",
+   "öron",
+   "hoppa",
+   "snabb"
+  ],
+  "subject": "a brown hare sitting upright with two long ears, no text"
+ },
+ {
+  "id": "sparvagn",
+  "namn": "Spårvagn",
+  "kategori": "trafik",
+  "sokord": [
+   "spårvagn",
+   "tåg",
+   "spår",
+   "åka",
+   "stad"
+  ],
+  "subject": "a blue tram on rails with a pantograph and two windows, no text"
+ },
+ {
+  "id": "tunnelbana",
+  "namn": "Tunnelbana",
+  "kategori": "trafik",
+  "sokord": [
+   "tunnelbana",
+   "tåg",
+   "tunnel",
+   "åka",
+   "stad"
+  ],
+  "subject": "a subway train emerging from a round tunnel mouth, front view, no text"
+ },
+ {
+  "id": "moped",
+  "namn": "Moped",
+  "kategori": "trafik",
+  "sokord": [
+   "moped",
+   "åka",
+   "hjul",
+   "motor",
+   "liten"
+  ],
+  "subject": "a small moped with two wheels, handlebars and a round headlight, no text"
+ },
+ {
+  "id": "motorcykel",
+  "namn": "Motorcykel",
+  "kategori": "trafik",
+  "sokord": [
+   "motorcykel",
+   "mc",
+   "åka",
+   "hjul",
+   "motor"
+  ],
+  "subject": "a red motorcycle in profile with two wheels and handlebars, no text"
+ },
+ {
+  "id": "lastbil",
+  "namn": "Lastbil",
+  "kategori": "trafik",
+  "sokord": [
+   "lastbil",
+   "frakt",
+   "åka",
+   "hjul",
+   "stor"
+  ],
+  "subject": "a blue truck with a box trailer and three wheels, no text"
+ },
+ {
+  "id": "traktor",
+  "namn": "Traktor",
+  "kategori": "trafik",
+  "sokord": [
+   "traktor",
+   "gård",
+   "jordbruk",
+   "hjul",
+   "bonde"
+  ],
+  "subject": "a green tractor with big rear wheels and a small front wheel, no text"
+ },
+ {
+  "id": "flygplan",
+  "namn": "Flygplan",
+  "kategori": "trafik",
+  "sokord": [
+   "flygplan",
+   "flyga",
+   "resa",
+   "flygplats",
+   "pilot"
+  ],
+  "subject": "a white airplane in profile with two wings and a tail fin, no text"
+ },
+ {
+  "id": "helikopter",
+  "namn": "Helikopter",
+  "kategori": "trafik",
+  "sokord": [
+   "helikopter",
+   "flyga",
+   "rotor",
+   "resa",
+   "rädda"
+  ],
+  "subject": "a helicopter with a round body, tail rotor and spinning top rotor, no text"
+ },
+ {
+  "id": "bat",
+  "namn": "Båt",
+  "kategori": "trafik",
+  "sokord": [
+   "båt",
+   "ro",
+   "vatten",
+   "sjö",
+   "åka"
+  ],
+  "subject": "a small rowing boat with two oars on gentle wave lines, no text"
+ },
+ {
+  "id": "farja",
+  "namn": "Färja",
+  "kategori": "trafik",
+  "sokord": [
+   "färja",
+   "båt",
+   "åka",
+   "bil",
+   "vatten"
+  ],
+  "subject": "a ferry with a flat deck, two windows and a small car aboard, no text"
+ },
+ {
+  "id": "fartyg",
+  "namn": "Fartyg",
+  "kategori": "trafik",
+  "sokord": [
+   "fartyg",
+   "skepp",
+   "last",
+   "hamn",
+   "vatten"
+  ],
+  "subject": "a large cargo ship with a tall bridge and stacked containers, no text"
+ },
+ {
+  "id": "kanot",
+  "namn": "Kanot",
+  "kategori": "trafik",
+  "sokord": [
+   "kanot",
+   "paddla",
+   "vatten",
+   "båt",
+   "sjö"
+  ],
+  "subject": "a red canoe with one paddle and a pointed bow, no text"
+ },
+ {
+  "id": "sparkcykel",
+  "namn": "Sparkcykel",
+  "kategori": "trafik",
+  "sokord": [
+   "sparkcykel",
+   "åka",
+   "hjul",
+   "stå",
+   "stad"
+  ],
+  "subject": "a kick scooter with two wheels, a deck and tall handlebars, no text"
+ },
+ {
+  "id": "rullskridskor",
+  "namn": "Rullskridskor",
+  "kategori": "trafik",
+  "sokord": [
+   "rullskridskor",
+   "åka",
+   "hjul",
+   "skridskor",
+   "lek"
+  ],
+  "subject": "a single roller skate with four wheels and a high boot, no text"
+ },
+ {
+  "id": "trafikljus",
+  "namn": "Trafikljus",
+  "kategori": "trafik",
+  "sokord": [
+   "trafikljus",
+   "ljus",
+   "röd",
+   "grön",
+   "stanna"
+  ],
+  "subject": "a traffic light with red, yellow and green round lamps, no text"
+ },
+ {
+  "id": "overgangsstalle",
+  "namn": "Övergångsställe",
+  "kategori": "trafik",
+  "sokord": [
+   "övergångsställe",
+   "zebraränder",
+   "gå",
+   "väg",
+   "trafik"
+  ],
+  "subject": "a zebra crossing with white stripes across a grey road, no text"
+ },
+ {
+  "id": "vagskylt",
+  "namn": "Vägskylt",
+  "kategori": "trafik",
+  "sokord": [
+   "vägskylt",
+   "skylt",
+   "pil",
+   "väg",
+   "trafik"
+  ],
+  "subject": "a blue road sign with a white arrow pointing right, no text"
+ },
+ {
+  "id": "stoppskylt",
+  "namn": "Stoppskylt",
+  "kategori": "trafik",
+  "sokord": [
+   "stoppskylt",
+   "stopp",
+   "skylt",
+   "röd",
+   "trafik"
+  ],
+  "subject": "a red octagonal stop sign on a grey pole, blank center, no text"
+ },
+ {
+  "id": "bilbalte",
+  "namn": "Bilbälte",
+  "kategori": "trafik",
+  "sokord": [
+   "bilbälte",
+   "bälte",
+   "säkerhet",
+   "bil",
+   "spänn"
+  ],
+  "subject": "a car seat belt buckle with a diagonal strap across a seat, no text"
+ },
+ {
+  "id": "rondell",
+  "namn": "Rondell",
+  "kategori": "trafik",
+  "sokord": [
+   "rondell",
+   "cirkulation",
+   "väg",
+   "bil",
+   "trafik"
+  ],
+  "subject": "a roundabout seen from above with a centre island and three roads, no text"
+ },
+ {
+  "id": "bro",
+  "namn": "Bro",
+  "kategori": "trafik",
+  "sokord": [
+   "bro",
+   "vatten",
+   "gå",
+   "över",
+   "väg"
+  ],
+  "subject": "an arched bridge over blue water with two railings, no text"
+ },
+ {
+  "id": "tunnel",
+  "namn": "Tunnel",
+  "kategori": "trafik",
+  "sokord": [
+   "tunnel",
+   "mörk",
+   "väg",
+   "tåg",
+   "under"
+  ],
+  "subject": "a road disappearing into a dark arched tunnel mouth in a hill, no text"
+ },
+ {
+  "id": "cykelhjalme",
+  "namn": "Cykelhjälm",
+  "kategori": "trafik",
+  "sokord": [
+   "cykelhjälm",
+   "hjälm",
+   "cykel",
+   "säkerhet",
+   "huvud"
+  ],
+  "subject": "a bicycle helmet with ventilation slots and a chin strap, no text"
+ },
+ {
+  "id": "trafikkon",
+  "namn": "Trafikkon",
+  "kategori": "trafik",
+  "sokord": [
+   "trafikkon",
+   "kon",
+   "orange",
+   "väg",
+   "bygge"
+  ],
+  "subject": "an orange traffic cone with two white stripes on a flat base, no text"
+ },
+ {
+  "id": "vag",
+  "namn": "Väg",
+  "kategori": "trafik",
+  "sokord": [
+   "väg",
+   "gata",
+   "åka",
+   "bil",
+   "asfalt"
+  ],
+  "subject": "a grey road curving into the distance with a dashed centre line, no text"
+ }
+]
