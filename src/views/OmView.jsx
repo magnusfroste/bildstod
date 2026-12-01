@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { symbolUrl } from '../lib/api.js';
 
 const ROADMAP = [
-  ['Fas 1 – kärnan', '≈ 1 270 bilder', 'Skoldagens ämnen, vardagsrutiner, instruktioner, känslor, människor, platser, mat, föremål, djur och tid. Täcker en hel dag för ett barn.'],
+  ['Fas 1 – kärnan', '≈ 1 300 bilder', 'Skoldagens ämnen, vardagsrutiner, instruktioner, känslor, människor, platser, mat, föremål, djur och tid. Täcker en hel dag för ett barn.'],
   ['Fas 2 – bredd', '≈ 1 500 bilder', 'Fler nyanser: kläder i detalj, alla måltider, lekar, platser i samhället, årstider och högtider, kropp och hälsa.'],
   ['Fas 3 – djup', '≈ 10 000 bilder', 'Kombinatorik: sammansatta handlingar (”ta på dig jackan”), sekvenser, sociala situationer, skolans alla ämnen och moment, yrken och vardagsliv i detalj.'],
 ];

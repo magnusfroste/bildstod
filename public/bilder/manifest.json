@@ -2747,5 +2747,346 @@
    "leka",
    "barn"
   ]
+ },
+ {
+  "id": "tack",
+  "namn": "Tack",
+  "kategori": "socialt",
+  "sokord": [
+   "tack",
+   "snäll",
+   "gåva",
+   "tacksam"
+  ]
+ },
+ {
+  "id": "forlat",
+  "namn": "Förlåt",
+  "kategori": "socialt",
+  "sokord": [
+   "förlåt",
+   "ledsen",
+   "förlåtelse",
+   "ånger"
+  ]
+ },
+ {
+  "id": "varsagod",
+  "namn": "Varsågod",
+  "kategori": "socialt",
+  "sokord": [
+   "varsågod",
+   "ge",
+   "räcka",
+   "hjälpa"
+  ]
+ },
+ {
+  "id": "hej",
+  "namn": "Hej",
+  "kategori": "socialt",
+  "sokord": [
+   "hej",
+   "hälsa",
+   "vinka",
+   "möta"
+  ]
+ },
+ {
+  "id": "hejda",
+  "namn": "Hej då",
+  "kategori": "socialt",
+  "sokord": [
+   "hej då",
+   "avsked",
+   "gå hem",
+   "vinka"
+  ]
+ },
+ {
+  "id": "jag_vet_inte",
+  "namn": "Jag vet inte",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vet inte",
+   "osäker",
+   "fråga",
+   "svar"
+  ]
+ },
+ {
+  "id": "jag_forstar_inte",
+  "namn": "Jag förstår inte",
+  "kategori": "kommunikation",
+  "sokord": [
+   "förstår inte",
+   "oklar",
+   "fråga",
+   "hjälp"
+  ]
+ },
+ {
+  "id": "sag_igen",
+  "namn": "Säg igen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "säg igen",
+   "upprepa",
+   "hörde inte",
+   "igen"
+  ]
+ },
+ {
+  "id": "jag_vill_inte",
+  "namn": "Jag vill inte",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vill inte",
+   "nej",
+   "motstånd",
+   "vägra"
+  ]
+ },
+ {
+  "id": "jag_vill_ha",
+  "namn": "Jag vill ha",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vill ha",
+   "önska",
+   "be om",
+   "peka"
+  ]
+ },
+ {
+  "id": "hjalp_mig",
+  "namn": "Hjälp mig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "hjälp",
+   "stöd",
+   "behöver",
+   "fråga"
+  ]
+ },
+ {
+  "id": "jag_behover_paus",
+  "namn": "Jag behöver paus",
+  "kategori": "behov",
+  "sokord": [
+   "paus",
+   "vila",
+   "stopp",
+   "behöver"
+  ]
+ },
+ {
+  "id": "sta_i_led",
+  "namn": "Stå i led",
+  "kategori": "skola",
+  "sokord": [
+   "led",
+   "kö",
+   "ställa sig",
+   "ordning"
+  ]
+ },
+ {
+  "id": "valfri_aktivitet",
+  "namn": "Valfri aktivitet",
+  "kategori": "skola",
+  "sokord": [
+   "välja",
+   "aktivitet",
+   "fri",
+   "leka"
+  ]
+ },
+ {
+  "id": "pararbete",
+  "namn": "Pararbete",
+  "kategori": "skola",
+  "sokord": [
+   "par",
+   "arbeta",
+   "tillsammans",
+   "två"
+  ]
+ },
+ {
+  "id": "hopplasning",
+  "namn": "Högläsning",
+  "kategori": "skola",
+  "sokord": [
+   "högläsning",
+   "läsa",
+   "bok",
+   "berättelse"
+  ]
+ },
+ {
+  "id": "tyst_lasning",
+  "namn": "Tyst läsning",
+  "kategori": "skola",
+  "sokord": [
+   "tyst",
+   "läsa",
+   "bok",
+   "koncentrera"
+  ]
+ },
+ {
+  "id": "byta_om",
+  "namn": "Byta om",
+  "kategori": "skola",
+  "sokord": [
+   "byta om",
+   "omklädning",
+   "idrott",
+   "kläder"
+  ]
+ },
+ {
+  "id": "ga_ut",
+  "namn": "Gå ut",
+  "kategori": "skola",
+  "sokord": [
+   "gå ut",
+   "utomhus",
+   "dörr",
+   "rast"
+  ]
+ },
+ {
+  "id": "kom_in",
+  "namn": "Kom in",
+  "kategori": "skola",
+  "sokord": [
+   "kom in",
+   "dörr",
+   "in",
+   "komma"
+  ]
+ },
+ {
+  "id": "lamna_in",
+  "namn": "Lämna in",
+  "kategori": "skola",
+  "sokord": [
+   "lämna",
+   "in",
+   "papper",
+   "klar"
+  ]
+ },
+ {
+  "id": "ta_fram",
+  "namn": "Ta fram",
+  "kategori": "skola",
+  "sokord": [
+   "ta fram",
+   "plocka fram",
+   "bok",
+   "börja"
+  ]
+ },
+ {
+  "id": "stada_efter_sig",
+  "namn": "Städa efter sig",
+  "kategori": "skola",
+  "sokord": [
+   "städa",
+   "plocka undan",
+   "efter",
+   "ordning"
+  ]
+ },
+ {
+  "id": "torka_bordet",
+  "namn": "Torka bordet",
+  "kategori": "skola",
+  "sokord": [
+   "torka",
+   "bord",
+   "trasa",
+   "städa"
+  ]
+ },
+ {
+  "id": "halla_handen",
+  "namn": "Hålla handen",
+  "kategori": "socialt",
+  "sokord": [
+   "hålla handen",
+   "tillsammans",
+   "trygg",
+   "kompis"
+  ]
+ },
+ {
+  "id": "titta_har",
+  "namn": "Titta här",
+  "kategori": "instruktioner",
+  "sokord": [
+   "titta",
+   "här",
+   "uppmärksamhet",
+   "se"
+  ]
+ },
+ {
+  "id": "lyssna_har",
+  "namn": "Lyssna här",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lyssna",
+   "här",
+   "öra",
+   "uppmärksamhet"
+  ]
+ },
+ {
+  "id": "sag_till",
+  "namn": "Säg till",
+  "kategori": "kommunikation",
+  "sokord": [
+   "säg till",
+   "berätta",
+   "vuxen",
+   "hjälp"
+  ]
+ },
+ {
+  "id": "horselskydd",
+  "namn": "Hörselskydd",
+  "kategori": "foremal",
+  "sokord": [
+   "hörselskydd",
+   "ljud",
+   "öron",
+   "skydda"
+  ]
+ },
+ {
+  "id": "larm",
+  "namn": "Larm",
+  "kategori": "foremal",
+  "sokord": [
+   "larm",
+   "brand",
+   "varna",
+   "ljud"
+  ]
+ },
+ {
+  "id": "vila_oga",
+  "namn": "Vila ögonen",
+  "kategori": "behov",
+  "sokord": [
+   "vila",
+   "ögon",
+   "stänga",
+   "trött"
+  ]
  }
 ]

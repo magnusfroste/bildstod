@@ -21,6 +21,16 @@ export const DESIGN = {
   forbjudet: ['text, bokstäver och siffror', 'skuggor och gradienter', 'bakgrundsmiljöer och landskap', 'tunna eller streckade konturer', 'foton eller 3D', 'flera konkurrerande motiv'],
   bra: ['en tydlig silhuett som går att känna igen i 32 px', 'symmetri och generösa mellanrum', 'samma perspektiv rakt framifrån', 'samma stil på människor: enkla, vänliga, utan ansiktsdetaljer utöver ögon och mun'],
   människor: 'Enkla figurer med rundat huvud, ingen hudfärg – använd en flat accentfärg. Samma kroppsproportioner i hela biblioteket.',
+  // Samma byggstenar som de stora symbolbiblioteken (Widgit, Boardmaker, ARASAAC)
+  // använder, så att en bild betyder samma sak här som i skolan i övrigt.
+  schema: [
+    'En roll (lärare, elev, kock) ritas som en hel figur som bär eller håller det som hör till rollen.',
+    'En handling ritas som en person som gör den, tillsammans med saken det gäller – aldrig bara saken.',
+    'Byggnader har samma husform; spetsigt tak för det lilla (hem, förskola), platt tak för det stora (skola, sjukhus), och det som utmärker stället ritas inuti.',
+    'Känslor och behov ritas som en hel figur med tydlig hållning, inte bara ett ansikte.',
+    'Ansikten finns bara på människor och djur – aldrig på mat, saker, väder eller byggnader.',
+    'Två liknande ord skiljer sig i form och sak, inte bara i färg.',
+  ],
 };
 
 // The exact prompt style our own generator uses. Agents should reuse it verbatim

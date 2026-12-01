@@ -34,6 +34,9 @@ ${DESIGN.forbjudet.map((f) => `- ${f}`).join('\n')}
 
 ## Bra bilder
 ${DESIGN.bra.map((b) => `- ${b}`).join('\n')}
+
+## Byggstenar (samma som Widgit, Boardmaker och ARASAAC)
+${DESIGN.schema.map((s) => `- ${s}`).join('\n')}
 `;
 
 export const TOOLS = [
