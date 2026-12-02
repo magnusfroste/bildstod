@@ -1,102 +1,102 @@
 [
  {
-  "id": "reflexvast",
-  "subject": "a bright yellow safety vest with two grey reflective stripes, no text",
+  "id": "stjarna",
+  "subject": "a simple five-pointed star, yellow",
   "kind": "symbol"
  },
  {
-  "id": "brandovning",
-  "subject": "a red fire alarm bell with two small sound arcs and a flame, no text",
+  "id": "vildsvin",
+  "subject": "a dark wild boar with two curved tusks and a bristly back, no text",
   "kind": "symbol"
  },
  {
-  "id": "inskolning",
-  "subject": "a small child holding an adult hand in front of an open door, warm colours, no text",
+  "id": "lamm",
+  "subject": "a small white lamb standing with curly wool and thin legs, no text",
   "kind": "symbol"
  },
  {
-  "id": "parlashing",
-  "subject": "two small figures sitting side by side sharing one open book, no text",
+  "id": "kalv",
+  "subject": "a young calf standing with a white patch on its forehead, no text",
   "kind": "symbol"
  },
  {
-  "id": "rastvakt",
-  "subject": "an adult figure with a yellow vest and a whistle on a string, no text",
+  "id": "killing",
+  "subject": "a small goat kid standing with tiny horns and a short beard, no text",
   "kind": "symbol"
  },
  {
-  "id": "omkladningsrum",
-  "subject": "a bench in front of three closed lockers with one open door, blue, no text",
+  "id": "fol",
+  "subject": "a young foal standing with long thin legs and a short mane, no text",
   "kind": "symbol"
  },
  {
-  "id": "skolhall",
-  "subject": "a simple corridor with three closed doors and a row of coat hooks, no text",
+  "id": "gas",
+  "subject": "a white goose standing with an orange beak and folded wings, no text",
   "kind": "symbol"
  },
  {
-  "id": "cykelstall",
-  "subject": "a metal bike rack with one simple bicycle parked in it, no text",
+  "id": "duva",
+  "subject": "a grey dove standing upright with a small beak and folded wings, no text",
   "kind": "symbol"
  },
  {
-  "id": "skolfotografi",
-  "subject": "a framed photo of a smiling child beside a small camera, no text",
+  "id": "mas",
+  "subject": "a white seagull standing with grey wings and a yellow beak, no text",
   "kind": "symbol"
  },
  {
-  "id": "skolbibliotek",
-  "subject": "a low bookshelf with four books and a small reading chair beside it, no text",
+  "id": "kraka",
+  "subject": "a black crow standing with a thick beak and folded wings, no text",
   "kind": "symbol"
  },
  {
-  "id": "laslaxa",
-  "subject": "an open book with a small house shape behind it and a bookmark, no text",
+  "id": "skata",
+  "subject": "a black and white magpie standing with a long tail, no text",
   "kind": "symbol"
  },
  {
-  "id": "skolmat",
-  "subject": "a lunch tray with a plate of food, a glass of milk and a slice of bread, no text",
+  "id": "hackspett",
+  "subject": "a woodpecker clinging to a short tree trunk with a red head, no text",
   "kind": "symbol"
  },
  {
-  "id": "klassfest",
-  "subject": "two balloons and a small cake with one candle on a table, no text",
+  "id": "blackfisk",
+  "subject": "a purple octopus with eight curling arms and two round eyes, no text",
   "kind": "symbol"
  },
  {
-  "id": "kissnodig",
-  "subject": "a child figure crossing its legs and holding its lower belly, no text",
+  "id": "krabba",
+  "subject": "a red crab with two big claws and eight legs, no text",
   "kind": "symbol"
  },
  {
-  "id": "bajsnodig",
-  "subject": "a child figure holding its bottom with a worried face, no text",
+  "id": "mussla",
+  "subject": "a closed blue mussel shell with ribbed lines, no text",
   "kind": "symbol"
  },
  {
-  "id": "somnig",
-  "subject": "a round face yawning with droopy eyes and a small moon, no text",
+  "id": "sjostjarna",
+  "subject": "an orange starfish with five rounded arms and small dots, no text",
   "kind": "symbol"
  },
  {
-  "id": "varm_om",
-  "subject": "a sweating face with wavy heat lines rising around it, no text",
+  "id": "nyckelpiga",
+  "subject": "a red ladybird with black dots and small antennae, no text",
   "kind": "symbol"
  },
  {
-  "id": "kall_om",
-  "subject": "a shivering figure hugging itself with small snowflakes, no text",
+  "id": "val",
+  "subject": "a blue whale with a rounded head and a small water spout, no text",
   "kind": "symbol"
  },
  {
-  "id": "frusen",
-  "subject": "a child figure shivering with chattering teeth and blue lips, no text",
+  "id": "papegoja",
+  "subject": "a green parrot perched on a branch with a curved beak, no text",
   "kind": "symbol"
  },
  {
-  "id": "yr",
-  "subject": "a face with spiral eyes and small stars circling the head, no text",
+  "id": "januari",
+  "subject": "a snowflake above a knitted mitten, blue and white, no text",
   "kind": "symbol"
  }
 ]
