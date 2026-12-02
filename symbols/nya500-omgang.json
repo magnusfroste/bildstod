@@ -1,0 +1,102 @@
+[
+ {
+  "id": "reflexvast",
+  "subject": "a bright yellow safety vest with two grey reflective stripes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "brandovning",
+  "subject": "a red fire alarm bell with two small sound arcs and a flame, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "inskolning",
+  "subject": "a small child holding an adult hand in front of an open door, warm colours, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "parlashing",
+  "subject": "two small figures sitting side by side sharing one open book, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rastvakt",
+  "subject": "an adult figure with a yellow vest and a whistle on a string, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "omkladningsrum",
+  "subject": "a bench in front of three closed lockers with one open door, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolhall",
+  "subject": "a simple corridor with three closed doors and a row of coat hooks, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "cykelstall",
+  "subject": "a metal bike rack with one simple bicycle parked in it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolfotografi",
+  "subject": "a framed photo of a smiling child beside a small camera, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolbibliotek",
+  "subject": "a low bookshelf with four books and a small reading chair beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "laslaxa",
+  "subject": "an open book with a small house shape behind it and a bookmark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolmat",
+  "subject": "a lunch tray with a plate of food, a glass of milk and a slice of bread, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "klassfest",
+  "subject": "two balloons and a small cake with one candle on a table, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kissnodig",
+  "subject": "a child figure crossing its legs and holding its lower belly, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bajsnodig",
+  "subject": "a child figure holding its bottom with a worried face, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "somnig",
+  "subject": "a round face yawning with droopy eyes and a small moon, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "varm_om",
+  "subject": "a sweating face with wavy heat lines rising around it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kall_om",
+  "subject": "a shivering figure hugging itself with small snowflakes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "frusen",
+  "subject": "a child figure shivering with chattering teeth and blue lips, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "yr",
+  "subject": "a face with spiral eyes and small stars circling the head, no text",
+  "kind": "symbol"
+ }
+]

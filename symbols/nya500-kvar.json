@@ -1,0 +1,2017 @@
+[
+ {
+  "id": "reflexvast",
+  "subject": "a bright yellow safety vest with two grey reflective stripes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "brandovning",
+  "subject": "a red fire alarm bell with two small sound arcs and a flame, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "inskolning",
+  "subject": "a small child holding an adult hand in front of an open door, warm colours, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "parlashing",
+  "subject": "two small figures sitting side by side sharing one open book, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rastvakt",
+  "subject": "an adult figure with a yellow vest and a whistle on a string, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "omkladningsrum",
+  "subject": "a bench in front of three closed lockers with one open door, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolhall",
+  "subject": "a simple corridor with three closed doors and a row of coat hooks, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "cykelstall",
+  "subject": "a metal bike rack with one simple bicycle parked in it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolfotografi",
+  "subject": "a framed photo of a smiling child beside a small camera, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolbibliotek",
+  "subject": "a low bookshelf with four books and a small reading chair beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "laslaxa",
+  "subject": "an open book with a small house shape behind it and a bookmark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skolmat",
+  "subject": "a lunch tray with a plate of food, a glass of milk and a slice of bread, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "klassfest",
+  "subject": "two balloons and a small cake with one candle on a table, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kissnodig",
+  "subject": "a child figure crossing its legs and holding its lower belly, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bajsnodig",
+  "subject": "a child figure holding its bottom with a worried face, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "somnig",
+  "subject": "a round face yawning with droopy eyes and a small moon, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "varm_om",
+  "subject": "a sweating face with wavy heat lines rising around it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kall_om",
+  "subject": "a shivering figure hugging itself with small snowflakes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "frusen",
+  "subject": "a child figure shivering with chattering teeth and blue lips, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "yr",
+  "subject": "a face with spiral eyes and small stars circling the head, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "illamaende",
+  "subject": "a pale green face holding a hand over the mouth, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ont_i_magen",
+  "subject": "a child figure bending over and holding its stomach, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ont_i_huvudet",
+  "subject": "a face holding both temples with a throbbing star above, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ont_i_halsen",
+  "subject": "a face holding its throat with a small red ache mark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ont_i_orat",
+  "subject": "a face holding one ear with small red ache lines beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ont_i_tanden",
+  "subject": "a face holding its cheek with a small white tooth and ache lines, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ont_i_ryggen",
+  "subject": "a figure bending backward with one hand on the lower back, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kliar",
+  "subject": "a hand scratching a forearm with small itch lines around, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "matt_mage",
+  "subject": "a round face with a hand on a full round belly and a small smile, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "jag",
+  "subject": "a simple child figure pointing at its own chest, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "du",
+  "subject": "a simple child figure pointing forward at another figure, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "vi",
+  "subject": "three simple figures standing together inside a rounded circle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "vill",
+  "subject": "a child figure reaching toward a toy with both hands open, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bra",
+  "subject": "a round smiling face giving a thumbs up hand, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "daligt",
+  "subject": "a round frowning face with a thumb pointing down, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "igen",
+  "subject": "a thick circular arrow looping back to a small star, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "samma",
+  "subject": "two identical blue blocks side by side with an equals sign, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "annat",
+  "subject": "a hand pointing to a different red block among blue blocks, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "var_ar",
+  "subject": "a figure looking around with one hand shading the eyes, question mark above, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nar",
+  "subject": "a clock face with a pointing hand and a small question mark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "vem",
+  "subject": "a group of three figures with a question mark above one, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "vad",
+  "subject": "an open hand holding up a small box with a question mark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hur",
+  "subject": "a figure scratching its head beside a question mark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sluta",
+  "subject": "a flat hand held up with a red circle around it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "forstar_inte",
+  "subject": "a round face with a puzzled frown and a big question mark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "jag_vet",
+  "subject": "a child figure with one finger raised and a small light bulb above, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kan_inte",
+  "subject": "a hand trying to lift a heavy box with a red cross beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mycket",
+  "subject": "two open hands holding a tall pile of blocks, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lite",
+  "subject": "a thumb and finger pinching a tiny crumb, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kanske",
+  "subject": "a hand tilting side to side with a question mark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "okej",
+  "subject": "a hand making an okay circle with fingers, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ursakta",
+  "subject": "a figure bowing slightly with one hand on the chest, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "varfor",
+  "subject": "a face with raised eyebrows and a question mark in a speech bubble, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "frustrerad",
+  "subject": "a child's face with clenched teeth, red cheeks and both fists raised, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skamsen",
+  "subject": "a child looking down with red cheeks and both hands over the mouth, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skyldig",
+  "subject": "a child glancing sideways with one sweat drop and hunched shoulders, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "modig",
+  "subject": "a child standing tall with fists on hips and a wide open smile, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "blyg",
+  "subject": "a child half hidden behind a raised hand with one eye peeking, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lattad",
+  "subject": "a child with closed eyes and a long outward breath, shoulders dropped, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nojd",
+  "subject": "a child with closed eyes and a calm small smile, hands folded, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "missnojd",
+  "subject": "a child with a flat mouth, lowered brows and one thumb pointing down, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sur",
+  "subject": "a child with a pouting mouth, crossed arms and narrowed eyes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "grinig",
+  "subject": "a child with a wrinkled nose, one squinting eye and mouth pulled aside, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fnissig",
+  "subject": "a child with both hands over the mouth and squeezed happy eyes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "allvarlig",
+  "subject": "a child with straight brows, a flat mouth and steady forward gaze, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "foralskad",
+  "subject": "a child with heart-shaped eyes, rosy cheeks and a soft smile, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "forvantansfull",
+  "subject": "a child leaning forward on tiptoe with wide bright eyes and clasped hands, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "otalig",
+  "subject": "a child tapping one foot with crossed arms and a tight mouth, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "overvaldigad",
+  "subject": "a child with both hands pressed to the head and wide overwhelmed eyes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "chockad",
+  "subject": "a child with huge round eyes, hands on both cheeks and open mouth, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bestamd",
+  "subject": "a child with firm brows, tight lips and one clenched fist forward, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tallrik",
+  "subject": "a round plate seen from above with a raised rim, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "glas",
+  "subject": "a clear drinking glass half filled with water, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mugg",
+  "subject": "a mug with a handle and two small steam curls, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skal",
+  "subject": "a wide bowl with a thick rim seen from the side, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gaffel",
+  "subject": "a fork with four tines and a rounded handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kniv",
+  "subject": "a table knife with a rounded blade and a handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sked",
+  "subject": "a spoon with an oval bowl and a long handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "servett",
+  "subject": "a folded square paper napkin with a diagonal crease, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kastrull",
+  "subject": "a saucepan with a lid and two side handles, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stekpanna",
+  "subject": "a frying pan with a long handle seen from above, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "slev",
+  "subject": "a ladle with a deep round bowl and a long handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kylskap",
+  "subject": "a tall fridge with two doors and two vertical handles, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "spis",
+  "subject": "a stove seen from the front with four round burners and three knobs, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ugn",
+  "subject": "an oven with a glass door and two round knobs above it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mikro",
+  "subject": "a microwave oven with a windowed door and four round buttons, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "vattenkokare",
+  "subject": "an electric kettle with a spout, a handle and a lid, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "brodrost",
+  "subject": "a toaster with two slices of bread popping up, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "diskborste",
+  "subject": "a dish brush with stiff bristles and a soap bubble, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "falukorv",
+  "subject": "three thick slices of sausage on a plate with a fork, pink and brown, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pyttipanna",
+  "subject": "a plate of small diced potato and meat cubes with a fried egg on top, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lasagne",
+  "subject": "a square portion of layered lasagne on a plate with a cheese top, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gryta",
+  "subject": "a cooking pot filled with chunky stew and two steam curls, brown and orange, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fruktsallad",
+  "subject": "a bowl with chunks of apple, banana and melon and a small spoon, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "semla",
+  "subject": "a round bun filled with cream and topped with a small lid and icing sugar, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "chips",
+  "subject": "an open bag of crisps with three curved crisps spilling out, yellow, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "popcorn",
+  "subject": "a striped paper box overflowing with fluffy popcorn, red and white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "choklad",
+  "subject": "a chocolate bar with two squares broken off beside it, brown wrapper, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fruktkram",
+  "subject": "a bowl of pink fruit cream with three small berries on top, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kvarg",
+  "subject": "a small quark tub with a spoon and a few berries beside it, white and blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hummus",
+  "subject": "a shallow bowl of hummus with a swirl, olive oil and three chickpeas, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kottfarssas",
+  "subject": "a saucepan filled with chunky tomato meat sauce and a wooden spoon, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nudlar",
+  "subject": "a bowl of curly noodles with two chopsticks resting on the rim, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "dumplings",
+  "subject": "three folded dumplings in a bamboo steamer basket, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "raggmunk",
+  "subject": "two round potato pancakes on a plate with a spoon of lingonberry, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "blodpudding",
+  "subject": "two dark slices of blood pudding on a plate with lingonberries, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pommes",
+  "subject": "a paper cone filled with straight golden fries, red and yellow, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "keso",
+  "subject": "a bowl of lumpy cottage cheese with a spoon and a tomato slice, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bacon",
+  "subject": "three wavy strips of fried bacon on a plate, red and brown, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "filmjolk",
+  "subject": "a tall carton of filmjölk beside a bowl with flakes on top, blue and white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "chokladboll",
+  "subject": "three round chocolate balls covered in coconut flakes on a small plate, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "muffins",
+  "subject": "a muffin in a pleated paper cup with a rounded top and one berry, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "leverpastej",
+  "subject": "a rectangular slice of liver pâté on a piece of bread with a cucumber slice, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kaviar",
+  "subject": "a toothpaste-like tube of fish roe with a small red cap, blue and yellow, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sushi",
+  "subject": "three sushi rolls with rice and filling on a small wooden board, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kebab",
+  "subject": "a rolled kebab wrap with filling at one end and a paper sleeve, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gratang",
+  "subject": "a small oval dish of potato gratin with a golden cheese crust, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kaldolmar",
+  "subject": "three green cabbage rolls on a plate with a small brown sauce, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "muslibar",
+  "subject": "a rectangular cereal bar with visible oat flakes and a bite mark, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "axel",
+  "subject": "a single shoulder and upper arm seen from the front, flat skin tone, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "handled",
+  "subject": "a wrist joining a flat open hand and a forearm, front view, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fotled",
+  "subject": "a foot and ankle seen from the side with toes forward, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tunga",
+  "subject": "a single pink tongue sticking out of a closed mouth, front view, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lappar",
+  "subject": "a pair of closed lips seen from the front in soft pink, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kind",
+  "subject": "a child's cheek with a round rosy blush, close up front view, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "panna",
+  "subject": "a wide forehead above two eyebrows, close up front view, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ogonbryn",
+  "subject": "one thick dark eyebrow above a closed eyelid, close up, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nagel",
+  "subject": "a single fingernail on a fingertip seen from above, close up, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hud",
+  "subject": "a forearm with a small round mole and fine hairs, close up, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rygg",
+  "subject": "a child's bare back seen from behind with shoulders and a spine line, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lunga",
+  "subject": "a pair of pink lungs with a short windpipe between them, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "haka",
+  "subject": "a chin and lower jaw seen from the front, close up, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ta",
+  "subject": "a single big toe on a foot seen from above, close up, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hal",
+  "subject": "a heel and ankle seen from behind, flat skin tone, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nacke",
+  "subject": "the back of a neck with short hair above a collar, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "medicin",
+  "subject": "a small medicine bottle with two round pills beside it, yellow, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "forband",
+  "subject": "a rolled bandage with a short strip wrapped around a wrist, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "spruta",
+  "subject": "a plastic syringe with a needle and a plain barrel, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "armbage",
+  "subject": "a bent arm seen from the side with a pointed elbow, flat skin tone, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mossa",
+  "subject": "a knitted winter hat with a folded brim and a pompom, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "vantar",
+  "subject": "a pair of thick mittens with two thumbs, red, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "halsduk",
+  "subject": "a long scarf curled in a loop with fringed ends, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stovlar",
+  "subject": "a pair of tall rain boots standing side by side, yellow, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tvattmaskin",
+  "subject": "a front-loading washing machine with a round glass door, white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "diskmaskin",
+  "subject": "a dishwasher with an open door showing two plate racks, white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hink",
+  "subject": "a single plastic bucket with a curved metal handle, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sophink",
+  "subject": "a small lidded kitchen bin with a foot pedal, grey, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stada_badrum",
+  "subject": "a gloved hand scrubbing a white bathroom sink with a cloth, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stada_kok",
+  "subject": "a hand wiping a kitchen counter beside a stove with a cloth, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sopa",
+  "subject": "a broom sweeping a small pile of dust into a dustpan, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skura",
+  "subject": "a hand scrubbing floor tiles with a stiff brush and soap suds, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "byta_sangklader",
+  "subject": "two hands pulling a fresh white sheet over a mattress corner, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skriva_lista",
+  "subject": "a hand writing simple lines on a small notepad with a pencil, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "veckopeng",
+  "subject": "a small stack of gold coins beside a closed child's hand, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "spara_pengar",
+  "subject": "a pink piggy bank with a coin dropping into its slot, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "planbok",
+  "subject": "an open brown wallet with a few folded banknotes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nyckel",
+  "subject": "a single brass door key with a round bow and two teeth, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "dorr",
+  "subject": "a closed white door with a round handle and two hinges, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fonster",
+  "subject": "a closed window with four panes and a simple latch, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lampa",
+  "subject": "a table lamp with a round shade and a curved stem, warm yellow, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "element",
+  "subject": "a white wall radiator with vertical ribs and a small valve, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kran",
+  "subject": "a single chrome tap with a curved spout and one lever, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "badkar",
+  "subject": "a white bathtub with a curved rim and two small feet, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "toalettpapper",
+  "subject": "a roll of toilet paper with a loose hanging sheet, white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "soptunna",
+  "subject": "a large wheelie bin with a lid and two wheels, green, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "brevlada",
+  "subject": "a small metal mailbox on a post with a flap, red, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hiss",
+  "subject": "elevator doors with a call button panel beside them, steel, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mopp",
+  "subject": "a floor mop with a wide flat head and a long handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tvattkorg",
+  "subject": "a woven laundry basket with folded clothes on top, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "diskstall",
+  "subject": "a dish rack holding three upright plates and a cup, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "garderob",
+  "subject": "a tall wardrobe with two doors and round knobs, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "torktumlare",
+  "subject": "a tumble dryer with a round door and a control knob, white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "far_djur",
+  "subject": "a simple fluffy sheep with a dark face",
+  "kind": "symbol"
+ },
+ {
+  "id": "alg",
+  "subject": "a simple moose head with broad antlers, brown",
+  "kind": "symbol"
+ },
+ {
+  "id": "rav",
+  "subject": "a simple fox with a bushy tail, orange",
+  "kind": "symbol"
+ },
+ {
+  "id": "ekorre",
+  "subject": "a simple squirrel holding an acorn, red-brown",
+  "kind": "symbol"
+ },
+ {
+  "id": "igelkott",
+  "subject": "a simple hedgehog with soft spikes, brown",
+  "kind": "symbol"
+ },
+ {
+  "id": "bi",
+  "subject": "a simple bee with stripes and small wings, yellow",
+  "kind": "symbol"
+ },
+ {
+  "id": "fjaril",
+  "subject": "a simple butterfly with symmetric wings, blue and yellow",
+  "kind": "symbol"
+ },
+ {
+  "id": "spindel",
+  "subject": "a simple round spider with eight legs and a small web corner",
+  "kind": "symbol"
+ },
+ {
+  "id": "groda",
+  "subject": "a simple sitting frog with big eyes, green",
+  "kind": "symbol"
+ },
+ {
+  "id": "trad",
+  "subject": "a simple round-crown tree with a trunk, green",
+  "kind": "symbol"
+ },
+ {
+  "id": "blomma",
+  "subject": "a simple flower with five petals and a stem, red and yellow",
+  "kind": "symbol"
+ },
+ {
+  "id": "sol",
+  "subject": "a simple sun with a round face and short rays, yellow",
+  "kind": "symbol"
+ },
+ {
+  "id": "stjarna",
+  "subject": "a simple five-pointed star, yellow",
+  "kind": "symbol"
+ },
+ {
+  "id": "vildsvin",
+  "subject": "a dark wild boar with two curved tusks and a bristly back, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lamm",
+  "subject": "a small white lamb standing with curly wool and thin legs, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kalv",
+  "subject": "a young calf standing with a white patch on its forehead, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "killing",
+  "subject": "a small goat kid standing with tiny horns and a short beard, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fol",
+  "subject": "a young foal standing with long thin legs and a short mane, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gas",
+  "subject": "a white goose standing with an orange beak and folded wings, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "duva",
+  "subject": "a grey dove standing upright with a small beak and folded wings, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mas",
+  "subject": "a white seagull standing with grey wings and a yellow beak, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kraka",
+  "subject": "a black crow standing with a thick beak and folded wings, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skata",
+  "subject": "a black and white magpie standing with a long tail, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hackspett",
+  "subject": "a woodpecker clinging to a short tree trunk with a red head, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "blackfisk",
+  "subject": "a purple octopus with eight curling arms and two round eyes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "krabba",
+  "subject": "a red crab with two big claws and eight legs, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mussla",
+  "subject": "a closed blue mussel shell with ribbed lines, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sjostjarna",
+  "subject": "an orange starfish with five rounded arms and small dots, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nyckelpiga",
+  "subject": "a red ladybird with black dots and small antennae, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "val",
+  "subject": "a blue whale with a rounded head and a small water spout, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "papegoja",
+  "subject": "a green parrot perched on a branch with a curved beak, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "januari",
+  "subject": "a snowflake above a knitted mitten, blue and white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "februari",
+  "subject": "a red heart with a small snowflake beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mars",
+  "subject": "a white snowdrop flower growing beside a melting icicle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "april",
+  "subject": "a rain cloud with three drops above a small rubber boot, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "maj",
+  "subject": "a green leaf and one yellow flower bud on a short stem, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "juni",
+  "subject": "a red strawberry with a green top beside a small sun, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "juli",
+  "subject": "a striped beach ball under a bright sun, red and yellow, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "augusti",
+  "subject": "a tall sunflower with two leaves and a small apple at its base, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "september",
+  "subject": "a brown mushroom beside one falling orange leaf, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "oktober",
+  "subject": "an orange pumpkin with a curled stem and one falling leaf, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "november",
+  "subject": "a bare tree branch with two remaining leaves and a grey rain cloud, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "december",
+  "subject": "a lit candle in a simple holder with a snowflake beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "termin",
+  "subject": "a simple calendar grid block with a curved arrow around it, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "halvtimme",
+  "subject": "a round clock face with both hands pointing straight down, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kvart",
+  "subject": "a round clock face with one quarter of the face shaded, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "dygn",
+  "subject": "a sun and a moon at opposite ends of a circular arrow, yellow and blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "midnatt",
+  "subject": "a dark blue clock face with a small moon and two stars, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "eftermiddag",
+  "subject": "a low orange sun above a straight horizon line with a small clock, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ishall",
+  "subject": "an indoor ice rink with white ice and two low boards along the sides, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skridskobana",
+  "subject": "a frozen pond shaped oval with skate marks and a pair of ice skates, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skatepark",
+  "subject": "a concrete skate ramp with a curved quarter pipe and one skateboard, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hundpark",
+  "subject": "a fenced dog park with a wooden gate and a dog running inside, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "loppis",
+  "subject": "a folding table with used toys, a lamp and a small price tag, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "marknad",
+  "subject": "a market stall with a striped canopy and crates of apples below, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tivoli",
+  "subject": "a carousel with a striped roof and one painted horse, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nojespark",
+  "subject": "a roller coaster with one looping track and a small cart, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "camping",
+  "subject": "a pitched tent beside a small campfire and a folded chair, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stuga",
+  "subject": "a small red cottage with a white corner trim and one chimney, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "parkeringshus",
+  "subject": "a multi storey car park with open sides and one car on a ramp, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bilverkstad",
+  "subject": "a garage bay with a car lifted on a ramp and a toolbox beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tvattstuga",
+  "subject": "a laundry room with a front loading washing machine and a basket of clothes, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bageri",
+  "subject": "a bakery counter with a basket of bread and a cake on a stand, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "cykelverkstad",
+  "subject": "a bicycle turned upside down on a stand with a wrench beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "atervinningsstation",
+  "subject": "three recycling containers with round openings in green, blue and white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skidbacke",
+  "subject": "a snowy ski slope with a ski lift pole and one pair of skis, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bowlinghall",
+  "subject": "a bowling lane with one ball and three standing pins at the end, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "veterinarklinik",
+  "subject": "a clinic building with a paw print sign above the door, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gym",
+  "subject": "a gym room with a weight bench and a rack of dumbbells, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sjukskoterska",
+  "subject": "a figure in blue scrubs holding a small syringe and a clipboard, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "barnmorska",
+  "subject": "a figure in scrubs holding a newborn baby wrapped in a blanket, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tandhygienist",
+  "subject": "a figure in a face mask holding a small dental mirror and a tooth, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fotograf",
+  "subject": "a figure holding a camera up to one eye with a strap, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "specialpedagog",
+  "subject": "a figure sitting beside a child at a desk with letter blocks, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stadare",
+  "subject": "a figure in an apron holding a mop and a bucket, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "elektriker",
+  "subject": "a figure with a tool belt holding a screwdriver and a light bulb, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "malare",
+  "subject": "a figure on a small ladder holding a paint roller against a wall, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rormokare",
+  "subject": "a figure kneeling under a sink with a pipe wrench in hand, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mekaniker",
+  "subject": "a figure in overalls lying under a car holding a wrench, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pilot",
+  "subject": "a figure in a pilot uniform and cap holding a small airplane model, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tagvard",
+  "subject": "a figure in a uniform and cap holding a small ticket punch, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tranare",
+  "subject": "a figure in a tracksuit with a whistle around the neck and a ball, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sophamtare",
+  "subject": "a figure in a reflective vest lifting a rubbish bin toward a truck, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "simlarare",
+  "subject": "a figure standing at a pool edge with a whistle and a float, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lastbilschauffor",
+  "subject": "a figure sitting behind a large steering wheel in a truck cab, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "veterinar",
+  "subject": "a figure in a white coat holding a small dog on an examination table, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "barnskotare",
+  "subject": "a figure kneeling beside a small child tying a shoe, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tandskoterska",
+  "subject": "a figure in scrubs handing a small tray of dental tools to someone, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ambulans",
+  "subject": "a white ambulance van with a red stripe and one blue roof light, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "polisbil",
+  "subject": "a police car with a blue and red light bar on the roof, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "brandbil",
+  "subject": "a red fire engine with a ladder on top and a blue light, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sopbil",
+  "subject": "a green rubbish truck with a lifting arm and a bin at the back, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gravmaskin",
+  "subject": "a yellow excavator with a long arm and a digging bucket, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lyftkran",
+  "subject": "a tall yellow crane with a hook hanging from its long arm, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "betongbil",
+  "subject": "a concrete mixer truck with a rotating drum and a chute, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bargningsbil",
+  "subject": "a tow truck with a raised hook lifting the front of a car, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "elsparkcykel",
+  "subject": "an electric scooter with a standing deck and a tall handlebar, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "permobil",
+  "subject": "a motorized wheelchair with a joystick and a high backrest, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rullstol",
+  "subject": "a manual wheelchair with two large wheels and a seat, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rollator",
+  "subject": "a four wheeled walking frame with a seat and handlebars, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pulka",
+  "subject": "a wooden sled with two curved runners and a rope handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skoter",
+  "subject": "a snowmobile with skis at the front and a track behind, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "luftballong",
+  "subject": "a striped hot air balloon with a small basket underneath, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rymdraket",
+  "subject": "a white rocket with red fins and a round window, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "postbil",
+  "subject": "a small yellow mail van with a parcel in the side window, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "taxi",
+  "subject": "a yellow taxi car with a small sign on the roof, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fyrhjuling",
+  "subject": "a red four wheeled quad bike with thick knobbly tires, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bjork",
+  "subject": "a slender birch tree with white bark and dark marks, green crown, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tall",
+  "subject": "a tall pine tree with a bare reddish trunk and a high green crown, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gran",
+  "subject": "a spruce tree with layered dark green branches and a brown trunk, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sten",
+  "subject": "three smooth grey stones of different sizes on white ground, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "grus",
+  "subject": "a small pile of grey and brown gravel pebbles, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "sand",
+  "subject": "a low mound of pale yellow sand with a small spade beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "jord",
+  "subject": "a rounded mound of dark brown soil with one small green sprout, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gras",
+  "subject": "a small tuft of green grass blades growing from the ground, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lingon",
+  "subject": "a small sprig with five round red lingonberries and two leaves, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "smultron",
+  "subject": "a single red wild strawberry with tiny seeds and a green leaf, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nassla",
+  "subject": "a green stinging nettle plant with serrated leaves and a bent stem, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "back",
+  "subject": "a narrow blue stream winding between green banks and stones, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "berg",
+  "subject": "a single pointed grey mountain with a white snowy peak, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ang",
+  "subject": "a green meadow patch with three small yellow and white flowers, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "aker",
+  "subject": "a golden grain field with straight furrow lines and a few stalks, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stubbe",
+  "subject": "a cut tree stump with visible growth rings and a small axe, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kotte",
+  "subject": "a single brown pine cone with open scales and a short stem, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ekollon",
+  "subject": "a brown acorn with a textured cap and a short stalk, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nackros",
+  "subject": "a white water lily flower floating on a round green pad, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skiftnyckel",
+  "subject": "an adjustable wrench with a movable jaw and a turning screw, grey, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tang",
+  "subject": "a pair of pliers with two red handles and serrated jaws, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "borrmaskin",
+  "subject": "an electric drill with a chuck, a drill bit and a pistol grip, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "spik",
+  "subject": "a single steel nail with a flat head and a sharp point, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skruv",
+  "subject": "a single metal screw with a slotted head and a spiral thread, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mutter",
+  "subject": "a hexagonal metal nut with a threaded hole in the middle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mattband",
+  "subject": "a coiled yellow measuring tape pulled out with a metal hook, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "vattenpass",
+  "subject": "a long yellow spirit level with a green bubble in the middle vial, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stege",
+  "subject": "a tall wooden ladder with four rungs leaning slightly, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "spade",
+  "subject": "a garden spade with a steel blade and a wooden handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "grep",
+  "subject": "a pitchfork with four curved steel tines and a long handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kratta",
+  "subject": "a garden rake with many short teeth and a long wooden handle, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skottkarra",
+  "subject": "a wheelbarrow with one front wheel, two handles and a metal tray, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "yxa",
+  "subject": "a wood chopping axe with a steel head and a wooden shaft, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rep",
+  "subject": "a thick coiled rope with a simple knot at one end, beige, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hanglas",
+  "subject": "a metal padlock with a closed shackle and a small key beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ladda_ner",
+  "subject": "a thick downward arrow entering an open folder tray, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "uppdatera",
+  "subject": "two curved arrows forming a circle around a small square, green, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "spara",
+  "subject": "a classic square floppy disk with a label and a metal shutter, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "skanna",
+  "subject": "a flatbed scanner with a white sheet sliding into its glass top, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kopiera",
+  "subject": "two identical white paper sheets stacked slightly offset, blue, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "soka",
+  "subject": "a round magnifying glass with a blue handle over a small dot, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "videomote",
+  "subject": "a laptop screen showing three simple faces in small frames, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "webbkamera",
+  "subject": "a small web camera with a round lens and a clip base, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "horsnacka",
+  "subject": "a single small in-ear earbud with a soft tip and a short stem, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "spelkonsol",
+  "subject": "a flat game console box with a disc slot and two small buttons, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "smartklocka",
+  "subject": "a smart watch with a square screen and a silicone strap, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "varmt",
+  "subject": "a bright sun with three wavy heat lines rising from the ground, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "blixt",
+  "subject": "a single jagged yellow lightning bolt with a white glow, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hagel",
+  "subject": "a grey cloud dropping six round white ice pellets, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "dimma",
+  "subject": "three horizontal wavy mist bands in front of a faint tree, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "frost",
+  "subject": "a green leaf with white frost crystals along its edges, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "is",
+  "subject": "a block of ice with white cracks and a bright shine, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pol",
+  "subject": "an oval puddle with three ripple rings and a reflected cloud, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "paraply",
+  "subject": "an open umbrella with a curved handle and two rain drops, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "solglasogon",
+  "subject": "a pair of sunglasses with dark lenses and a thin frame, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "solkram",
+  "subject": "a sunscreen tube with a small sun symbol and a lotion drop, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "termometer",
+  "subject": "a thermometer with a red column and a small sun beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "snoflinga",
+  "subject": "a single six-armed snowflake with small branches on each arm, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "regndroppe",
+  "subject": "a large blue water drop with a smaller drop above it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mulet",
+  "subject": "a thick layer of grey clouds covering a pale hidden sun, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kallt",
+  "subject": "a child figure in a scarf and hat shivering with small blue lines, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fodelsedag",
+  "subject": "a birthday cake with three lit candles and a party hat beside it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tarta",
+  "subject": "a slice of layered cake with cream and a strawberry on a plate, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "ljus",
+  "subject": "a single lit candle with a bright flame and two wax drips, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "konfetti",
+  "subject": "a party popper shooting colourful confetti pieces into the air, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "julgran",
+  "subject": "a decorated christmas tree with a star on top and four baubles, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tomte",
+  "subject": "a santa figure with a red hat, white beard and a gift sack, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pepparkaka",
+  "subject": "a gingerbread man cookie with icing buttons and a smile, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "advent",
+  "subject": "four candles in a row on a green wreath, the first one lit, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pask",
+  "subject": "a birch twig with three bright coloured feathers in a small vase, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "paskagg",
+  "subject": "a decorated easter egg with stripes, dots and a zigzag band, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "midsommar",
+  "subject": "a round flower wreath with five blossoms and two green leaves, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "midsommarstang",
+  "subject": "a tall pole with two leaf-covered rings and flowers on top, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "halloween",
+  "subject": "a friendly white ghost with two dot eyes and a wavy bottom, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pumpa",
+  "subject": "a carved orange pumpkin lantern with a smiling face and a green stem, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "alla_hjartans_dag",
+  "subject": "a red heart pierced by a small arrow with a lace border, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nyar",
+  "subject": "a party hat beside a round clock with its hands at twelve, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fyrverkeri",
+  "subject": "a rocket shooting up into a burst of star-shaped sparks, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lucia",
+  "subject": "a figure in a white gown with a wreath of lit candles on her head, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "brollop",
+  "subject": "two interlocking gold wedding rings with a small heart above, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mors_dag",
+  "subject": "a bouquet of pink flowers with a small heart-shaped tag, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "fars_dag",
+  "subject": "a striped necktie with a small heart pin on it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "valborg",
+  "subject": "a crackling bonfire made of stacked logs with tall orange flames, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "forsta_maj",
+  "subject": "a single white wood anemone flower with a yellow center and green leaf, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "nationaldag",
+  "subject": "a Swedish flag with a yellow cross on a blue cloth on a pole, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "teater",
+  "subject": "two theatre masks, one smiling and one frowning, side by side, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bio",
+  "subject": "a film reel beside a striped popcorn bucket, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "tv_spel",
+  "subject": "a game controller with two thumbsticks and four round buttons, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "mobilspel",
+  "subject": "a smartphone held sideways with two round game buttons on the screen, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "orientering",
+  "subject": "a folded map with a red and white orienteering control flag on it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "friidrott",
+  "subject": "a single athletics hurdle with two uprights and a striped crossbar, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "stafett",
+  "subject": "a hand passing a short red relay baton to another hand, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "langdhopp",
+  "subject": "a long jump sand pit with two footprints and a white take-off board, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hojdhopp",
+  "subject": "two tall high jump uprights holding a thin horizontal bar and a soft mat, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "paddla",
+  "subject": "a double-bladed kayak paddle with a blue blade at each end, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rodd",
+  "subject": "a small rowing boat with two long oars resting in the oarlocks, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "segla",
+  "subject": "a small sailboat with one white triangular sail and a blue hull, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "surfa",
+  "subject": "a surfboard riding a single curling blue wave with white foam, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "dykning",
+  "subject": "a diver with a mask, a small air tank and three rising bubbles, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hastskotsel",
+  "subject": "a horse grooming brush beside a horseshoe and a small hay wisp, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hundpromenad",
+  "subject": "a simple person holding a leash attached to a small walking dog, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "cirkus",
+  "subject": "a striped circus tent with a pointed top and a small flag, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "jonglering",
+  "subject": "two open hands tossing three colored balls in a curve above them, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bradspel",
+  "subject": "a square game board with a winding path, two dice and a pawn, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "boule",
+  "subject": "three shiny metal boule balls clustered near a small wooden jack, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "faktning",
+  "subject": "a fencing mask with a thin sword crossed in front of it, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "barplockning",
+  "subject": "a small woven basket filled with blueberries and one hand picking, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "drake",
+  "subject": "a diamond-shaped paper kite with a long tail and a string, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rod",
+  "subject": "a single round red paint splash on a white background, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "bla",
+  "subject": "a single round blue paint splash on a white background, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gul",
+  "subject": "a single round yellow paint splash on a white background, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "gron",
+  "subject": "a single round green paint splash on a white background, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "svart",
+  "subject": "a single round black paint splash on a white background, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "vit",
+  "subject": "a single round white paint splash with a grey outline on white, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "orange",
+  "subject": "a single round orange paint splash on a white background, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "lila",
+  "subject": "a single round purple paint splash on a white background, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "cirkel",
+  "subject": "a thick dark outlined circle filled with soft blue, centered, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "kvadrat",
+  "subject": "a thick dark outlined square filled with soft green, centered, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "triangel",
+  "subject": "a thick dark outlined triangle filled with soft yellow, centered, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "rektangel",
+  "subject": "a thick dark outlined rectangle filled with soft orange, centered, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "oval",
+  "subject": "a thick dark outlined oval filled with soft pink, centered, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "hjarta",
+  "subject": "a thick dark outlined heart shape filled with soft red, centered, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "diamant",
+  "subject": "a thick dark outlined diamond shape filled with soft purple, centered, no text",
+  "kind": "symbol"
+ },
+ {
+  "id": "pil",
+  "subject": "a thick dark outlined arrow pointing right, filled soft blue, no text",
+  "kind": "symbol"
+ }
+]
