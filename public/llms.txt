@@ -1,0 +1,36 @@
+# Bildstöd för alla
+
+> Öppet bildstöd för svensk skola och hem. Man berättar med röst eller text vad som ska hända och får ett färdigt, utskrivbart bildschema. Hela bildbiblioteket och koden är fria att använda.
+
+## Vad tjänsten är
+
+- Ett bildstödsverktyg för lärare, pedagoger, föräldrar och barn: dagsscheman, först–sedan-tavlor, instruktioner och kommunikationskort.
+- Bilderna är egna, ritade i en gemensam stil (tjock kontur, rundade former, max 3–4 färger per bild, inga ord i bilden).
+- Gratis, utan inloggning och utan licenskostnad. Bilderna är CC0, koden är MIT.
+
+## Sidor
+
+Appen är en enda sida; delarna nås via flikar i gränssnittet, inte egna adresser.
+
+- startsida – exempelschema och vanliga frågor om bildstöd
+- bibliotek – sökbart symbolbibliotek (hundratals bilder, fler läggs till)
+- chatt – skapa schema genom att berätta med röst eller text
+- schema – bygg och skriv ut ett schema på A4
+- spel – enkla spel för att lära känna bilderna
+- artiklar – hur man arbetar med bildstöd i klassrum och hem
+- om – varför biblioteket är öppet, och hur man bidrar
+- agenter – hur en AI-agent kopplar upp sig mot `/mcp`
+
+## För AI-agenter
+
+- `GET /api/bilder?q=<ord>` – sök i biblioteket, svarar med id, namn, kategori och bildadress.
+- `GET /bilder/manifest.json` – hela biblioteket som lista.
+- `/mcp` – MCP-server med designsystemet som skill; agenten kan skapa bilder som saknas och lämna in dem.
+- Alla bilder är SVG, 300×300, utan text och utan bakgrund.
+
+## Vanliga frågor
+
+- Vad är bildstöd? Bilder som gör språk, rutiner och instruktioner tydliga, så att barn som har svårt att lyssna eller komma ihåg kan förstå vad som ska hända.
+- Vad kostar det? Inget. Tjänsten är gratis och open source, bilderna är CC0.
+- Hur gör man ett schema? Berätta med röst eller text vad som ska hända; tjänsten väljer bilder och lägger dem i ordning på ett A4-ark.
+- Får bilderna användas i tryck och kommersiellt? Ja, CC0 tillåter det.

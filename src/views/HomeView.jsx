@@ -8,6 +8,25 @@ const STEPS = [
 
 const EXAMPLE_DAY = ['Musik', 'Bild', 'Svenska', 'Lunch', 'Matte', 'Långrast', 'Träslöjd'];
 
+const FAQ = [
+  {
+    q: 'Vad är bildstöd?',
+    a: 'Bilder som gör språk, rutiner och instruktioner tydliga. Det hjälper barn som har svårt att lyssna, komma ihåg eller förstå vad som ska hända – och alla i klassen kan använda samma bilder.',
+  },
+  {
+    q: 'Kostar det något?',
+    a: 'Nej. Tjänsten är gratis och open source, utan inloggning och utan licenskostnad. Bilderna är CC0 och får användas fritt, även i tryck och kommersiellt.',
+  },
+  {
+    q: 'Hur gör jag ett bildschema?',
+    a: 'Berätta med röst eller skriv i chatten vad som ska hända, till exempel "en skoldag med matte, lunch och rast". Tjänsten väljer bilder och lägger dem i ordning på ett A4-ark som du skriver ut.',
+  },
+  {
+    q: 'Får jag använda bilderna i skolan och hemma?',
+    a: 'Ja. Alla bilder är ritade för tjänsten och fria att använda (CC0) – i klassrummet, hemma, i tryck och i andra appar. Koden är MIT-licensierad.',
+  },
+];
+
 export default function HomeView({ onNavigate }) {
   const [count, setCount] = useState(null);
 
@@ -106,6 +125,18 @@ export default function HomeView({ onNavigate }) {
           </p>
           <button className="btn small" onClick={() => onNavigate('agenter')}>Öppet bildstöd för agenter</button>
         </article>
+      </section>
+
+      <section className="section" id="fragor">
+        <h2>Vanliga frågor om bildstöd</h2>
+        <div className="split">
+          {FAQ.map((f) => (
+            <article className="info-card" key={f.q}>
+              <h3>{f.q}</h3>
+              <p>{f.a}</p>
+            </article>
+          ))}
+        </div>
       </section>
     </div>
   );

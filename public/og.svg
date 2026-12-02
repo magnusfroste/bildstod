@@ -1,19 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="sans-serif">
   <rect width="1200" height="630" fill="#1a365d"/>
-  <rect x="0" y="0" width="1200" height="10" fill="#f6c445"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#f6c445"/>
+
+  <text x="80" y="170" fill="#ffffff" font-size="78" font-weight="bold">Bildstöd för alla</text>
+  <text x="80" y="236" fill="#f6c445" font-size="36">Öppet. Gratis. För skola och hem.</text>
+  <text x="80" y="322" fill="#e2e8f0" font-size="31">Berätta vad som ska hända – med röst eller text.</text>
+  <text x="80" y="366" fill="#e2e8f0" font-size="31">Få ett färdigt schema med bilder, klart att skriva ut.</text>
+
   <g>
-    <rect x="820" y="150" width="130" height="120" rx="18" fill="#fff"/>
-    <circle cx="885" cy="200" r="26" fill="#2b6cb0"/>
-    <rect x="820" y="290" width="130" height="120" rx="18" fill="#f6c445"/>
-    <path d="M850 350h70M885 315v70" stroke="#1a365d" stroke-width="12" stroke-linecap="round"/>
-    <rect x="970" y="150" width="130" height="120" rx="18" fill="#68d391"/>
-    <path d="M995 210l20 22 38-50" stroke="#1a365d" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="970" y="290" width="130" height="120" rx="18" fill="#fff"/>
-    <circle cx="1035" cy="350" r="26" fill="#e74c3c"/>
+    <rect x="80" y="430" width="310" height="120" rx="18" fill="#ffffff"/>
+    <rect x="106" y="456" width="68" height="68" rx="10" fill="#3498db"/>
+    <rect x="192" y="462" width="170" height="15" rx="7.5" fill="#cbd5e0"/>
+    <rect x="192" y="492" width="132" height="15" rx="7.5" fill="#cbd5e0"/>
+    <rect x="192" y="522" width="150" height="15" rx="7.5" fill="#cbd5e0"/>
+
+    <rect x="420" y="430" width="310" height="120" rx="18" fill="#f6c445"/>
+    <path d="M470 490l26 28 50-62" stroke="#1a365d" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="570" y="462" width="130" height="15" rx="7.5" fill="#1a365d" opacity="0.5"/>
+    <rect x="570" y="492" width="96" height="15" rx="7.5" fill="#1a365d" opacity="0.5"/>
+
+    <rect x="760" y="430" width="360" height="120" rx="18" fill="#ffffff"/>
+    <circle cx="822" cy="490" r="32" fill="#e74c3c"/>
+    <rect x="874" y="462" width="220" height="15" rx="7.5" fill="#cbd5e0"/>
+    <rect x="874" y="492" width="164" height="15" rx="7.5" fill="#cbd5e0"/>
   </g>
-  <text x="90" y="200" fill="#fff" font-size="76" font-weight="bold">Bildstöd för alla</text>
-  <text x="90" y="270" fill="#f6c445" font-size="34">Öppet. Gratis. För skola och hem.</text>
-  <text x="90" y="360" fill="#cbd5e0" font-size="30">Berätta vad som ska hända – med röst eller text.</text>
-  <text x="90" y="405" fill="#cbd5e0" font-size="30">Få ett färdigt schema med bilder, klart att skriva ut.</text>
-  <text x="90" y="520" fill="#90cdf4" font-size="26">100 % open source · ingen licenskostnad · bilder fria att använda</text>
+
+  <text x="80" y="600" fill="#90cdf4" font-size="25">Open source · bilder fria att använda (CC0) · ingen licenskostnad</text>
 </svg>
