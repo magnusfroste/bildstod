@@ -41,7 +41,7 @@ try {
   const insFts = db.prepare('insert into bilder_fts (id, namn, sokord, kategori) values (?, ?, ?, ?)');
   for (const s of manifest) insFts.run(s.id, s.namn, (s.sokord || []).join(' '), s.kategori);
 } catch { /* no FTS */ }
-console.log(`Symbol library: ${manifest.length} symbols indexed.`);
+console.log(`Bildbibliotek: ${manifest.length} bilder inlästa.`);
 
 // ---- AI (the model from the recipe; in the preview the key is already there) ----
 const AI_URL = process.env.AI_URL || '';
